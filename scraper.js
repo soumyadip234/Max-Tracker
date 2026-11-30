@@ -178,6 +178,84 @@ async function fetchFonexport() {
   return Array.from(uniqueMap.values());
 }
 
+async function fetchMobilePriority() {
+  const uniqueMap = new Map();
+
+  for (const kw of KEYWORDS) {
+    const url = `https://mobilepriority.in/products?search=${encodeURIComponent(kw)}`;
+    try {
+      const res = await fetch(url, {
+        headers: {
+          ...FETCH_HEADERS,
+          'Referer': 'https://mobilepriority.in/'
+        }
+      });
+      if (!res.ok) continue;
+      const html = await res.text();
+      const $ = cheerio.load(html);
+
+      const cards = $('a[href*="/product"], a[href*="/products/"], .product-card, [class*="product"]').filter((_, el) => {
+        const txt = $(el).text().replace(/\s+/g, ' ').trim();
+        return /₹\s*[\d,]+/.test(txt) && txt.length > 10 && txt.length < 600;
+      });
+
+      cards.each((_, el) => {
+        const card = $(el);
+        const cardText = card.text().replace(/\s+/g, ' ').trim();
+        const price = extractPrice(cardText);
+        if (!price) return;
+
+        const lines = card.text()
+          .split('\n')
+          .map(s => s.trim())
+          .filter(Boolean);
+
+        const href = card.attr('href') || card.find('a').first().attr('href') || '';
+        const imgAlt = card.find('img').attr('alt') || '';
+        const model = lines.find(l =>
+          l.length > 3 &&
+          !/^₹/.test(l) &&
+          !/mobile\s*priority/i.test(l) &&
+          !/^(add\s*to\s*cart|buy\s*now|in\s*stock)$/i.test(l)
+        ) || imgAlt || kw;
+
+        const branchLine = lines.find(l => /mobile\s*priority/i.test(l) || /kolkata|branch|hub/i.test(l));
+        const keySource = `${href}_${model}_${price}`;
+        const id = `PR_${Buffer.from(keySource).toString('base64').slice(-14)}`;
+        if (uniqueMap.has(id)) return;
+
+        const colorLine = lines.find(l =>
+          /^(BLACK|WHITE|BLUE|TEAL|PINK|GOLD|SILVER|TITANIUM|PURPLE|GREEN|RED|GREY|GRAY|YELLOW|NATURAL|STARLIGHT|MIDNIGHT)$/i.test(l)
+        );
+
+        uniqueMap.set(id, {
+          id,
+          ref: `#${Math.abs(Buffer.from(keySource).reduce((a, b) => ((a << 5) - a + b), 0)).toString(36).slice(-5).toUpperCase()}`,
+          store: 'PR',
+          branch: branchLine ? branchLine.replace(/\s+/g, ' ').toUpperCase() : 'MOBILE PRIORITY',
+          brand: kw,
+          model: model.replace(/\s+/g, ' ').trim(),
+          storage: extractStorage(`${model} ${cardText}`),
+          condition: /super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'),
+          color: colorLine || '',
+          price,
+          mrp: extractMrp(cardText, price),
+          battery: null,
+          warranty: '',
+          hasBox: /box/i.test(cardText),
+          status: 'In Stock',
+          addedDaysAgo: 0,
+          firstSeenAt: new Date().toISOString()
+        });
+      });
+    } catch (err) {
+      console.error(`Error fetching PR (${kw}):`, err.message);
+    }
+  }
+
+  return Array.from(uniqueMap.values());
+}
+
 async function run() {
   let prevProducts = [];
   if (fs.existsSync(DATA_FILE)) {
@@ -187,10 +265,14 @@ async function run() {
     } catch {}
   }
 
-  console.log('Fetching MobiPlex (MP) and Fonexport (FE)...');
-  const [liveMP, liveFE] = await Promise.all([fetchMobiPlex(), fetchFonexport()]);
-  const liveAll = [...liveMP, ...liveFE];
-  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, Total Live: ${liveAll.length}`);
+  console.log('Fetching MobiPlex (MP), Fonexport (FE), and Mobile Priority (PR)...');
+  const [liveMP, liveFE, livePR] = await Promise.all([
+    fetchMobiPlex(),
+    fetchFonexport(),
+    fetchMobilePriority()
+  ]);
+  const liveAll = [...liveMP, ...liveFE, ...livePR];
+  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, PR: ${livePR.length}, Total Live: ${liveAll.length}`);
 
   const liveIds = new Set(liveAll.map(p => p.id));
   const finalProducts = [...liveAll];
