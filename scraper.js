@@ -256,6 +256,86 @@ async function fetchMobilePriority() {
   return Array.from(uniqueMap.values());
 }
 
+async function fetchMobileBazar() {
+  const uniqueMap = new Map();
+
+  for (const kw of KEYWORDS) {
+    const url = `https://mobilebazarapp.in/products?search=${encodeURIComponent(kw)}`;
+    try {
+      const res = await fetch(url, {
+        headers: {
+          ...FETCH_HEADERS,
+          'Referer': 'https://mobilebazarapp.in/'
+        }
+      });
+      if (!res.ok) continue;
+      const html = await res.text();
+      const $ = cheerio.load(html);
+
+      const cards = $('a[href*="/product"], a[href*="/products/"], .product-card, [class*="product"], .card').filter((_, el) => {
+        const txt = $(el).text().replace(/\s+/g, ' ').trim();
+        return /₹\s*[\d,]+/.test(txt) && txt.length > 10 && txt.length < 600;
+      });
+
+      cards.each((_, el) => {
+        const card = $(el);
+        const cardText = card.text().replace(/\s+/g, ' ').trim();
+        const price = extractPrice(cardText);
+        if (!price) return;
+
+        const lines = card.text()
+          .split('\n')
+          .map(s => s.trim())
+          .filter(Boolean);
+
+        const href = card.attr('href') || card.find('a').first().attr('href') || '';
+        const imgAlt = card.find('img').attr('alt') || '';
+        const model = lines.find(l =>
+          l.length > 3 &&
+          !/^\d+%?\s*OFF$/i.test(l) &&
+          !/^₹/.test(l) &&
+          !/^quality\s*:/i.test(l) &&
+          !/^(ram|storage)\s*:/i.test(l) &&
+          !/^(add\s*to\s*cart|buy\s*now|in\s*stock)$/i.test(l)
+        ) || imgAlt || kw;
+
+        const qualityLine = lines.find(l => /^quality\s*:/i.test(l));
+        const condition = qualityLine
+          ? qualityLine.replace(/^quality\s*:/i, '').trim().toUpperCase()
+          : (/super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'));
+
+        const keySource = `${href}_${model}_${price}`;
+        const id = `MB_${Buffer.from(keySource).toString('base64').slice(-14)}`;
+        if (uniqueMap.has(id)) return;
+
+        uniqueMap.set(id, {
+          id,
+          ref: `#${Math.abs(Buffer.from(keySource).reduce((a, b) => ((a << 5) - a + b), 0)).toString(36).slice(-5).toUpperCase()}`,
+          store: 'MB',
+          branch: 'MOBILE BAZAR',
+          brand: kw,
+          model: model.replace(/\s+/g, ' ').trim(),
+          storage: extractStorage(`${model} ${cardText}`),
+          condition,
+          color: '',
+          price,
+          mrp: extractMrp(cardText, price),
+          battery: null,
+          warranty: '',
+          hasBox: /box/i.test(cardText),
+          status: 'In Stock',
+          addedDaysAgo: 0,
+          firstSeenAt: new Date().toISOString()
+        });
+      });
+    } catch (err) {
+      console.error(`Error fetching MB (${kw}):`, err.message);
+    }
+  }
+
+  return Array.from(uniqueMap.values());
+}
+
 async function run() {
   let prevProducts = [];
   if (fs.existsSync(DATA_FILE)) {
@@ -265,14 +345,15 @@ async function run() {
     } catch {}
   }
 
-  console.log('Fetching MobiPlex (MP), Fonexport (FE), and Mobile Priority (PR)...');
-  const [liveMP, liveFE, livePR] = await Promise.all([
+  console.log('Fetching MP, FE, PR, and MB...');
+  const [liveMP, liveFE, livePR, liveMB] = await Promise.all([
     fetchMobiPlex(),
     fetchFonexport(),
-    fetchMobilePriority()
+    fetchMobilePriority(),
+    fetchMobileBazar()
   ]);
-  const liveAll = [...liveMP, ...liveFE, ...livePR];
-  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, PR: ${livePR.length}, Total Live: ${liveAll.length}`);
+  const liveAll = [...liveMP, ...liveFE, ...livePR, ...liveMB];
+  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, PR: ${livePR.length}, MB: ${liveMB.length}, Total Live: ${liveAll.length}`);
 
   const liveIds = new Set(liveAll.map(p => p.id));
   const finalProducts = [...liveAll];
