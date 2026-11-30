@@ -1,0 +1,41 @@
+name: Auto Sync Inventory
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run Scraper & Diff Engine
+        env:
+          MP_API_URL: ${{ secrets.MP_API_URL }}
+          MB_API_URL: ${{ secrets.MB_API_URL }}
+          FE_API_URL: ${{ secrets.FE_API_URL }}
+          PR_API_URL: ${{ secrets.PR_API_URL }}
+          MX_API_URL: ${{ secrets.MX_API_URL }}
+        run: npm run sync
+
+      - name: Commit & Push Updated Inventory
+        run: |
+          git config user.name "Max Tracker Bot"
+          git config user.email "bot@maxtracker.local"
+          git add data/inventory.json
+          git diff --staged --quiet || git commit -m "Auto sync live inventory"
+          git push
