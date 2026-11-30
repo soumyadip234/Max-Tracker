@@ -1,19 +1,1406 @@
 {
-  "lastUpdated": "09:33 pm",
+  "lastUpdated": "09:40 pm",
   "stats": {
-    "totalInventory": 558,
-    "listedToday": 157,
-    "soldToday": 64,
-    "todayRevenue": 4395936
+    "totalInventory": 626,
+    "listedToday": 162,
+    "soldToday": 0,
+    "todayRevenue": 0
   },
   "stores": {
-    "MP": 411,
+    "MP": 475,
     "MX": 0,
     "MB": 0,
     "FE": 147,
-    "PR": 0
+    "PR": 4
   },
   "products": [
+    {
+      "id": "MP_6a8d912cab30345d345f928f",
+      "ref": "IMEI:54650",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 14",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "MIDNIGHT",
+      "price": 34999,
+      "mrp": 79900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 97,
+      "firstSeenAt": "2026-08-25T12:57:16.633Z"
+    },
+    {
+      "id": "MP_6a9a961c6d162b716592aadb",
+      "ref": "IMEI:27491",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "BLACK TITANIUM",
+      "price": 81999,
+      "mrp": 134900,
+      "battery": 91,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 87,
+      "firstSeenAt": "2026-09-04T09:57:48.234Z"
+    },
+    {
+      "id": "MP_6aab82970c7daba70eef191d",
+      "ref": "IMEI:31984",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "BLACK TITANIUM",
+      "price": 73999,
+      "mrp": 119900,
+      "battery": 88,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 74,
+      "firstSeenAt": "2026-09-17T06:03:03.375Z"
+    },
+    {
+      "id": "MP_6ab6907149a390574da8b959",
+      "ref": "IMEI:76404",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 4b",
+      "storage": "256 GB",
+      "condition": "NOTACTIVATED",
+      "color": "WHITE",
+      "price": 36999,
+      "mrp": 59999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 66,
+      "firstSeenAt": "2026-09-25T15:17:05.581Z"
+    },
+    {
+      "id": "MP_6ab69091da0388e18822a369",
+      "ref": "IMEI:52484",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 4b",
+      "storage": "128 GB",
+      "condition": "SEALPACK",
+      "color": "BLACK",
+      "price": 38499,
+      "mrp": 54999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 66,
+      "firstSeenAt": "2026-09-25T15:17:37.138Z"
+    },
+    {
+      "id": "MP_6abfd6fcd5a0c316ef7ccba9",
+      "ref": "IMEI:65293",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "WHITE",
+      "price": 64999,
+      "mrp": 99900,
+      "battery": 99,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 59,
+      "firstSeenAt": "2026-10-02T16:08:28.173Z"
+    },
+    {
+      "id": "MP_6ac56354a245a137b6ae5d11",
+      "ref": "IMEI:22426",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 4b",
+      "storage": "128 GB",
+      "condition": "NOTACTIVATED",
+      "color": "WHITE",
+      "price": 33999,
+      "mrp": 54999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 54,
+      "firstSeenAt": "2026-10-06T21:08:36.086Z"
+    },
+    {
+      "id": "MP_6ac56902ce7396aac3c46867",
+      "ref": "IMEI:60067",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 4b",
+      "storage": "256 GB",
+      "condition": "SEALPACK",
+      "color": "BLACK",
+      "price": 37999,
+      "mrp": 59999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 54,
+      "firstSeenAt": "2026-10-06T21:32:50.387Z"
+    },
+    {
+      "id": "MP_6ac76f16651f8b52630d01e6",
+      "ref": "IMEI:41941",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "WHITE",
+      "price": 82499,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 53,
+      "firstSeenAt": "2026-10-08T10:23:18.534Z"
+    },
+    {
+      "id": "MP_6ac7a4a8ce7396aac3c76c47",
+      "ref": "IMEI:36666",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "BLACK",
+      "price": 81999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 53,
+      "firstSeenAt": "2026-10-08T14:11:52.652Z"
+    },
+    {
+      "id": "MP_6ac7b974a245a137b6b1d1c4",
+      "ref": "IMEI:63627",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "256 GB",
+      "condition": "SUPERMINT",
+      "color": "TEAL",
+      "price": 66999,
+      "mrp": 89900,
+      "battery": 99,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 53,
+      "firstSeenAt": "2026-10-08T15:40:36.007Z"
+    },
+    {
+      "id": "MP_6ac7d231651f8b52630dff96",
+      "ref": "IMEI:41306",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "BLACK",
+      "price": 77499,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 52,
+      "firstSeenAt": "2026-10-08T17:26:09.586Z"
+    },
+    {
+      "id": "MP_6aca42e584b070092ccaecf0",
+      "ref": "IMEI:44610",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "WHITE",
+      "price": 82499,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 51,
+      "firstSeenAt": "2026-10-10T13:51:33.267Z"
+    },
+    {
+      "id": "MP_6aca446084b070092ccaeedf",
+      "ref": "IMEI:47588",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15 PRO MAX",
+      "storage": "1 TB",
+      "condition": "MINT",
+      "color": "BLUE TITANIUM",
+      "price": 84999,
+      "mrp": 199900,
+      "battery": 84,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 51,
+      "firstSeenAt": "2026-10-10T13:57:52.025Z"
+    },
+    {
+      "id": "MP_6acb4f78906b5c56873f102b",
+      "ref": "IMEI:89478",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "SAGE",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 50,
+      "firstSeenAt": "2026-10-11T08:57:28.717Z"
+    },
+    {
+      "id": "MP_6acc7ebeada6d8f6a696f614",
+      "ref": "IMEI:01301",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO",
+      "storage": "256 GB",
+      "condition": "SUPERMINT",
+      "color": "BLACK TITANIUM",
+      "price": 81499,
+      "mrp": 129900,
+      "battery": 90,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 49,
+      "firstSeenAt": "2026-10-12T06:31:26.600Z"
+    },
+    {
+      "id": "MP_6acdce12906b5c5687435083",
+      "ref": "IMEI:86970",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "TEAL",
+      "price": 59999,
+      "mrp": 79900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 48,
+      "firstSeenAt": "2026-10-13T06:22:10.428Z"
+    },
+    {
+      "id": "MP_6acdceca84b070092ccf4553",
+      "ref": "IMEI:12872",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "WHITE",
+      "price": 82499,
+      "mrp": 99900,
+      "battery": 99,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 48,
+      "firstSeenAt": "2026-10-13T06:25:14.353Z"
+    },
+    {
+      "id": "MP_6acdcfb4906b5c5687435241",
+      "ref": "IMEI:73507",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "WHITE",
+      "price": 77999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 48,
+      "firstSeenAt": "2026-10-13T06:29:08.409Z"
+    },
+    {
+      "id": "MP_6acdd366906b5c5687435502",
+      "ref": "IMEI:53925",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "MIST BLUE",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 48,
+      "firstSeenAt": "2026-10-13T06:44:54.467Z"
+    },
+    {
+      "id": "MP_6ad0f9ba74aa0c8ad5c3ef6c",
+      "ref": "IMEI:00827",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15 PRO MAX",
+      "storage": "256 GB",
+      "condition": "SUPERMINT",
+      "color": "BLUE TITANIUM",
+      "price": 73999,
+      "mrp": 159900,
+      "battery": 85,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 46,
+      "firstSeenAt": "2026-10-15T16:05:14.225Z"
+    },
+    {
+      "id": "MP_6ad101f0fcf73afededf31c7",
+      "ref": "IMEI:08524",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 14 PRO MAX",
+      "storage": "256 GB",
+      "condition": "MINT",
+      "color": "GOLD",
+      "price": 59999,
+      "mrp": 149900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 45,
+      "firstSeenAt": "2026-10-15T16:40:16.134Z"
+    },
+    {
+      "id": "MP_6ad48a1eb2be9e19531a00a4",
+      "ref": "IMEI:38796",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "WHITE",
+      "price": 77499,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 43,
+      "firstSeenAt": "2026-10-18T08:58:06.095Z"
+    },
+    {
+      "id": "MP_6ad64817e266b4ab14c626a8",
+      "ref": "IMEI:66240",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 4b",
+      "storage": "128 GB",
+      "condition": "OPENBOX",
+      "color": "BLACK",
+      "price": 33499,
+      "mrp": 54999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 41,
+      "firstSeenAt": "2026-10-19T16:40:55.638Z"
+    },
+    {
+      "id": "MP_6ad64892e1319c7798c871c4",
+      "ref": "IMEI:88389",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "BLACK",
+      "price": 45999,
+      "mrp": 69900,
+      "battery": 89,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 41,
+      "firstSeenAt": "2026-10-19T16:42:58.104Z"
+    },
+    {
+      "id": "MP_6adb648abaf252641d6813af",
+      "ref": "IMEI:00583",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 3A PRO 5G",
+      "storage": "256 GB",
+      "condition": "MINT",
+      "color": "BLACK",
+      "price": 30999,
+      "mrp": 36999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 38,
+      "firstSeenAt": "2026-10-23T13:43:38.698Z"
+    },
+    {
+      "id": "MP_6adb7f0c0bff9dc6ee142036",
+      "ref": "IMEI:52919",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "BLACK",
+      "price": 43999,
+      "mrp": 69900,
+      "battery": 89,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 38,
+      "firstSeenAt": "2026-10-23T15:36:44.980Z"
+    },
+    {
+      "id": "MP_6adb7f79baf252641d6824ea",
+      "ref": "IMEI:78172",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "storage": "512GB",
+      "condition": "SUPERMINT",
+      "color": "DESERT TITANIUM",
+      "price": 98999,
+      "mrp": 164900,
+      "battery": 99,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 38,
+      "firstSeenAt": "2026-10-23T15:38:33.999Z"
+    },
+    {
+      "id": "MP_6adb857292d933e188f1a9c3",
+      "ref": "IMEI:01354",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "SAGE",
+      "price": 75999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 38,
+      "firstSeenAt": "2026-10-23T16:04:02.208Z"
+    },
+    {
+      "id": "MP_6adbc4d8baf252641d68bfc4",
+      "ref": "IMEI:19254",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "SAGE",
+      "price": 76999,
+      "mrp": 82900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 37,
+      "firstSeenAt": "2026-10-23T20:34:32.598Z"
+    },
+    {
+      "id": "MP_6addba2e677efb400a5f1218",
+      "ref": "IMEI:68659",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17 PRO",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "COSMIC ORANGE",
+      "price": 104999,
+      "mrp": 134900,
+      "battery": 98,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 36,
+      "firstSeenAt": "2026-10-25T08:13:34.005Z"
+    },
+    {
+      "id": "MP_6addd885677efb400a5f3192",
+      "ref": "IMEI:99366",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 14 PRO",
+      "storage": "256 GB",
+      "condition": "MINT",
+      "color": "DEEP PURPLE",
+      "price": 51499,
+      "mrp": 149900,
+      "battery": 73,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 36,
+      "firstSeenAt": "2026-10-25T10:23:01.378Z"
+    },
+    {
+      "id": "MP_6ae4f82e89f8e09d6d41948f",
+      "ref": "IMEI:16529",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "LAVENDER",
+      "price": 84999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 30,
+      "firstSeenAt": "2026-10-30T20:03:58.962Z"
+    },
+    {
+      "id": "MP_6ae59c0ca0e0292ee9388d1d",
+      "ref": "IMEI:53641",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "OPENBOX",
+      "color": "BLUE",
+      "price": 59499,
+      "mrp": 74900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 30,
+      "firstSeenAt": "2026-10-31T07:43:08.093Z"
+    },
+    {
+      "id": "MP_6ae59c88c64e200dcc8335fa",
+      "ref": "IMEI:00192",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "BLUE",
+      "price": 58999,
+      "mrp": 59900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 30,
+      "firstSeenAt": "2026-10-31T07:45:12.814Z"
+    },
+    {
+      "id": "MP_6ae842a1531716d9896b6b99",
+      "ref": "IMEI:12190",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "TEAL",
+      "price": 56999,
+      "mrp": 79900,
+      "battery": 92,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 28,
+      "firstSeenAt": "2026-11-02T07:58:25.388Z"
+    },
+    {
+      "id": "MP_6ae842d3531716d9896b6bfe",
+      "ref": "IMEI:83134",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128 GB",
+      "condition": "OPENBOX",
+      "color": "PINK",
+      "price": 66999,
+      "mrp": 89900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 28,
+      "firstSeenAt": "2026-11-02T07:59:15.347Z"
+    },
+    {
+      "id": "MP_6ae842ea531716d9896b6c00",
+      "ref": "IMEI:77899",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "SAGE",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 28,
+      "firstSeenAt": "2026-11-02T07:59:38.467Z"
+    },
+    {
+      "id": "MP_6ae9810053bee6621284da54",
+      "ref": "IMEI:85454",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "MIST BLUE",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 27,
+      "firstSeenAt": "2026-11-03T06:36:48.884Z"
+    },
+    {
+      "id": "MP_6ae984be531716d9896d2a71",
+      "ref": "IMEI:48541",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "MIST BLUE",
+      "price": 76999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 27,
+      "firstSeenAt": "2026-11-03T06:52:46.103Z"
+    },
+    {
+      "id": "MP_6aea4adf53bee66212860831",
+      "ref": "IMEI:62621",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "WHITE TITANIUM",
+      "price": 86999,
+      "mrp": 134900,
+      "battery": 88,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 26,
+      "firstSeenAt": "2026-11-03T20:58:07.477Z"
+    },
+    {
+      "id": "MP_6aeec944eef27ca6c5048192",
+      "ref": "IMEI:25039",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 14",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "MIDNIGHT",
+      "price": 31999,
+      "mrp": 79900,
+      "battery": 82,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 23,
+      "firstSeenAt": "2026-11-07T06:46:28.948Z"
+    },
+    {
+      "id": "MP_6aef05376ea2421bf24a4d17",
+      "ref": "IMEI:38934",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "OPENBOX",
+      "color": "BLUE",
+      "price": 61499,
+      "mrp": 74900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 23,
+      "firstSeenAt": "2026-11-07T11:02:15.335Z"
+    },
+    {
+      "id": "MP_6aef08735636204cfeeb61ee",
+      "ref": "IMEI:21952",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "BLUE",
+      "price": 57999,
+      "mrp": 74900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 23,
+      "firstSeenAt": "2026-11-07T11:16:03.685Z"
+    },
+    {
+      "id": "MP_6af1b3fd352148ddebab9912",
+      "ref": "IMEI:97186",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "nothing",
+      "model": "NOTHING PHONE 4b",
+      "storage": "256 GB",
+      "condition": "NOTACTIVATED",
+      "color": "BLACK",
+      "price": 34499,
+      "mrp": 59999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 21,
+      "firstSeenAt": "2026-11-09T11:52:29.223Z"
+    },
+    {
+      "id": "MP_6af1b427639af5bdedd6e0bd",
+      "ref": "IMEI:17593",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "LAVENDER",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 21,
+      "firstSeenAt": "2026-11-09T11:53:11.991Z"
+    },
+    {
+      "id": "MP_6af1b4d5088ff39f19d0e11a",
+      "ref": "IMEI:38062",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "BLACK",
+      "price": 47499,
+      "mrp": 74900,
+      "battery": 89,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 21,
+      "firstSeenAt": "2026-11-09T11:56:05.624Z"
+    },
+    {
+      "id": "MP_6af49402639af5bdedd8885d",
+      "ref": "IMEI:24763",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 12",
+      "storage": "64 GB",
+      "condition": "MINT",
+      "color": "BLUE",
+      "price": 20499,
+      "mrp": 79900,
+      "battery": 74,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-11T16:12:50.788Z"
+    },
+    {
+      "id": "MP_6af5a6595636204cfeef5c18",
+      "ref": "IMEI:43502",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "BLACK",
+      "price": 76499,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-12T11:43:21.966Z"
+    },
+    {
+      "id": "MP_6af5a9dc639af5bdedd9681f",
+      "ref": "IMEI:15030",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "storage": "512GB",
+      "condition": "MINT",
+      "color": "DESERT TITANIUM",
+      "price": 85999,
+      "mrp": 164900,
+      "battery": 91,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-12T11:58:20.861Z"
+    },
+    {
+      "id": "MP_6af5aa065636204cfeef5ea8",
+      "ref": "IMEI:84183",
+      "store": "MP",
+      "branch": "MOBIPLEX (GLOBAL)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "storage": "512GB",
+      "condition": "SUPERMINT",
+      "color": "DESERT TITANIUM",
+      "price": 89999,
+      "mrp": 164900,
+      "battery": 93,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-12T11:59:02.636Z"
+    },
+    {
+      "id": "MP_6af5ae59352148ddebadd0fc",
+      "ref": "IMEI:41432",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "OPENBOX",
+      "color": "BLUE",
+      "price": 58999,
+      "mrp": 74900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-12T12:17:29.751Z"
+    },
+    {
+      "id": "MP_6af5aeac088ff39f19d2bfc8",
+      "ref": "IMEI:72598",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "SAGE",
+      "price": 82999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-12T12:18:52.029Z"
+    },
+    {
+      "id": "MP_6af5aec2352148ddebadd134",
+      "ref": "IMEI:04366",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "LAVENDER",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 18,
+      "firstSeenAt": "2026-11-12T12:19:14.690Z"
+    },
+    {
+      "id": "MP_6afc789b98a9307f887de898",
+      "ref": "IMEI:97145",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "WHITE",
+      "price": 83999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 13,
+      "firstSeenAt": "2026-11-17T15:54:03.164Z"
+    },
+    {
+      "id": "MP_6afc790f98a9307f887de948",
+      "ref": "IMEI:05319",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "OPENBOX",
+      "color": "BLUE",
+      "price": 59999,
+      "mrp": 74900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 13,
+      "firstSeenAt": "2026-11-17T15:55:59.220Z"
+    },
+    {
+      "id": "MP_6afc796198a9307f887de969",
+      "ref": "IMEI:88670",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "GOOD",
+      "color": "BLUE",
+      "price": 35999,
+      "mrp": 79900,
+      "battery": 84,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 13,
+      "firstSeenAt": "2026-11-17T15:57:21.897Z"
+    },
+    {
+      "id": "MP_6b02a13a9f4ac98ade908181",
+      "ref": "IMEI:11263",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "NATURAL TITANIUM",
+      "price": 73999,
+      "mrp": 119900,
+      "battery": 90,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 8,
+      "firstSeenAt": "2026-11-22T08:00:58.407Z"
+    },
+    {
+      "id": "MP_6b055c93c1172e4a064fb522",
+      "ref": "IMEI:92032",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "storage": "512GB",
+      "condition": "MINT",
+      "color": "DESERT TITANIUM",
+      "price": 84999,
+      "mrp": 164900,
+      "battery": 91,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 6,
+      "firstSeenAt": "2026-11-24T09:44:51.468Z"
+    },
+    {
+      "id": "MP_6b059b2bcedbedd12ae560f3",
+      "ref": "IMEI:65888",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 13",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "MIDNIGHT",
+      "price": 30499,
+      "mrp": 69900,
+      "battery": 86,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 6,
+      "firstSeenAt": "2026-11-24T14:11:55.768Z"
+    },
+    {
+      "id": "MP_6b059bcccf656e92225af13c",
+      "ref": "IMEI:95203",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "LAVENDER",
+      "price": 68999,
+      "mrp": 82900,
+      "battery": 94,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 6,
+      "firstSeenAt": "2026-11-24T14:14:36.745Z"
+    },
+    {
+      "id": "MP_6b059ce5cedbedd12ae56314",
+      "ref": "IMEI:52394",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "WHITE",
+      "price": 75999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 6,
+      "firstSeenAt": "2026-11-24T14:19:17.506Z"
+    },
+    {
+      "id": "MP_6b059d68b09643b791ec7f69",
+      "ref": "IMEI:56939",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17 PRO",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "DEEP BLUE",
+      "price": 114499,
+      "mrp": 134900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 6,
+      "firstSeenAt": "2026-11-24T14:21:28.319Z"
+    },
+    {
+      "id": "MP_6b07ef53f5c56f260f002d04",
+      "ref": "IMEI:86320",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "BLUE",
+      "price": 53999,
+      "mrp": 59900,
+      "battery": 99,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 4,
+      "firstSeenAt": "2026-11-26T08:35:31.013Z"
+    },
+    {
+      "id": "MP_6b07ef7fcedbedd12ae8658b",
+      "ref": "IMEI:72297",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 14 PRO MAX",
+      "storage": "256 GB",
+      "condition": "GOOD",
+      "color": "DEEP PURPLE",
+      "price": 49499,
+      "mrp": 149900,
+      "battery": 77,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 4,
+      "firstSeenAt": "2026-11-26T08:36:15.584Z"
+    },
+    {
+      "id": "MP_6b0ac936cf656e922261ee34",
+      "ref": "IMEI:38700",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "WHITE",
+      "price": 74999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 2,
+      "firstSeenAt": "2026-11-28T12:29:42.562Z"
+    },
+    {
+      "id": "MP_6b0ac949cedbedd12aec4c13",
+      "ref": "IMEI:09953",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "TEAL",
+      "price": 57999,
+      "mrp": 89900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 2,
+      "firstSeenAt": "2026-11-28T12:30:01.196Z"
+    },
+    {
+      "id": "MP_6b0aca37cf656e922261f1a2",
+      "ref": "IMEI:92207",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15 PLUS",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "BLACK",
+      "price": 49499,
+      "mrp": 89900,
+      "battery": 92,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 2,
+      "firstSeenAt": "2026-11-28T12:33:59.254Z"
+    },
+    {
+      "id": "MP_6b0acc1ecf656e922261f5cc",
+      "ref": "IMEI:34979",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15 PLUS",
+      "storage": "256 GB",
+      "condition": "MINT",
+      "color": "BLUE",
+      "price": 54499,
+      "mrp": 99900,
+      "battery": 89,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 2,
+      "firstSeenAt": "2026-11-28T12:42:06.359Z"
+    },
+    {
+      "id": "MP_6b0acc3c72233f39d3dabd24",
+      "ref": "IMEI:47381",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "GREEN",
+      "price": 38999,
+      "mrp": 79900,
+      "battery": 76,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 2,
+      "firstSeenAt": "2026-11-28T12:42:36.056Z"
+    },
+    {
+      "id": "MP_6b0acc8e72233f39d3dabde1",
+      "ref": "IMEI:69539",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 13",
+      "storage": "256 GB",
+      "condition": "GOOD",
+      "color": "STARLIGHT",
+      "price": 27999,
+      "mrp": 89900,
+      "battery": 71,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 2,
+      "firstSeenAt": "2026-11-28T12:43:58.408Z"
+    },
+    {
+      "id": "MP_6b0c013e38142d34b6b78f15",
+      "ref": "IMEI:28164",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128 GB",
+      "condition": "MINT",
+      "color": "ULTRAMARINE",
+      "price": 49499,
+      "mrp": 79900,
+      "battery": 89,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 1,
+      "firstSeenAt": "2026-11-29T10:41:02.181Z"
+    },
+    {
+      "id": "MP_6b0d7fe0b112e8dbdeb489d0",
+      "ref": "IMEI:52187",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128 GB",
+      "condition": "SUPERMINT",
+      "color": "WHITE",
+      "price": 59999,
+      "mrp": 69900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "addedDaysAgo": 0,
+      "firstSeenAt": "2026-11-30T13:53:36.675Z"
+    },
     {
       "id": "MP_693d4fb7de841c85270cf19c",
       "ref": "IMEI:PTERB",
@@ -944,44 +2331,6 @@
       "status": "In Stock",
       "addedDaysAgo": 2,
       "firstSeenAt": "2026-11-28T12:33:36.575Z"
-    },
-    {
-      "id": "MP_6b0aca37cf656e922261f1a2",
-      "ref": "IMEI:92207",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15 PLUS",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "BLACK",
-      "price": 49499,
-      "mrp": 89900,
-      "battery": 92,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 2,
-      "firstSeenAt": "2026-11-28T12:33:59.254Z"
-    },
-    {
-      "id": "MP_6b0acc1ecf656e922261f5cc",
-      "ref": "IMEI:34979",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15 PLUS",
-      "storage": "256 GB",
-      "condition": "MINT",
-      "color": "BLUE",
-      "price": 54499,
-      "mrp": 99900,
-      "battery": 89,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 2,
-      "firstSeenAt": "2026-11-28T12:42:06.359Z"
     },
     {
       "id": "MP_6b0d7f6e99f354e119a5ea7d",
@@ -4210,7 +5559,7 @@
       "warranty": "",
       "hasBox": true,
       "status": "In Stock",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "firstSeenAt": "2026-10-15T16:07:03.477Z"
     },
     {
@@ -4364,25 +5713,6 @@
       "status": "In Stock",
       "addedDaysAgo": 41,
       "firstSeenAt": "2026-10-19T16:46:27.749Z"
-    },
-    {
-      "id": "MP_6adb648abaf252641d6813af",
-      "ref": "IMEI:00583",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 3A PRO 5G",
-      "storage": "256 GB",
-      "condition": "MINT",
-      "color": "BLACK",
-      "price": 30999,
-      "mrp": 36999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 38,
-      "firstSeenAt": "2026-10-23T13:43:38.698Z"
     },
     {
       "id": "MP_6adbc586baf252641d68c03c",
@@ -5825,7 +7155,7 @@
       "warranty": "",
       "hasBox": true,
       "status": "In Stock",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "firstSeenAt": "2026-10-15T16:05:37.053Z"
     },
     {
@@ -7216,120 +8546,6 @@
       "firstSeenAt": "2026-11-30T13:54:21.697Z"
     },
     {
-      "id": "MP_6ab6907149a390574da8b959",
-      "ref": "IMEI:76404",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 4b",
-      "storage": "256 GB",
-      "condition": "NOTACTIVATED",
-      "color": "WHITE",
-      "price": 36999,
-      "mrp": 59999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 66,
-      "firstSeenAt": "2026-09-25T15:17:05.581Z"
-    },
-    {
-      "id": "MP_6ab69091da0388e18822a369",
-      "ref": "IMEI:52484",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 4b",
-      "storage": "128 GB",
-      "condition": "SEALPACK",
-      "color": "BLACK",
-      "price": 38499,
-      "mrp": 54999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 66,
-      "firstSeenAt": "2026-09-25T15:17:37.138Z"
-    },
-    {
-      "id": "MP_6ac56354a245a137b6ae5d11",
-      "ref": "IMEI:22426",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 4b",
-      "storage": "128 GB",
-      "condition": "NOTACTIVATED",
-      "color": "WHITE",
-      "price": 33999,
-      "mrp": 54999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 54,
-      "firstSeenAt": "2026-10-06T21:08:36.086Z"
-    },
-    {
-      "id": "MP_6ac56902ce7396aac3c46867",
-      "ref": "IMEI:60067",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 4b",
-      "storage": "256 GB",
-      "condition": "SEALPACK",
-      "color": "BLACK",
-      "price": 37999,
-      "mrp": 59999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 54,
-      "firstSeenAt": "2026-10-06T21:32:50.387Z"
-    },
-    {
-      "id": "MP_6ad64817e266b4ab14c626a8",
-      "ref": "IMEI:66240",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 4b",
-      "storage": "128 GB",
-      "condition": "OPENBOX",
-      "color": "BLACK",
-      "price": 33499,
-      "mrp": 54999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 41,
-      "firstSeenAt": "2026-10-19T16:40:55.638Z"
-    },
-    {
-      "id": "MP_6af1b3fd352148ddebab9912",
-      "ref": "IMEI:97186",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "nothing",
-      "model": "NOTHING PHONE 4b",
-      "storage": "256 GB",
-      "condition": "NOTACTIVATED",
-      "color": "BLACK",
-      "price": 34499,
-      "mrp": 59999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "addedDaysAgo": 21,
-      "firstSeenAt": "2026-11-09T11:52:29.223Z"
-    },
-    {
       "id": "MP_6a905385ab1946a7edcd6740",
       "ref": "IMEI:49591",
       "store": "MP",
@@ -7840,7 +9056,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.382Z"
+      "firstSeenAt": "2026-11-30T16:10:07.787Z"
     },
     {
       "id": "FE_141_Apple",
@@ -7859,7 +9075,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.383Z"
+      "firstSeenAt": "2026-11-30T16:10:07.787Z"
     },
     {
       "id": "FE_235_Apple",
@@ -7878,7 +9094,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.383Z"
+      "firstSeenAt": "2026-11-30T16:10:07.788Z"
     },
     {
       "id": "FE_304_Apple",
@@ -7897,7 +9113,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.383Z"
+      "firstSeenAt": "2026-11-30T16:10:07.788Z"
     },
     {
       "id": "FE_167_Apple",
@@ -7916,7 +9132,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.384Z"
+      "firstSeenAt": "2026-11-30T16:10:07.788Z"
     },
     {
       "id": "FE_87_Apple",
@@ -7935,7 +9151,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.384Z"
+      "firstSeenAt": "2026-11-30T16:10:07.788Z"
     },
     {
       "id": "FE_427_Apple",
@@ -7954,7 +9170,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.384Z"
+      "firstSeenAt": "2026-11-30T16:10:07.789Z"
     },
     {
       "id": "FE_416_Apple",
@@ -7973,7 +9189,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.384Z"
+      "firstSeenAt": "2026-11-30T16:10:07.789Z"
     },
     {
       "id": "FE_555_Apple",
@@ -7992,7 +9208,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.385Z"
+      "firstSeenAt": "2026-11-30T16:10:07.789Z"
     },
     {
       "id": "FE_603_Apple",
@@ -8011,7 +9227,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.385Z"
+      "firstSeenAt": "2026-11-30T16:10:07.789Z"
     },
     {
       "id": "FE_599_Apple",
@@ -8030,7 +9246,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.385Z"
+      "firstSeenAt": "2026-11-30T16:10:07.789Z"
     },
     {
       "id": "FE_576_Apple",
@@ -8049,7 +9265,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.385Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_683_Apple",
@@ -8068,7 +9284,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_679_Apple",
@@ -8087,7 +9303,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_502_Apple",
@@ -8106,7 +9322,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_749_Apple",
@@ -8125,7 +9341,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_746_Apple",
@@ -8144,7 +9360,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_682_Apple",
@@ -8163,7 +9379,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.790Z"
     },
     {
       "id": "FE_748_Apple",
@@ -8182,7 +9398,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.386Z"
+      "firstSeenAt": "2026-11-30T16:10:07.791Z"
     },
     {
       "id": "FE_732_Apple",
@@ -8201,7 +9417,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.387Z"
+      "firstSeenAt": "2026-11-30T16:10:07.791Z"
     },
     {
       "id": "FE_140_Samsung",
@@ -8220,7 +9436,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.710Z"
+      "firstSeenAt": "2026-11-30T16:10:08.230Z"
     },
     {
       "id": "FE_390_Samsung",
@@ -8239,7 +9455,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.710Z"
+      "firstSeenAt": "2026-11-30T16:10:08.230Z"
     },
     {
       "id": "FE_91_Samsung",
@@ -8258,7 +9474,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.711Z"
+      "firstSeenAt": "2026-11-30T16:10:08.230Z"
     },
     {
       "id": "FE_689_Samsung",
@@ -8277,7 +9493,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.711Z"
+      "firstSeenAt": "2026-11-30T16:10:08.230Z"
     },
     {
       "id": "FE_935_Samsung",
@@ -8296,7 +9512,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.711Z"
+      "firstSeenAt": "2026-11-30T16:10:08.230Z"
     },
     {
       "id": "FE_524_Samsung",
@@ -8315,7 +9531,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.711Z"
+      "firstSeenAt": "2026-11-30T16:10:08.230Z"
     },
     {
       "id": "FE_284_Samsung",
@@ -8334,7 +9550,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.712Z"
+      "firstSeenAt": "2026-11-30T16:10:08.231Z"
     },
     {
       "id": "FE_362_Samsung",
@@ -8353,7 +9569,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.712Z"
+      "firstSeenAt": "2026-11-30T16:10:08.231Z"
     },
     {
       "id": "FE_324_Samsung",
@@ -8372,7 +9588,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.712Z"
+      "firstSeenAt": "2026-11-30T16:10:08.231Z"
     },
     {
       "id": "FE_859_Samsung",
@@ -8391,7 +9607,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.712Z"
+      "firstSeenAt": "2026-11-30T16:10:08.231Z"
     },
     {
       "id": "FE_436_Samsung",
@@ -8410,7 +9626,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.713Z"
+      "firstSeenAt": "2026-11-30T16:10:08.231Z"
     },
     {
       "id": "FE_885_Samsung",
@@ -8429,7 +9645,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.713Z"
+      "firstSeenAt": "2026-11-30T16:10:08.231Z"
     },
     {
       "id": "FE_419_Samsung",
@@ -8448,7 +9664,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.713Z"
+      "firstSeenAt": "2026-11-30T16:10:08.232Z"
     },
     {
       "id": "FE_907_Samsung",
@@ -8467,7 +9683,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.713Z"
+      "firstSeenAt": "2026-11-30T16:10:08.232Z"
     },
     {
       "id": "FE_800_Samsung",
@@ -8486,7 +9702,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.714Z"
+      "firstSeenAt": "2026-11-30T16:10:08.232Z"
     },
     {
       "id": "FE_839_Samsung",
@@ -8505,7 +9721,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.714Z"
+      "firstSeenAt": "2026-11-30T16:10:08.232Z"
     },
     {
       "id": "FE_925_Samsung",
@@ -8524,7 +9740,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.714Z"
+      "firstSeenAt": "2026-11-30T16:10:08.232Z"
     },
     {
       "id": "FE_936_Samsung",
@@ -8543,7 +9759,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:30.715Z"
+      "firstSeenAt": "2026-11-30T16:10:08.232Z"
     },
     {
       "id": "FE_83_Oneplus",
@@ -8562,7 +9778,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.639Z"
     },
     {
       "id": "FE_572_Oneplus",
@@ -8581,7 +9797,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.639Z"
     },
     {
       "id": "FE_434_Oneplus",
@@ -8600,7 +9816,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.639Z"
     },
     {
       "id": "FE_560_Oneplus",
@@ -8619,7 +9835,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.639Z"
     },
     {
       "id": "FE_583_Oneplus",
@@ -8638,7 +9854,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.639Z"
     },
     {
       "id": "FE_460_Oneplus",
@@ -8657,7 +9873,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.639Z"
     },
     {
       "id": "FE_568_Oneplus",
@@ -8676,7 +9892,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.014Z"
+      "firstSeenAt": "2026-11-30T16:10:08.640Z"
     },
     {
       "id": "FE_295_Vivo",
@@ -8695,7 +9911,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.322Z"
+      "firstSeenAt": "2026-11-30T16:10:09.093Z"
     },
     {
       "id": "FE_877_Vivo",
@@ -8714,7 +9930,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.322Z"
+      "firstSeenAt": "2026-11-30T16:10:09.093Z"
     },
     {
       "id": "FE_535_Vivo",
@@ -8733,7 +9949,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.322Z"
+      "firstSeenAt": "2026-11-30T16:10:09.093Z"
     },
     {
       "id": "FE_934_Vivo",
@@ -8752,7 +9968,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.322Z"
+      "firstSeenAt": "2026-11-30T16:10:09.093Z"
     },
     {
       "id": "FE_543_Vivo",
@@ -8771,7 +9987,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.322Z"
+      "firstSeenAt": "2026-11-30T16:10:09.093Z"
     },
     {
       "id": "FE_775_Vivo",
@@ -8790,7 +10006,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_622_Vivo",
@@ -8809,7 +10025,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_408_Vivo",
@@ -8828,7 +10044,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_364_Vivo",
@@ -8847,7 +10063,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_353_Vivo",
@@ -8866,7 +10082,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_384_Vivo",
@@ -8885,7 +10101,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_545_Vivo",
@@ -8904,7 +10120,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_776_Vivo",
@@ -8923,7 +10139,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.323Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_794_Vivo",
@@ -8942,7 +10158,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_565_Vivo",
@@ -8961,7 +10177,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_772_Vivo",
@@ -8980,7 +10196,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.094Z"
     },
     {
       "id": "FE_640_Vivo",
@@ -8999,7 +10215,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.095Z"
     },
     {
       "id": "FE_321_Vivo",
@@ -9018,7 +10234,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.095Z"
     },
     {
       "id": "FE_398_Vivo",
@@ -9037,7 +10253,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.095Z"
     },
     {
       "id": "FE_484_Vivo",
@@ -9056,7 +10272,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.324Z"
+      "firstSeenAt": "2026-11-30T16:10:09.095Z"
     },
     {
       "id": "FE_870_Oppo",
@@ -9075,7 +10291,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_869_Oppo",
@@ -9094,7 +10310,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_544_Oppo",
@@ -9113,7 +10329,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_340_Oppo",
@@ -9132,7 +10348,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_932_Oppo",
@@ -9151,7 +10367,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_570_Oppo",
@@ -9170,7 +10386,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_480_Oppo",
@@ -9189,7 +10405,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.655Z"
+      "firstSeenAt": "2026-11-30T16:10:09.539Z"
     },
     {
       "id": "FE_323_Oppo",
@@ -9208,7 +10424,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_515_Oppo",
@@ -9227,7 +10443,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_491_Oppo",
@@ -9246,7 +10462,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_463_Oppo",
@@ -9265,7 +10481,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_508_Oppo",
@@ -9284,7 +10500,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_538_Oppo",
@@ -9303,7 +10519,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_462_Oppo",
@@ -9322,7 +10538,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_777_Oppo",
@@ -9341,7 +10557,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_530_Oppo",
@@ -9360,7 +10576,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.540Z"
     },
     {
       "id": "FE_551_Oppo",
@@ -9379,7 +10595,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.546Z"
     },
     {
       "id": "FE_765_Oppo",
@@ -9398,7 +10614,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.547Z"
     },
     {
       "id": "FE_453_Oppo",
@@ -9417,7 +10633,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.656Z"
+      "firstSeenAt": "2026-11-30T16:10:09.547Z"
     },
     {
       "id": "FE_431_Oppo",
@@ -9436,7 +10652,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.657Z"
+      "firstSeenAt": "2026-11-30T16:10:09.547Z"
     },
     {
       "id": "FE_89_Realme",
@@ -9455,7 +10671,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_930_Realme",
@@ -9474,7 +10690,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_102_Realme",
@@ -9493,7 +10709,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_355_Realme",
@@ -9512,7 +10728,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_282_Realme",
@@ -9531,7 +10747,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_326_Realme",
@@ -9550,7 +10766,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_609_Realme",
@@ -9569,7 +10785,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.944Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_573_Realme",
@@ -9588,7 +10804,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_550_Realme",
@@ -9607,7 +10823,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_386_Realme",
@@ -9626,7 +10842,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_423_Realme",
@@ -9645,7 +10861,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_557_Realme",
@@ -9664,7 +10880,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.983Z"
     },
     {
       "id": "FE_443_Realme",
@@ -9683,7 +10899,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_493_Realme",
@@ -9702,7 +10918,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.945Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_883_Realme",
@@ -9721,7 +10937,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.946Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_740_Realme",
@@ -9740,7 +10956,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.946Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_818_Realme",
@@ -9759,7 +10975,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.946Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_799_Realme",
@@ -9778,7 +10994,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.946Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_789_Realme",
@@ -9797,7 +11013,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.946Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_898_Realme",
@@ -9816,7 +11032,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:31.946Z"
+      "firstSeenAt": "2026-11-30T16:10:09.984Z"
     },
     {
       "id": "FE_93_Xiaomi",
@@ -9835,7 +11051,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.421Z"
     },
     {
       "id": "FE_70_Xiaomi",
@@ -9854,7 +11070,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.421Z"
     },
     {
       "id": "FE_90_Xiaomi",
@@ -9873,7 +11089,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_330_Xiaomi",
@@ -9892,7 +11108,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_561_Xiaomi",
@@ -9911,7 +11127,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_464_Xiaomi",
@@ -9930,7 +11146,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_549_Xiaomi",
@@ -9949,7 +11165,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.267Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_481_Xiaomi",
@@ -9968,7 +11184,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_584_Xiaomi",
@@ -9987,7 +11203,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_687_Xiaomi",
@@ -10006,7 +11222,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_688_Xiaomi",
@@ -10025,7 +11241,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_564_Xiaomi",
@@ -10044,7 +11260,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_536_Xiaomi",
@@ -10063,7 +11279,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_425_Xiaomi",
@@ -10082,7 +11298,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.268Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_694_Xiaomi",
@@ -10101,7 +11317,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.276Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_496_Xiaomi",
@@ -10120,7 +11336,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.276Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_668_Xiaomi",
@@ -10139,7 +11355,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.276Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_716_Xiaomi",
@@ -10158,7 +11374,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.276Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_516_Xiaomi",
@@ -10177,7 +11393,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.276Z"
+      "firstSeenAt": "2026-11-30T16:10:10.422Z"
     },
     {
       "id": "FE_715_Xiaomi",
@@ -10196,7 +11412,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.276Z"
+      "firstSeenAt": "2026-11-30T16:10:10.423Z"
     },
     {
       "id": "FE_702_Xiaomi",
@@ -10215,7 +11431,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.579Z"
+      "firstSeenAt": "2026-11-30T16:10:10.856Z"
     },
     {
       "id": "FE_308_Google",
@@ -10234,7 +11450,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:32.879Z"
+      "firstSeenAt": "2026-11-30T16:10:11.240Z"
     },
     {
       "id": "FE_526_Nothing",
@@ -10253,7 +11469,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.160Z"
+      "firstSeenAt": "2026-11-30T16:10:11.625Z"
     },
     {
       "id": "FE_766_Nothing",
@@ -10272,7 +11488,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.160Z"
+      "firstSeenAt": "2026-11-30T16:10:11.625Z"
     },
     {
       "id": "FE_791_Nothing",
@@ -10291,7 +11507,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.160Z"
+      "firstSeenAt": "2026-11-30T16:10:11.625Z"
     },
     {
       "id": "FE_790_Nothing",
@@ -10310,7 +11526,7 @@
       "hasBox": true,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.160Z"
+      "firstSeenAt": "2026-11-30T16:10:11.625Z"
     },
     {
       "id": "FE_827_Nothing",
@@ -10329,7 +11545,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.160Z"
+      "firstSeenAt": "2026-11-30T16:10:11.625Z"
     },
     {
       "id": "FE_500_Motorola",
@@ -10348,7 +11564,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.483Z"
+      "firstSeenAt": "2026-11-30T16:10:12.027Z"
     },
     {
       "id": "FE_442_Motorola",
@@ -10367,7 +11583,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.483Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_546_Motorola",
@@ -10386,7 +11602,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.483Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_519_Motorola",
@@ -10405,7 +11621,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.483Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_539_Motorola",
@@ -10424,7 +11640,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.483Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_548_Motorola",
@@ -10443,7 +11659,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_342_Motorola",
@@ -10462,7 +11678,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_705_Motorola",
@@ -10481,7 +11697,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_444_Motorola",
@@ -10500,7 +11716,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_761_Motorola",
@@ -10519,7 +11735,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_734_Motorola",
@@ -10538,7 +11754,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.028Z"
     },
     {
       "id": "FE_737_Motorola",
@@ -10557,7 +11773,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.029Z"
     },
     {
       "id": "FE_512_Motorola",
@@ -10576,7 +11792,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.029Z"
     },
     {
       "id": "FE_822_Motorola",
@@ -10595,7 +11811,7 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.484Z"
+      "firstSeenAt": "2026-11-30T16:10:12.029Z"
     },
     {
       "id": "FE_542_Iqoo",
@@ -10614,1351 +11830,83 @@
       "hasBox": false,
       "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T16:02:33.773Z"
+      "firstSeenAt": "2026-11-30T16:10:12.418Z"
     },
     {
-      "id": "MP_6a8d912cab30345d345f928f",
-      "ref": "IMEI:54650",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 14",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "MIDNIGHT",
-      "price": 34999,
-      "mrp": 79900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 97,
-      "firstSeenAt": "2026-08-25T12:57:16.633Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6a9a961c6d162b716592aadb",
-      "ref": "IMEI:27491",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO MAX",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "BLACK TITANIUM",
-      "price": 81999,
-      "mrp": 134900,
-      "battery": 91,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 87,
-      "firstSeenAt": "2026-09-04T09:57:48.234Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aab82970c7daba70eef191d",
-      "ref": "IMEI:31984",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "BLACK TITANIUM",
-      "price": 73999,
-      "mrp": 119900,
-      "battery": 88,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 74,
-      "firstSeenAt": "2026-09-17T06:03:03.375Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6abfd6fcd5a0c316ef7ccba9",
-      "ref": "IMEI:65293",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "WHITE",
-      "price": 64999,
-      "mrp": 99900,
-      "battery": 99,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 58,
-      "firstSeenAt": "2026-10-02T16:08:28.173Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ac76f16651f8b52630d01e6",
-      "ref": "IMEI:41941",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "WHITE",
-      "price": 82499,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 53,
-      "firstSeenAt": "2026-10-08T10:23:18.534Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ac7a4a8ce7396aac3c76c47",
-      "ref": "IMEI:36666",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "BLACK",
-      "price": 81999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 53,
-      "firstSeenAt": "2026-10-08T14:11:52.652Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ac7b974a245a137b6b1d1c4",
-      "ref": "IMEI:63627",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "256 GB",
-      "condition": "SUPERMINT",
-      "color": "TEAL",
-      "price": 66999,
-      "mrp": 89900,
-      "battery": 99,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 53,
-      "firstSeenAt": "2026-10-08T15:40:36.007Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ac7d231651f8b52630dff96",
-      "ref": "IMEI:41306",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "BLACK",
-      "price": 77499,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 52,
-      "firstSeenAt": "2026-10-08T17:26:09.586Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aca42e584b070092ccaecf0",
-      "ref": "IMEI:44610",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "WHITE",
-      "price": 82499,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 51,
-      "firstSeenAt": "2026-10-10T13:51:33.267Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aca446084b070092ccaeedf",
-      "ref": "IMEI:47588",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15 PRO MAX",
-      "storage": "1 TB",
-      "condition": "MINT",
-      "color": "BLUE TITANIUM",
-      "price": 84999,
-      "mrp": 199900,
-      "battery": 84,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 51,
-      "firstSeenAt": "2026-10-10T13:57:52.025Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6acb4f78906b5c56873f102b",
-      "ref": "IMEI:89478",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "SAGE",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 50,
-      "firstSeenAt": "2026-10-11T08:57:28.717Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6acc7ebeada6d8f6a696f614",
-      "ref": "IMEI:01301",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO",
-      "storage": "256 GB",
-      "condition": "SUPERMINT",
-      "color": "BLACK TITANIUM",
-      "price": 81499,
-      "mrp": 129900,
-      "battery": 90,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 49,
-      "firstSeenAt": "2026-10-12T06:31:26.600Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6acdce12906b5c5687435083",
-      "ref": "IMEI:86970",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "TEAL",
-      "price": 59999,
-      "mrp": 79900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 48,
-      "firstSeenAt": "2026-10-13T06:22:10.428Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6acdceca84b070092ccf4553",
-      "ref": "IMEI:12872",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "WHITE",
-      "price": 82499,
-      "mrp": 99900,
-      "battery": 99,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 48,
-      "firstSeenAt": "2026-10-13T06:25:14.353Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6acdcfb4906b5c5687435241",
-      "ref": "IMEI:73507",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "WHITE",
-      "price": 77999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 48,
-      "firstSeenAt": "2026-10-13T06:29:08.409Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6acdd366906b5c5687435502",
-      "ref": "IMEI:53925",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "MIST BLUE",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 48,
-      "firstSeenAt": "2026-10-13T06:44:54.467Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ad0f9ba74aa0c8ad5c3ef6c",
-      "ref": "IMEI:00827",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15 PRO MAX",
-      "storage": "256 GB",
-      "condition": "SUPERMINT",
-      "color": "BLUE TITANIUM",
-      "price": 73999,
-      "mrp": 159900,
-      "battery": 85,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 45,
-      "firstSeenAt": "2026-10-15T16:05:14.225Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ad101f0fcf73afededf31c7",
-      "ref": "IMEI:08524",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 14 PRO MAX",
-      "storage": "256 GB",
-      "condition": "MINT",
-      "color": "GOLD",
-      "price": 59999,
-      "mrp": 149900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 45,
-      "firstSeenAt": "2026-10-15T16:40:16.134Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ad48a1eb2be9e19531a00a4",
-      "ref": "IMEI:38796",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "WHITE",
-      "price": 77499,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 43,
-      "firstSeenAt": "2026-10-18T08:58:06.095Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ad64892e1319c7798c871c4",
-      "ref": "IMEI:88389",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "BLACK",
-      "price": 45999,
-      "mrp": 69900,
-      "battery": 89,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 41,
-      "firstSeenAt": "2026-10-19T16:42:58.104Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6adb7f0c0bff9dc6ee142036",
-      "ref": "IMEI:52919",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "BLACK",
-      "price": 43999,
-      "mrp": 69900,
-      "battery": 89,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 38,
-      "firstSeenAt": "2026-10-23T15:36:44.980Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6adb7f79baf252641d6824ea",
-      "ref": "IMEI:78172",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO MAX",
-      "storage": "512GB",
-      "condition": "SUPERMINT",
-      "color": "DESERT TITANIUM",
-      "price": 98999,
-      "mrp": 164900,
-      "battery": 99,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 38,
-      "firstSeenAt": "2026-10-23T15:38:33.999Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6adb857292d933e188f1a9c3",
-      "ref": "IMEI:01354",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "SAGE",
-      "price": 75999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 37,
-      "firstSeenAt": "2026-10-23T16:04:02.208Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6adbc4d8baf252641d68bfc4",
-      "ref": "IMEI:19254",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "SAGE",
-      "price": 76999,
-      "mrp": 82900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 37,
-      "firstSeenAt": "2026-10-23T20:34:32.598Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6addba2e677efb400a5f1218",
-      "ref": "IMEI:68659",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17 PRO",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "COSMIC ORANGE",
-      "price": 104999,
-      "mrp": 134900,
-      "battery": 98,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 36,
-      "firstSeenAt": "2026-10-25T08:13:34.005Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6addd885677efb400a5f3192",
-      "ref": "IMEI:99366",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 14 PRO",
-      "storage": "256 GB",
-      "condition": "MINT",
-      "color": "DEEP PURPLE",
-      "price": 51499,
-      "mrp": 149900,
-      "battery": 73,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 36,
-      "firstSeenAt": "2026-10-25T10:23:01.378Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae4f82e89f8e09d6d41948f",
-      "ref": "IMEI:16529",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "LAVENDER",
-      "price": 84999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 30,
-      "firstSeenAt": "2026-10-30T20:03:58.962Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae59c0ca0e0292ee9388d1d",
-      "ref": "IMEI:53641",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "OPENBOX",
-      "color": "BLUE",
-      "price": 59499,
-      "mrp": 74900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 30,
-      "firstSeenAt": "2026-10-31T07:43:08.093Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae59c88c64e200dcc8335fa",
-      "ref": "IMEI:00192",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "BLUE",
-      "price": 58999,
-      "mrp": 59900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 30,
-      "firstSeenAt": "2026-10-31T07:45:12.814Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae842a1531716d9896b6b99",
-      "ref": "IMEI:12190",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "TEAL",
-      "price": 56999,
-      "mrp": 79900,
-      "battery": 92,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 28,
-      "firstSeenAt": "2026-11-02T07:58:25.388Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae842d3531716d9896b6bfe",
-      "ref": "IMEI:83134",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128 GB",
-      "condition": "OPENBOX",
-      "color": "PINK",
-      "price": 66999,
-      "mrp": 89900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 28,
-      "firstSeenAt": "2026-11-02T07:59:15.347Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae842ea531716d9896b6c00",
-      "ref": "IMEI:77899",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "SAGE",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 28,
-      "firstSeenAt": "2026-11-02T07:59:38.467Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae9810053bee6621284da54",
-      "ref": "IMEI:85454",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "MIST BLUE",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 27,
-      "firstSeenAt": "2026-11-03T06:36:48.884Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6ae984be531716d9896d2a71",
-      "ref": "IMEI:48541",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "MIST BLUE",
-      "price": 76999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 27,
-      "firstSeenAt": "2026-11-03T06:52:46.103Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aea4adf53bee66212860831",
-      "ref": "IMEI:62621",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO MAX",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "WHITE TITANIUM",
-      "price": 86999,
-      "mrp": 134900,
-      "battery": 88,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 26,
-      "firstSeenAt": "2026-11-03T20:58:07.477Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aeec944eef27ca6c5048192",
-      "ref": "IMEI:25039",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 14",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "MIDNIGHT",
-      "price": 31999,
-      "mrp": 79900,
-      "battery": 82,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 23,
-      "firstSeenAt": "2026-11-07T06:46:28.948Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aef05376ea2421bf24a4d17",
-      "ref": "IMEI:38934",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "OPENBOX",
-      "color": "BLUE",
-      "price": 61499,
-      "mrp": 74900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 23,
-      "firstSeenAt": "2026-11-07T11:02:15.335Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6aef08735636204cfeeb61ee",
-      "ref": "IMEI:21952",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "BLUE",
-      "price": 57999,
-      "mrp": 74900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 23,
-      "firstSeenAt": "2026-11-07T11:16:03.685Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af1b427639af5bdedd6e0bd",
-      "ref": "IMEI:17593",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "LAVENDER",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 21,
-      "firstSeenAt": "2026-11-09T11:53:11.991Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af1b4d5088ff39f19d0e11a",
-      "ref": "IMEI:38062",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "BLACK",
-      "price": 47499,
-      "mrp": 74900,
-      "battery": 89,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 21,
-      "firstSeenAt": "2026-11-09T11:56:05.624Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af49402639af5bdedd8885d",
-      "ref": "IMEI:24763",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 12",
-      "storage": "64 GB",
-      "condition": "MINT",
-      "color": "BLUE",
-      "price": 20499,
-      "mrp": 79900,
-      "battery": 74,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-11T16:12:50.788Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af5a6595636204cfeef5c18",
-      "ref": "IMEI:43502",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "BLACK",
-      "price": 76499,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-12T11:43:21.966Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af5a9dc639af5bdedd9681f",
-      "ref": "IMEI:15030",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO MAX",
-      "storage": "512GB",
-      "condition": "MINT",
-      "color": "DESERT TITANIUM",
-      "price": 85999,
-      "mrp": 164900,
-      "battery": 91,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-12T11:58:20.861Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af5aa065636204cfeef5ea8",
-      "ref": "IMEI:84183",
-      "store": "MP",
-      "branch": "MOBIPLEX (GLOBAL)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO MAX",
-      "storage": "512GB",
-      "condition": "SUPERMINT",
-      "color": "DESERT TITANIUM",
-      "price": 89999,
-      "mrp": 164900,
-      "battery": 93,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-12T11:59:02.636Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af5ae59352148ddebadd0fc",
-      "ref": "IMEI:41432",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "OPENBOX",
-      "color": "BLUE",
-      "price": 58999,
-      "mrp": 74900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-12T12:17:29.751Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af5aeac088ff39f19d2bfc8",
-      "ref": "IMEI:72598",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "SAGE",
-      "price": 82999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-12T12:18:52.029Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6af5aec2352148ddebadd134",
-      "ref": "IMEI:04366",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "LAVENDER",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 18,
-      "firstSeenAt": "2026-11-12T12:19:14.690Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6afc789b98a9307f887de898",
-      "ref": "IMEI:97145",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "WHITE",
-      "price": 83999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 13,
-      "firstSeenAt": "2026-11-17T15:54:03.164Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6afc790f98a9307f887de948",
-      "ref": "IMEI:05319",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "OPENBOX",
-      "color": "BLUE",
-      "price": 59999,
-      "mrp": 74900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 12,
-      "firstSeenAt": "2026-11-17T15:55:59.220Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6afc796198a9307f887de969",
-      "ref": "IMEI:88670",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
+      "id": "PR_wuLi5fNTEwMDA=",
+      "ref": "#EQNXQ",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY",
+      "brand": "Xiaomi",
+      "model": "XIAOMI 17T (5G) | BL...",
+      "storage": "—",
       "condition": "GOOD",
-      "color": "BLUE",
-      "price": 35999,
-      "mrp": 79900,
-      "battery": 84,
+      "color": "",
+      "price": 51000,
+      "mrp": 51000,
+      "battery": null,
       "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 12,
-      "firstSeenAt": "2026-11-17T15:57:21.897Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b02a13a9f4ac98ade908181",
-      "ref": "IMEI:11263",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "NATURAL TITANIUM",
-      "price": 73999,
-      "mrp": 119900,
-      "battery": 90,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 8,
-      "firstSeenAt": "2026-11-22T08:00:58.407Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b055c93c1172e4a064fb522",
-      "ref": "IMEI:92032",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16 PRO MAX",
-      "storage": "512GB",
-      "condition": "MINT",
-      "color": "DESERT TITANIUM",
-      "price": 84999,
-      "mrp": 164900,
-      "battery": 91,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 6,
-      "firstSeenAt": "2026-11-24T09:44:51.468Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b059b2bcedbedd12ae560f3",
-      "ref": "IMEI:65888",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 13",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "MIDNIGHT",
-      "price": 30499,
-      "mrp": 69900,
-      "battery": 86,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 6,
-      "firstSeenAt": "2026-11-24T14:11:55.768Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b059bcccf656e92225af13c",
-      "ref": "IMEI:95203",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "LAVENDER",
-      "price": 68999,
-      "mrp": 82900,
-      "battery": 94,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 6,
-      "firstSeenAt": "2026-11-24T14:14:36.745Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b059ce5cedbedd12ae56314",
-      "ref": "IMEI:52394",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "WHITE",
-      "price": 75999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 6,
-      "firstSeenAt": "2026-11-24T14:19:17.506Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b059d68b09643b791ec7f69",
-      "ref": "IMEI:56939",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17 PRO",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "DEEP BLUE",
-      "price": 114499,
-      "mrp": 134900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 6,
-      "firstSeenAt": "2026-11-24T14:21:28.319Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b07ef53f5c56f260f002d04",
-      "ref": "IMEI:86320",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "BLUE",
-      "price": 53999,
-      "mrp": 59900,
-      "battery": 99,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 4,
-      "firstSeenAt": "2026-11-26T08:35:31.013Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b07ef7fcedbedd12ae8658b",
-      "ref": "IMEI:72297",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 14 PRO MAX",
-      "storage": "256 GB",
-      "condition": "GOOD",
-      "color": "DEEP PURPLE",
-      "price": 49499,
-      "mrp": 149900,
-      "battery": 77,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 4,
-      "firstSeenAt": "2026-11-26T08:36:15.584Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b0ac936cf656e922261ee34",
-      "ref": "IMEI:38700",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "WHITE",
-      "price": 74999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 2,
-      "firstSeenAt": "2026-11-28T12:29:42.562Z",
-      "soldAt": "2026-11-30T16:03:39.804Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b0ac949cedbedd12aec4c13",
-      "ref": "IMEI:09953",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "TEAL",
-      "price": 57999,
-      "mrp": 89900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 2,
-      "firstSeenAt": "2026-11-28T12:30:01.196Z",
-      "soldAt": "2026-11-30T16:03:39.805Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b0acc3c72233f39d3dabd24",
-      "ref": "IMEI:47381",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "GREEN",
-      "price": 38999,
-      "mrp": 79900,
-      "battery": 76,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 2,
-      "firstSeenAt": "2026-11-28T12:42:36.056Z",
-      "soldAt": "2026-11-30T16:03:39.805Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b0acc8e72233f39d3dabde1",
-      "ref": "IMEI:69539",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 13",
-      "storage": "256 GB",
-      "condition": "GOOD",
-      "color": "STARLIGHT",
-      "price": 27999,
-      "mrp": 89900,
-      "battery": 71,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 2,
-      "firstSeenAt": "2026-11-28T12:43:58.408Z",
-      "soldAt": "2026-11-30T16:03:39.805Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b0c013e38142d34b6b78f15",
-      "ref": "IMEI:28164",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128 GB",
-      "condition": "MINT",
-      "color": "ULTRAMARINE",
-      "price": 49499,
-      "mrp": 79900,
-      "battery": 89,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
-      "addedDaysAgo": 1,
-      "firstSeenAt": "2026-11-29T10:41:02.181Z",
-      "soldAt": "2026-11-30T16:03:39.805Z",
-      "soldDaysAgo": 0
-    },
-    {
-      "id": "MP_6b0d7fe0b112e8dbdeb489d0",
-      "ref": "IMEI:52187",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128 GB",
-      "condition": "SUPERMINT",
-      "color": "WHITE",
-      "price": 59999,
-      "mrp": 69900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "Sold Out",
+      "hasBox": false,
+      "status": "In Stock",
       "addedDaysAgo": 0,
-      "firstSeenAt": "2026-11-30T13:53:36.675Z",
-      "soldAt": "2026-11-30T16:03:39.805Z",
-      "soldDaysAgo": 0
+      "firstSeenAt": "2026-11-30T16:10:13.223Z"
+    },
+    {
+      "id": "PR_lBTl8yNzk5OQ==",
+      "ref": "#NYUXE",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY BELGHORIA",
+      "brand": "Pixel",
+      "model": "PIXEL 8A 5G OBSIDIAN",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 27999,
+      "mrp": 64999,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "addedDaysAgo": 0,
+      "firstSeenAt": "2026-11-30T16:10:14.585Z"
+    },
+    {
+      "id": "PR_BST18yNDk5OQ==",
+      "ref": "#LL0SM",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY MALDA",
+      "brand": "Nothing",
+      "model": "NOTHING 4A PRO",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 24999,
+      "mrp": 42999,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "addedDaysAgo": 0,
+      "firstSeenAt": "2026-11-30T16:10:15.153Z"
+    },
+    {
+      "id": "PR_wuLi5fMTE0OTk=",
+      "ref": "#CN7PR",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY BARRACKPORE",
+      "brand": "iQOO",
+      "model": "IQOO Z10 LITE (5G) |...",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 11499,
+      "mrp": 22499,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "addedDaysAgo": 0,
+      "firstSeenAt": "2026-11-30T16:10:16.489Z"
     }
   ]
 }
