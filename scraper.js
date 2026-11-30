@@ -22,8 +22,14 @@ const MP_HEADERS = {
 function htmlHeaders(referer) {
   return {
     'User-Agent': UA,
-    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-    'Accept-Language': 'en-IN,en;q=0.9',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+    'Accept-Language': 'en-IN,en-US;q=0.9,en;q=0.8',
+    'Cache-Control': 'no-cache',
+    'Pragma': 'no-cache',
+    'Sec-Fetch-Dest': 'document',
+    'Sec-Fetch-Mode': 'navigate',
+    'Sec-Fetch-Site': 'same-origin',
+    'Upgrade-Insecure-Requests': '1',
     'Referer': referer
   };
 }
@@ -183,9 +189,12 @@ async function fetchFonexport() {
 
 async function fetchMobilePriority() {
   const uniqueMap = new Map();
+  const urls = [
+    'https://mobilepriority.in/products',
+    ...KEYWORDS.map(kw => `https://mobilepriority.in/products?search=${encodeURIComponent(kw)}`)
+  ];
 
-  for (const kw of KEYWORDS) {
-    const url = `https://mobilepriority.in/products?search=${encodeURIComponent(kw)}`;
+  for (const url of urls) {
     try {
       const res = await fetch(url, { headers: htmlHeaders('https://mobilepriority.in/') });
       if (!res.ok) continue;
@@ -211,7 +220,7 @@ async function fetchMobilePriority() {
           !/^₹/.test(l) &&
           !/mobile\s*priority/i.test(l) &&
           !/^(add\s*to\s*cart|buy\s*now|in\s*stock)$/i.test(l)
-        ) || imgAlt || kw;
+        ) || imgAlt || 'Smartphone';
 
         const branchLine = lines.find(l => /mobile\s*priority/i.test(l) || /kolkata|branch|hub/i.test(l));
         const keySource = `${href}_${model}_${price}`;
@@ -227,7 +236,7 @@ async function fetchMobilePriority() {
           ref: `#${Math.abs(Buffer.from(keySource).reduce((a, b) => ((a << 5) - a + b), 0)).toString(36).slice(-5).toUpperCase()}`,
           store: 'PR',
           branch: branchLine ? branchLine.replace(/\s+/g, ' ').toUpperCase() : 'MOBILE PRIORITY',
-          brand: kw,
+          brand: KEYWORDS.find(k => new RegExp(k, 'i').test(model)) || 'Other',
           model: model.replace(/\s+/g, ' ').trim(),
           storage: extractStorage(`${model} ${cardText}`),
           condition: /super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'),
@@ -243,7 +252,7 @@ async function fetchMobilePriority() {
         });
       });
     } catch (err) {
-      console.error(`Error fetching PR (${kw}):`, err.message);
+      console.error(`Error fetching PR:`, err.message);
     }
   }
 
@@ -252,16 +261,25 @@ async function fetchMobilePriority() {
 
 async function fetchMobileBazar() {
   const uniqueMap = new Map();
+  const urls = [
+    'https://mobilebazarapp.in/products',
+    ...KEYWORDS.map(kw => `https://mobilebazarapp.in/products?search=${encodeURIComponent(kw)}`)
+  ];
 
-  for (const kw of KEYWORDS) {
-    const url = `https://mobilebazarapp.in/products?search=${encodeURIComponent(kw)}`;
+  for (let i = 0; i < urls.length; i++) {
+    const url = urls[i];
     try {
       const res = await fetch(url, { headers: htmlHeaders('https://mobilebazarapp.in/') });
-      if (!res.ok) continue;
+      if (!res.ok) {
+        if (i === 0) console.log(`MB HTTP Status (${url}): ${res.status}`);
+        continue;
+      }
       const html = await res.text();
       const $ = cheerio.load(html);
+      const matchedCards = $('a.product-card, a[href*="/product/"]');
+      if (i === 0) console.log(`MB Main Page Cards Found: ${matchedCards.length}`);
 
-      $('a.product-card, a[href*="/product/"]').each((_, el) => {
+      matchedCards.each((_, el) => {
         const card = $(el);
         const href = card.attr('href') || '';
         const cardText = card.text().replace(/\s+/g, ' ').trim();
@@ -281,7 +299,7 @@ async function fetchMobileBazar() {
           !/^₹/.test(l) &&
           !/^quality\s*:/i.test(l) &&
           !/^(ram|storage)\s*:/i.test(l)
-        ) || kw;
+        ) || 'Smartphone';
 
         const qualityMatch = cardText.match(/Quality\s*:\s*([A-Za-z\s]+?)(?=\s+(?:ram|storage|₹)|$)/i);
         const condition = qualityMatch
@@ -293,7 +311,7 @@ async function fetchMobileBazar() {
           ref: `#${String(prodId).slice(-6).toUpperCase()}`,
           store: 'MB',
           branch: 'MOBILE BAZAR',
-          brand: kw,
+          brand: KEYWORDS.find(k => new RegExp(k, 'i').test(model)) || 'Other',
           model: model.replace(/\s+/g, ' ').trim(),
           storage: extractStorage(`${model} ${cardText}`),
           condition,
@@ -309,7 +327,7 @@ async function fetchMobileBazar() {
         });
       });
     } catch (err) {
-      console.error(`Error fetching MB (${kw}):`, err.message);
+      console.error(`Error fetching MB (${url}):`, err.message);
     }
   }
 
