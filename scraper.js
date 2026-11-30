@@ -10,12 +10,23 @@ const KEYWORDS = [
   'Realme', 'Xiaomi', 'Redmi', 'Pixel', 'Nothing', 'Motorola', 'iQOO'
 ];
 
-const FETCH_HEADERS = {
-  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36',
-  'Accept': 'application/json, text/html, */*',
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
+
+const MP_HEADERS = {
+  'User-Agent': UA,
+  'Accept': 'application/json',
   'Origin': 'https://www.mobiplex.in',
   'Referer': 'https://www.mobiplex.in/'
 };
+
+function htmlHeaders(referer) {
+  return {
+    'User-Agent': UA,
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'en-IN,en;q=0.9',
+    'Referer': referer
+  };
+}
 
 function extractStorage(text) {
   const match = String(text || '').match(/\b(32|64|128|256|512|1024)\s*(gb|tb)\b/i) || String(text || '').match(/\b(1|2)\s*tb\b/i);
@@ -48,7 +59,7 @@ async function fetchMobiPlex() {
   for (const kw of KEYWORDS) {
     const url = `https://api.mobiplex.in/api/customer/search/get-searchProducts/${encodeURIComponent(kw)}`;
     try {
-      const res = await fetch(url, { headers: FETCH_HEADERS });
+      const res = await fetch(url, { headers: MP_HEADERS });
       if (!res.ok) continue;
       const data = await res.json();
       const items = Array.isArray(data) ? data : (data.products || data.data || []);
@@ -100,12 +111,7 @@ async function fetchFonexport() {
   for (const kw of KEYWORDS) {
     const url = `https://fonexport.in/search?q=${encodeURIComponent(kw)}&type=mobiles`;
     try {
-      const res = await fetch(url, {
-        headers: {
-          ...FETCH_HEADERS,
-          'Referer': 'https://fonexport.in/'
-        }
-      });
+      const res = await fetch(url, { headers: htmlHeaders('https://fonexport.in/') });
       if (!res.ok) continue;
       const html = await res.text();
       const $ = cheerio.load(html);
@@ -118,10 +124,7 @@ async function fetchFonexport() {
         if (!rawKey) return;
 
         const cardText = card.text().replace(/\s+/g, ' ').trim();
-        const lines = card.text()
-          .split('\n')
-          .map(s => s.trim())
-          .filter(Boolean);
+        const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
 
         const imgAlt = card.find('img').attr('alt') || '';
         const model = lines.find(l =>
@@ -184,12 +187,7 @@ async function fetchMobilePriority() {
   for (const kw of KEYWORDS) {
     const url = `https://mobilepriority.in/products?search=${encodeURIComponent(kw)}`;
     try {
-      const res = await fetch(url, {
-        headers: {
-          ...FETCH_HEADERS,
-          'Referer': 'https://mobilepriority.in/'
-        }
-      });
+      const res = await fetch(url, { headers: htmlHeaders('https://mobilepriority.in/') });
       if (!res.ok) continue;
       const html = await res.text();
       const $ = cheerio.load(html);
@@ -205,11 +203,7 @@ async function fetchMobilePriority() {
         const price = extractPrice(cardText);
         if (!price) return;
 
-        const lines = card.text()
-          .split('\n')
-          .map(s => s.trim())
-          .filter(Boolean);
-
+        const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
         const href = card.attr('href') || card.find('a').first().attr('href') || '';
         const imgAlt = card.find('img').attr('alt') || '';
         const model = lines.find(l =>
@@ -262,55 +256,41 @@ async function fetchMobileBazar() {
   for (const kw of KEYWORDS) {
     const url = `https://mobilebazarapp.in/products?search=${encodeURIComponent(kw)}`;
     try {
-      const res = await fetch(url, {
-        headers: {
-          ...FETCH_HEADERS,
-          'Referer': 'https://mobilebazarapp.in/'
-        }
-      });
+      const res = await fetch(url, { headers: htmlHeaders('https://mobilebazarapp.in/') });
       if (!res.ok) continue;
       const html = await res.text();
       const $ = cheerio.load(html);
 
-      const cards = $('a[href*="/product"], a[href*="/products/"], .product-card, [class*="product"], .card').filter((_, el) => {
-        const txt = $(el).text().replace(/\s+/g, ' ').trim();
-        return /₹\s*[\d,]+/.test(txt) && txt.length > 10 && txt.length < 600;
-      });
-
-      cards.each((_, el) => {
+      $('a.product-card, a[href*="/product/"]').each((_, el) => {
         const card = $(el);
+        const href = card.attr('href') || '';
         const cardText = card.text().replace(/\s+/g, ' ').trim();
         const price = extractPrice(cardText);
         if (!price) return;
 
-        const lines = card.text()
-          .split('\n')
-          .map(s => s.trim())
-          .filter(Boolean);
+        const idMatch = href.match(/\/product\/[^/]+\/(\d+)/i);
+        const prodId = idMatch ? idMatch[1] : href.replace(/[^a-zA-Z0-9]/g, '').slice(-12);
+        const id = `MB_${prodId}`;
+        if (uniqueMap.has(id)) return;
 
-        const href = card.attr('href') || card.find('a').first().attr('href') || '';
-        const imgAlt = card.find('img').attr('alt') || '';
-        const model = lines.find(l =>
+        const imgAlt = (card.find('img').attr('alt') || '').trim();
+        const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
+        const model = imgAlt || lines.find(l =>
           l.length > 3 &&
           !/^\d+%?\s*OFF$/i.test(l) &&
           !/^₹/.test(l) &&
           !/^quality\s*:/i.test(l) &&
-          !/^(ram|storage)\s*:/i.test(l) &&
-          !/^(add\s*to\s*cart|buy\s*now|in\s*stock)$/i.test(l)
-        ) || imgAlt || kw;
+          !/^(ram|storage)\s*:/i.test(l)
+        ) || kw;
 
-        const qualityLine = lines.find(l => /^quality\s*:/i.test(l));
-        const condition = qualityLine
-          ? qualityLine.replace(/^quality\s*:/i, '').trim().toUpperCase()
+        const qualityMatch = cardText.match(/Quality\s*:\s*([A-Za-z\s]+?)(?=\s+(?:ram|storage|₹)|$)/i);
+        const condition = qualityMatch
+          ? qualityMatch[1].trim().toUpperCase()
           : (/super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'));
-
-        const keySource = `${href}_${model}_${price}`;
-        const id = `MB_${Buffer.from(keySource).toString('base64').slice(-14)}`;
-        if (uniqueMap.has(id)) return;
 
         uniqueMap.set(id, {
           id,
-          ref: `#${Math.abs(Buffer.from(keySource).reduce((a, b) => ((a << 5) - a + b), 0)).toString(36).slice(-5).toUpperCase()}`,
+          ref: `#${String(prodId).slice(-6).toUpperCase()}`,
           store: 'MB',
           branch: 'MOBILE BAZAR',
           brand: kw,
