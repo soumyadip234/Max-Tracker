@@ -1,0 +1,11 @@
+{
+  "name": "max-tracker-sync",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync": "node scraper.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
