@@ -1,20 +1,39 @@
 import fs from 'fs';
 import path from 'path';
+import * as cheerio from 'cheerio';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 const DATA_FILE = path.join(DATA_DIR, 'inventory.json');
 
-const MP_KEYWORDS = [
+const KEYWORDS = [
   'iPhone', 'Samsung', 'OnePlus', 'Vivo', 'Oppo',
   'Realme', 'Xiaomi', 'Redmi', 'Pixel', 'Nothing', 'Motorola', 'iQOO'
 ];
 
-function extractStorage(item) {
-  if (item.storage) return item.storage;
-  if (item.rom) return item.rom;
-  const text = `${item.name || ''} ${item.slug || ''}`;
-  const match = text.match(/\b(32|64|128|256|512|1024)\s*(gb|tb)\b/i) || text.match(/\b(1|2)\s*tb\b/i);
+const FETCH_HEADERS = {
+  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36',
+  'Accept': 'application/json, text/html, */*',
+  'Origin': 'https://www.mobiplex.in',
+  'Referer': 'https://www.mobiplex.in/'
+};
+
+function extractStorage(text) {
+  const match = String(text || '').match(/\b(32|64|128|256|512|1024)\s*(gb|tb)\b/i) || String(text || '').match(/\b(1|2)\s*tb\b/i);
   return match ? match[0].toUpperCase().replace(/\s+/g, ' ') : '—';
+}
+
+function extractPrice(text) {
+  const matches = [...String(text || '').matchAll(/₹\s*([\d,]+)/g)];
+  if (!matches.length) return 0;
+  const nums = matches.map(m => parseInt(m[1].replace(/,/g, ''), 10)).filter(n => !Number.isNaN(n) && n > 500);
+  return nums.length ? Math.min(...nums) : 0;
+}
+
+function extractMrp(text, price) {
+  const matches = [...String(text || '').matchAll(/₹\s*([\d,]+)/g)];
+  const nums = matches.map(m => parseInt(m[1].replace(/,/g, ''), 10)).filter(n => !Number.isNaN(n) && n > 500);
+  const maxVal = nums.length ? Math.max(...nums) : price;
+  return maxVal >= price ? maxVal : price;
 }
 
 function daysBetween(isoDate) {
@@ -26,24 +45,16 @@ function daysBetween(isoDate) {
 async function fetchMobiPlex() {
   const uniqueMap = new Map();
 
-  for (const kw of MP_KEYWORDS) {
+  for (const kw of KEYWORDS) {
     const url = `https://api.mobiplex.in/api/customer/search/get-searchProducts/${encodeURIComponent(kw)}`;
     try {
-      const res = await fetch(url, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-          'Accept': 'application/json',
-          'Origin': 'https://www.mobiplex.in',
-          'Referer': 'https://www.mobiplex.in/'
-        }
-      });
+      const res = await fetch(url, { headers: FETCH_HEADERS });
       if (!res.ok) continue;
       const data = await res.json();
       const items = Array.isArray(data) ? data : (data.products || data.data || []);
 
       for (const item of items) {
-        if (!item || !item._id) continue;
-        if (item.active === false) continue;
+        if (!item || !item._id || item.active === false) continue;
 
         const id = `MP_${item._id}`;
         if (uniqueMap.has(id)) continue;
@@ -62,7 +73,7 @@ async function fetchMobiPlex() {
           branch: branchName,
           brand: (typeof item.brand === 'object' ? item.brand?.name : item.brand) || kw,
           model: item.name || 'Unknown Model',
-          storage: extractStorage(item),
+          storage: extractStorage(item.storage || item.rom || `${item.name || ''} ${item.slug || ''}`),
           condition: item.condition ? String(item.condition).toUpperCase() : 'GOOD',
           color: item.colour || item.color || '',
           price,
@@ -83,6 +94,90 @@ async function fetchMobiPlex() {
   return Array.from(uniqueMap.values());
 }
 
+async function fetchFonexport() {
+  const uniqueMap = new Map();
+
+  for (const kw of KEYWORDS) {
+    const url = `https://fonexport.in/search?q=${encodeURIComponent(kw)}&type=mobiles`;
+    try {
+      const res = await fetch(url, {
+        headers: {
+          ...FETCH_HEADERS,
+          'Referer': 'https://fonexport.in/'
+        }
+      });
+      if (!res.ok) continue;
+      const html = await res.text();
+      const $ = cheerio.load(html);
+
+      $('a[href*="/product/"]').each((_, el) => {
+        const card = $(el);
+        const href = card.attr('href') || '';
+        const slugMatch = href.match(/\/product\/([^/?#]+)/i);
+        const rawKey = slugMatch ? slugMatch[1] : href;
+        if (!rawKey) return;
+
+        const cardText = card.text().replace(/\s+/g, ' ').trim();
+        const lines = card.text()
+          .split('\n')
+          .map(s => s.trim())
+          .filter(Boolean);
+
+        const imgAlt = card.find('img').attr('alt') || '';
+        const model = lines.find(l =>
+          l.length > 3 &&
+          !/^\d+%?\s*OFF$/i.test(l) &&
+          !/^₹/.test(l) &&
+          !/^quality\s*:/i.test(l) &&
+          !/^buy\s*now$/i.test(l)
+        ) || imgAlt || kw;
+
+        const id = `FE_${rawKey}_${model.slice(0, 18)}`;
+        if (uniqueMap.has(id)) return;
+
+        const qualityLine = lines.find(l => /^quality\s*:/i.test(l));
+        const condition = qualityLine
+          ? qualityLine.replace(/^quality\s*:/i, '').trim().toUpperCase()
+          : 'GOOD';
+
+        const price = extractPrice(cardText);
+        const mrp = extractMrp(cardText, price);
+        const branchLine = lines.find(l =>
+          /^[A-Z][A-Z\s-]{2,20}$/.test(l) &&
+          !/^(APPLE|SAMSUNG|ONEPLUS|VIVO|OPPO|REALME|XIAOMI|REDMI|PIXEL|NOTHING|MOTOROLA|IQOO|MINT|SUPER MINT|GOOD|FAIR|OFF)$/i.test(l)
+        );
+        const colorLine = lines.find(l =>
+          /^(BLACK|WHITE|BLUE|TEAL|PINK|GOLD|SILVER|TITANIUM|PURPLE|GREEN|RED|GREY|GRAY|YELLOW|NATURAL|STARLIGHT|MIDNIGHT)$/i.test(l)
+        );
+
+        uniqueMap.set(id, {
+          id,
+          ref: `#${rawKey.slice(-6).toUpperCase()}`,
+          store: 'FE',
+          branch: branchLine ? `FONEXPORT (${branchLine.trim()})` : 'FONEXPORT',
+          brand: kw,
+          model,
+          storage: extractStorage(`${model} ${cardText}`),
+          condition,
+          color: colorLine || '',
+          price,
+          mrp,
+          battery: null,
+          warranty: '',
+          hasBox: /box/i.test(cardText),
+          status: 'In Stock',
+          addedDaysAgo: 0,
+          firstSeenAt: new Date().toISOString()
+        });
+      });
+    } catch (err) {
+      console.error(`Error fetching FE (${kw}):`, err.message);
+    }
+  }
+
+  return Array.from(uniqueMap.values());
+}
+
 async function run() {
   let prevProducts = [];
   if (fs.existsSync(DATA_FILE)) {
@@ -92,12 +187,13 @@ async function run() {
     } catch {}
   }
 
-  console.log('Fetching MobiPlex (MP)...');
-  const liveMP = await fetchMobiPlex();
-  console.log(`Fetched ${liveMP.length} live devices from MobiPlex.`);
+  console.log('Fetching MobiPlex (MP) and Fonexport (FE)...');
+  const [liveMP, liveFE] = await Promise.all([fetchMobiPlex(), fetchFonexport()]);
+  const liveAll = [...liveMP, ...liveFE];
+  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, Total Live: ${liveAll.length}`);
 
-  const liveIds = new Set(liveMP.map(p => p.id));
-  const finalProducts = [...liveMP];
+  const liveIds = new Set(liveAll.map(p => p.id));
+  const finalProducts = [...liveAll];
 
   for (const old of prevProducts) {
     if (!liveIds.has(old.id)) {
