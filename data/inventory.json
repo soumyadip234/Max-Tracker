@@ -1,0 +1,27 @@
+{
+  "lastUpdated": "08:40 pm",
+  "lastUpdatedISO": "2026-11-30T15:10:10.184Z",
+  "stats": {
+    "totalInventory": 0,
+    "listedToday": 0,
+    "soldToday": 0,
+    "todayRevenue": 0
+  },
+  "stores": {
+    "MP": 0,
+    "MB": 0,
+    "FE": 0,
+    "PR": 0,
+    "MX": 0
+  },
+  "velocity7Days": [
+    {
+      "date": "2026-11-30",
+      "day": "TODAY",
+      "label": "MON",
+      "listed": 0,
+      "sold": 0
+    }
+  ],
+  "products": []
+}
