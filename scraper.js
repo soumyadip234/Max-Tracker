@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { execFileSync } from 'child_process';
 import * as cheerio from 'cheerio';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
@@ -24,14 +25,45 @@ function htmlHeaders(referer) {
     'User-Agent': UA,
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
     'Accept-Language': 'en-IN,en-US;q=0.9,en;q=0.8',
-    'Cache-Control': 'no-cache',
-    'Pragma': 'no-cache',
-    'Sec-Fetch-Dest': 'document',
-    'Sec-Fetch-Mode': 'navigate',
-    'Sec-Fetch-Site': 'same-origin',
-    'Upgrade-Insecure-Requests': '1',
     'Referer': referer
   };
+}
+
+function fetchWithCurl(url, referer, cookieFile) {
+  try {
+    const args = [
+      '-sS', '-L', '--compressed', '--max-time', '20',
+      '-w', '\n__STATUS__:%{http_code}',
+      '-A', UA,
+      '-H', 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+      '-H', 'Accept-Language: en-IN,en-US;q=0.9,en;q=0.8',
+      '-H', 'sec-ch-ua: "Chromium";v="128", "Not;A=Brand";v="24", "Google Chrome";v="128"',
+      '-H', 'sec-ch-ua-mobile: ?0',
+      '-H', 'sec-ch-ua-platform: "Windows"',
+      '-H', 'Upgrade-Insecure-Requests: 1',
+      '-H', `Referer: ${referer}`
+    ];
+
+    if (cookieFile) {
+      args.push('-c', cookieFile, '-b', cookieFile);
+    }
+
+    args.push(url);
+
+    const out = execFileSync('curl', args, {
+      encoding: 'utf8',
+      maxBuffer: 10 * 1024 * 1024
+    });
+
+    const marker = '\n__STATUS__:';
+    const idx = out.lastIndexOf(marker);
+    if (idx === -1) return { status: 0, html: '' };
+    const html = out.slice(0, idx);
+    const status = parseInt(out.slice(idx + marker.length).trim(), 10) || 0;
+    return { status, html };
+  } catch (err) {
+    return { status: 0, html: '', error: err.message };
+  }
 }
 
 function extractStorage(text) {
@@ -261,6 +293,11 @@ async function fetchMobilePriority() {
 
 async function fetchMobileBazar() {
   const uniqueMap = new Map();
+  const cookieFile = '/tmp/mb_cookies.txt';
+
+  // Warm up session cookie on homepage first
+  fetchWithCurl('https://mobilebazarapp.in/', 'https://www.google.com/', cookieFile);
+
   const urls = [
     'https://mobilebazarapp.in/products',
     ...KEYWORDS.map(kw => `https://mobilebazarapp.in/products?search=${encodeURIComponent(kw)}`)
@@ -268,67 +305,69 @@ async function fetchMobileBazar() {
 
   for (let i = 0; i < urls.length; i++) {
     const url = urls[i];
-    try {
-      const res = await fetch(url, { headers: htmlHeaders('https://mobilebazarapp.in/') });
-      if (!res.ok) {
-        if (i === 0) console.log(`MB HTTP Status (${url}): ${res.status}`);
-        continue;
+    const { status, html, error } = fetchWithCurl(url, 'https://mobilebazarapp.in/', cookieFile);
+
+    if (status !== 200 || !html) {
+      if (i === 0) {
+        const titleMatch = String(html || '').match(/<title[^>]*>([^<]+)<\/title>/i);
+        const reason = titleMatch ? titleMatch[1].trim() : (error || String(html || '').slice(0, 120).replace(/\s+/g, ' '));
+        console.log(`MB Curl Status (${status}): ${reason}`);
+        if (status === 403) break;
       }
-      const html = await res.text();
-      const $ = cheerio.load(html);
-      const matchedCards = $('a.product-card, a[href*="/product/"]');
-      if (i === 0) console.log(`MB Main Page Cards Found: ${matchedCards.length}`);
-
-      matchedCards.each((_, el) => {
-        const card = $(el);
-        const href = card.attr('href') || '';
-        const cardText = card.text().replace(/\s+/g, ' ').trim();
-        const price = extractPrice(cardText);
-        if (!price) return;
-
-        const idMatch = href.match(/\/product\/[^/]+\/(\d+)/i);
-        const prodId = idMatch ? idMatch[1] : href.replace(/[^a-zA-Z0-9]/g, '').slice(-12);
-        const id = `MB_${prodId}`;
-        if (uniqueMap.has(id)) return;
-
-        const imgAlt = (card.find('img').attr('alt') || '').trim();
-        const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
-        const model = imgAlt || lines.find(l =>
-          l.length > 3 &&
-          !/^\d+%?\s*OFF$/i.test(l) &&
-          !/^₹/.test(l) &&
-          !/^quality\s*:/i.test(l) &&
-          !/^(ram|storage)\s*:/i.test(l)
-        ) || 'Smartphone';
-
-        const qualityMatch = cardText.match(/Quality\s*:\s*([A-Za-z\s]+?)(?=\s+(?:ram|storage|₹)|$)/i);
-        const condition = qualityMatch
-          ? qualityMatch[1].trim().toUpperCase()
-          : (/super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'));
-
-        uniqueMap.set(id, {
-          id,
-          ref: `#${String(prodId).slice(-6).toUpperCase()}`,
-          store: 'MB',
-          branch: 'MOBILE BAZAR',
-          brand: KEYWORDS.find(k => new RegExp(k, 'i').test(model)) || 'Other',
-          model: model.replace(/\s+/g, ' ').trim(),
-          storage: extractStorage(`${model} ${cardText}`),
-          condition,
-          color: '',
-          price,
-          mrp: extractMrp(cardText, price),
-          battery: null,
-          warranty: '',
-          hasBox: /box/i.test(cardText),
-          status: 'In Stock',
-          addedDaysAgo: 0,
-          firstSeenAt: new Date().toISOString()
-        });
-      });
-    } catch (err) {
-      console.error(`Error fetching MB (${url}):`, err.message);
+      continue;
     }
+
+    const $ = cheerio.load(html);
+    const matchedCards = $('a.product-card, a[href*="/product/"]');
+    if (i === 0) console.log(`MB Curl OK! Cards Found: ${matchedCards.length}`);
+
+    matchedCards.each((_, el) => {
+      const card = $(el);
+      const href = card.attr('href') || '';
+      const cardText = card.text().replace(/\s+/g, ' ').trim();
+      const price = extractPrice(cardText);
+      if (!price) return;
+
+      const idMatch = href.match(/\/product\/[^/]+\/(\d+)/i);
+      const prodId = idMatch ? idMatch[1] : href.replace(/[^a-zA-Z0-9]/g, '').slice(-12);
+      const id = `MB_${prodId}`;
+      if (uniqueMap.has(id)) return;
+
+      const imgAlt = (card.find('img').attr('alt') || '').trim();
+      const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
+      const model = imgAlt || lines.find(l =>
+        l.length > 3 &&
+        !/^\d+%?\s*OFF$/i.test(l) &&
+        !/^₹/.test(l) &&
+        !/^quality\s*:/i.test(l) &&
+        !/^(ram|storage)\s*:/i.test(l)
+      ) || 'Smartphone';
+
+      const qualityMatch = cardText.match(/Quality\s*:\s*([A-Za-z\s]+?)(?=\s+(?:ram|storage|₹)|$)/i);
+      const condition = qualityMatch
+        ? qualityMatch[1].trim().toUpperCase()
+        : (/super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'));
+
+      uniqueMap.set(id, {
+        id,
+        ref: `#${String(prodId).slice(-6).toUpperCase()}`,
+        store: 'MB',
+        branch: 'MOBILE BAZAR',
+        brand: KEYWORDS.find(k => new RegExp(k, 'i').test(model)) || 'Other',
+        model: model.replace(/\s+/g, ' ').trim(),
+        storage: extractStorage(`${model} ${cardText}`),
+        condition,
+        color: '',
+        price,
+        mrp: extractMrp(cardText, price),
+        battery: null,
+        warranty: '',
+        hasBox: /box/i.test(cardText),
+        status: 'In Stock',
+        addedDaysAgo: 0,
+        firstSeenAt: new Date().toISOString()
+      });
+    });
   }
 
   return Array.from(uniqueMap.values());
