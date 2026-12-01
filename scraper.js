@@ -1,6 +1,5 @@
 import fs from 'fs';
 import path from 'path';
-import { execFileSync } from 'child_process';
 import * as cheerio from 'cheerio';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
@@ -20,6 +19,17 @@ const MP_HEADERS = {
   'Referer': 'https://www.mobiplex.in/'
 };
 
+const BRAND_ONLY_RE = /^(apple|samsung|oneplus|vivo|oppo|realme|xiaomi|redmi|poco|pixel|google|nothing|motorola|moto|iqoo|nokia|honor|huawei|asus|sony|tecno|infinix|lava)$/i;
+
+const COLOR_WORD_RE = /\b(black|white|blue|teal|pink|gold|silver|titanium|purple|green|red|grey|gray|yellow|natural|starlight|midnight|orange|amber|graphite|sierra|alpine|space|phantom|cream|lavender|violet|coral|ultramarine|desert|obsidian|porcelain|hazel|onyx|cobalt|marble|jade|emerald|cyan|beige|brown|peach|lime|aqua|navy|glacier|frost|pearl|copper|platinum|slate|charcoal|ivory|ruby|indigo|maroon|olive|burgundy|sage|lilac|bora|awesome|dark|light|deep|mystic|aurora|sunset|ocean|forest|cloud|sand|stone|champagne|bronze|rose)\b/i;
+
+function isColorText(text) {
+  const clean = String(text || '').trim();
+  if (!clean || clean.length > 26 || /\d/.test(clean)) return false;
+  const words = clean.split(/\s+/);
+  return words.length <= 3 && words.every(w => COLOR_WORD_RE.test(w));
+}
+
 function htmlHeaders(referer) {
   return {
     'User-Agent': UA,
@@ -29,46 +39,29 @@ function htmlHeaders(referer) {
   };
 }
 
-function fetchWithCurl(url, referer, cookieFile) {
-  try {
-    const args = [
-      '-sS', '-L', '--compressed', '--max-time', '20',
-      '-w', '\n__STATUS__:%{http_code}',
-      '-A', UA,
-      '-H', 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
-      '-H', 'Accept-Language: en-IN,en-US;q=0.9,en;q=0.8',
-      '-H', 'sec-ch-ua: "Chromium";v="128", "Not;A=Brand";v="24", "Google Chrome";v="128"',
-      '-H', 'sec-ch-ua-mobile: ?0',
-      '-H', 'sec-ch-ua-platform: "Windows"',
-      '-H', 'Upgrade-Insecure-Requests: 1',
-      '-H', `Referer: ${referer}`
-    ];
+function getISTDateKey(dateInput = new Date()) {
+  const d = new Date(dateInput);
+  if (Number.isNaN(d.getTime())) return '';
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(d);
+}
 
-    if (cookieFile) {
-      args.push('-c', cookieFile, '-b', cookieFile);
-    }
-
-    args.push(url);
-
-    const out = execFileSync('curl', args, {
-      encoding: 'utf8',
-      maxBuffer: 10 * 1024 * 1024
-    });
-
-    const marker = '\n__STATUS__:';
-    const idx = out.lastIndexOf(marker);
-    if (idx === -1) return { status: 0, html: '' };
-    const html = out.slice(0, idx);
-    const status = parseInt(out.slice(idx + marker.length).trim(), 10) || 0;
-    return { status, html };
-  } catch (err) {
-    return { status: 0, html: '', error: err.message };
-  }
+function daysDiffIST(isoDate) {
+  if (!isoDate) return 0;
+  const targetKey = getISTDateKey(isoDate);
+  const todayKey = getISTDateKey(new Date());
+  if (!targetKey || !todayKey) return 0;
+  const diffMs = new Date(`${todayKey}T00:00:00Z`).getTime() - new Date(`${targetKey}T00:00:00Z`).getTime();
+  return Math.max(0, Math.round(diffMs / (1000 * 60 * 60 * 24)));
 }
 
 function extractStorage(text) {
   const match = String(text || '').match(/\b(32|64|128|256|512|1024)\s*(gb|tb)\b/i) || String(text || '').match(/\b(1|2)\s*tb\b/i);
-  return match ? match[0].toUpperCase().replace(/\s+/g, ' ') : '—';
+  return match ? match[0].toUpperCase().replace(/\s+/g, '') : '—';
 }
 
 function extractPrice(text) {
@@ -83,12 +76,6 @@ function extractMrp(text, price) {
   const nums = matches.map(m => parseInt(m[1].replace(/,/g, ''), 10)).filter(n => !Number.isNaN(n) && n > 500);
   const maxVal = nums.length ? Math.max(...nums) : price;
   return maxVal >= price ? maxVal : price;
-}
-
-function daysBetween(isoDate) {
-  if (!isoDate) return 0;
-  const diff = Date.now() - new Date(isoDate).getTime();
-  return Math.max(0, Math.floor(diff / (1000 * 60 * 60 * 24)));
 }
 
 async function fetchMobiPlex() {
@@ -112,8 +99,10 @@ async function fetchMobiPlex() {
         const mrp = Number(item.boxMrp || item.mrp || price);
         const battery = item.batteryCondition ? parseInt(item.batteryCondition, 10) : null;
         const branchName = typeof item.branch === 'object' && item.branch?.name
-          ? item.branch.name
+          ? String(item.branch.name).trim().toUpperCase()
           : (item.country ? `MOBIPLEX (${String(item.country).toUpperCase()})` : 'MOBIPLEX');
+
+        const createdIso = item.createdAt || new Date().toISOString();
 
         uniqueMap.set(id, {
           id,
@@ -131,8 +120,7 @@ async function fetchMobiPlex() {
           warranty: item.warranty || '',
           hasBox: Boolean(item.boxMrp),
           status: 'In Stock',
-          addedDaysAgo: daysBetween(item.createdAt),
-          firstSeenAt: item.createdAt || new Date().toISOString()
+          firstSeenAt: createdIso
         });
       }
     } catch (err) {
@@ -162,52 +150,72 @@ async function fetchFonexport() {
         if (!rawKey) return;
 
         const cardText = card.text().replace(/\s+/g, ' ').trim();
+        const price = extractPrice(cardText);
+        if (!price) return;
+
         const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
+        const imgAlt = (card.find('img').attr('alt') || '').trim();
 
-        const imgAlt = card.find('img').attr('alt') || '';
-        const model = lines.find(l =>
-          l.length > 3 &&
-          !/^\d+%?\s*OFF$/i.test(l) &&
-          !/^₹/.test(l) &&
-          !/^quality\s*:/i.test(l) &&
-          !/^buy\s*now$/i.test(l)
-        ) || imgAlt || kw;
+        const isIgnoredModelLine = (l) => (
+          l.length < 3 ||
+          BRAND_ONLY_RE.test(l) ||
+          isColorText(l) ||
+          /^\d+%?\s*OFF$/i.test(l) ||
+          /^₹/.test(l) ||
+          /^quality\s*:/i.test(l) ||
+          /^(ram|storage)\s*:/i.test(l) ||
+          /^(\d+\s*\/\s*)?(32|64|128|256|512|1024)\s*(gb|tb)$/i.test(l) ||
+          /^(super\s*mint|mint|good|fair|excellent|like\s*new|buy\s*now|add\s*to\s*cart|in\s*stock|out\s*of\s*stock|view\s*details)$/i.test(l)
+        );
 
-        const id = `FE_${rawKey}_${model.slice(0, 18)}`;
+        const headingText = card
+          .find('h1, h2, h3, h4, h5, h6, [class*="title"], [class*="name"]')
+          .toArray()
+          .map(node => $(node).text().replace(/\s+/g, ' ').trim())
+          .find(txt => !isIgnoredModelLine(txt));
+
+        const lineModel = lines.find(l => !isIgnoredModelLine(l));
+        const rawModel = headingText || (imgAlt && !isIgnoredModelLine(imgAlt) ? imgAlt : '') || lineModel || kw;
+        const brandLine = lines.find(l => BRAND_ONLY_RE.test(l)) || kw;
+        const model = new RegExp(`^${brandLine}\\b`, 'i').test(rawModel) || /iphone|galaxy|pixel|oneplus|redmi|realme|vivo|oppo|nothing|moto|iqoo/i.test(rawModel)
+          ? rawModel
+          : `${brandLine} ${rawModel}`;
+
+        const id = `FE_${rawKey}`;
         if (uniqueMap.has(id)) return;
 
         const qualityLine = lines.find(l => /^quality\s*:/i.test(l));
         const condition = qualityLine
           ? qualityLine.replace(/^quality\s*:/i, '').trim().toUpperCase()
-          : 'GOOD';
+          : (/super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'));
 
-        const price = extractPrice(cardText);
-        const mrp = extractMrp(cardText, price);
+        const colorLine = lines.find(l => isColorText(l)) || '';
+
         const branchLine = lines.find(l =>
-          /^[A-Z][A-Z\s-]{2,20}$/.test(l) &&
-          !/^(APPLE|SAMSUNG|ONEPLUS|VIVO|OPPO|REALME|XIAOMI|REDMI|PIXEL|NOTHING|MOTOROLA|IQOO|MINT|SUPER MINT|GOOD|FAIR|OFF)$/i.test(l)
-        );
-        const colorLine = lines.find(l =>
-          /^(BLACK|WHITE|BLUE|TEAL|PINK|GOLD|SILVER|TITANIUM|PURPLE|GREEN|RED|GREY|GRAY|YELLOW|NATURAL|STARLIGHT|MIDNIGHT)$/i.test(l)
+          /^[A-Z][A-Z\s-]{2,22}$/.test(l) &&
+          l.toLowerCase() !== rawModel.toLowerCase() &&
+          !BRAND_ONLY_RE.test(l) &&
+          !isColorText(l) &&
+          !/^(MINT|SUPER\s*MINT|GOOD|FAIR|EXCELLENT|LIKE\s*NEW|OFF|NEW|IN\s*STOCK|OUT\s*OF\s*STOCK|BUY\s*NOW|BOX|BILL|CHARGER|WARRANTY|MOBILE|MOBILES|SMARTPHONE)$/i.test(l) &&
+          !/(IPHONE|GALAXY|NORD|PIXEL|REDMI|NOTE|PRO|MAX|PLUS|ULTRA|MINI|LITE|FOLD|FLIP|EDGE|NEO)/i.test(l)
         );
 
         uniqueMap.set(id, {
           id,
           ref: `#${rawKey.slice(-6).toUpperCase()}`,
           store: 'FE',
-          branch: branchLine ? `FONEXPORT (${branchLine.trim()})` : 'FONEXPORT',
-          brand: kw,
-          model,
+          branch: branchLine ? branchLine.trim().toUpperCase() : 'FONEXPORT',
+          brand: brandLine,
+          model: model.replace(/\s+/g, ' ').trim(),
           storage: extractStorage(`${model} ${cardText}`),
           condition,
-          color: colorLine || '',
+          color: colorLine,
           price,
-          mrp,
+          mrp: extractMrp(cardText, price),
           battery: null,
           warranty: '',
           hasBox: /box/i.test(cardText),
           status: 'In Stock',
-          addedDaysAgo: 0,
           firstSeenAt: new Date().toISOString()
         });
       });
@@ -249,6 +257,7 @@ async function fetchMobilePriority() {
         const imgAlt = card.find('img').attr('alt') || '';
         const model = lines.find(l =>
           l.length > 3 &&
+          !BRAND_ONLY_RE.test(l) &&
           !/^₹/.test(l) &&
           !/mobile\s*priority/i.test(l) &&
           !/^(add\s*to\s*cart|buy\s*now|in\s*stock)$/i.test(l)
@@ -259,9 +268,7 @@ async function fetchMobilePriority() {
         const id = `PR_${Buffer.from(keySource).toString('base64').slice(-14)}`;
         if (uniqueMap.has(id)) return;
 
-        const colorLine = lines.find(l =>
-          /^(BLACK|WHITE|BLUE|TEAL|PINK|GOLD|SILVER|TITANIUM|PURPLE|GREEN|RED|GREY|GRAY|YELLOW|NATURAL|STARLIGHT|MIDNIGHT)$/i.test(l)
-        );
+        const colorLine = lines.find(l => isColorText(l)) || '';
 
         uniqueMap.set(id, {
           id,
@@ -272,14 +279,13 @@ async function fetchMobilePriority() {
           model: model.replace(/\s+/g, ' ').trim(),
           storage: extractStorage(`${model} ${cardText}`),
           condition: /super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'),
-          color: colorLine || '',
+          color: colorLine,
           price,
           mrp: extractMrp(cardText, price),
           battery: null,
           warranty: '',
           hasBox: /box/i.test(cardText),
           status: 'In Stock',
-          addedDaysAgo: 0,
           firstSeenAt: new Date().toISOString()
         });
       });
@@ -291,86 +297,37 @@ async function fetchMobilePriority() {
   return Array.from(uniqueMap.values());
 }
 
-async function fetchMobileBazar() {
-  const uniqueMap = new Map();
-  const cookieFile = '/tmp/mb_cookies.txt';
+function buildDailyVelocity(products, days = 7) {
+  const todayKey = getISTDateKey(new Date());
+  const baseMs = new Date(`${todayKey}T00:00:00Z`).getTime();
+  const buckets = [];
+  const map = new Map();
 
-  // Warm up session cookie on homepage first
-  fetchWithCurl('https://mobilebazarapp.in/', 'https://www.google.com/', cookieFile);
-
-  const urls = [
-    'https://mobilebazarapp.in/products',
-    ...KEYWORDS.map(kw => `https://mobilebazarapp.in/products?search=${encodeURIComponent(kw)}`)
-  ];
-
-  for (let i = 0; i < urls.length; i++) {
-    const url = urls[i];
-    const { status, html, error } = fetchWithCurl(url, 'https://mobilebazarapp.in/', cookieFile);
-
-    if (status !== 200 || !html) {
-      if (i === 0) {
-        const titleMatch = String(html || '').match(/<title[^>]*>([^<]+)<\/title>/i);
-        const reason = titleMatch ? titleMatch[1].trim() : (error || String(html || '').slice(0, 120).replace(/\s+/g, ' '));
-        console.log(`MB Curl Status (${status}): ${reason}`);
-        if (status === 403) break;
-      }
-      continue;
-    }
-
-    const $ = cheerio.load(html);
-    const matchedCards = $('a.product-card, a[href*="/product/"]');
-    if (i === 0) console.log(`MB Curl OK! Cards Found: ${matchedCards.length}`);
-
-    matchedCards.each((_, el) => {
-      const card = $(el);
-      const href = card.attr('href') || '';
-      const cardText = card.text().replace(/\s+/g, ' ').trim();
-      const price = extractPrice(cardText);
-      if (!price) return;
-
-      const idMatch = href.match(/\/product\/[^/]+\/(\d+)/i);
-      const prodId = idMatch ? idMatch[1] : href.replace(/[^a-zA-Z0-9]/g, '').slice(-12);
-      const id = `MB_${prodId}`;
-      if (uniqueMap.has(id)) return;
-
-      const imgAlt = (card.find('img').attr('alt') || '').trim();
-      const lines = card.text().split('\n').map(s => s.trim()).filter(Boolean);
-      const model = imgAlt || lines.find(l =>
-        l.length > 3 &&
-        !/^\d+%?\s*OFF$/i.test(l) &&
-        !/^₹/.test(l) &&
-        !/^quality\s*:/i.test(l) &&
-        !/^(ram|storage)\s*:/i.test(l)
-      ) || 'Smartphone';
-
-      const qualityMatch = cardText.match(/Quality\s*:\s*([A-Za-z\s]+?)(?=\s+(?:ram|storage|₹)|$)/i);
-      const condition = qualityMatch
-        ? qualityMatch[1].trim().toUpperCase()
-        : (/super\s*mint/i.test(cardText) ? 'SUPER MINT' : (/mint/i.test(cardText) ? 'MINT' : 'GOOD'));
-
-      uniqueMap.set(id, {
-        id,
-        ref: `#${String(prodId).slice(-6).toUpperCase()}`,
-        store: 'MB',
-        branch: 'MOBILE BAZAR',
-        brand: KEYWORDS.find(k => new RegExp(k, 'i').test(model)) || 'Other',
-        model: model.replace(/\s+/g, ' ').trim(),
-        storage: extractStorage(`${model} ${cardText}`),
-        condition,
-        color: '',
-        price,
-        mrp: extractMrp(cardText, price),
-        battery: null,
-        warranty: '',
-        hasBox: /box/i.test(cardText),
-        status: 'In Stock',
-        addedDaysAgo: 0,
-        firstSeenAt: new Date().toISOString()
-      });
-    });
+  for (let i = days - 1; i >= 0; i--) {
+    const d = new Date(baseMs - i * 86400000);
+    const key = d.toISOString().slice(0, 10);
+    const label = d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', timeZone: 'UTC' });
+    const entry = { date: key, label, listed: 0, sold: 0, revenue: 0 };
+    buckets.push(entry);
+    map.set(key, entry);
   }
 
-  return Array.from(uniqueMap.values());
+  for (const p of products) {
+    const addedKey = getISTDateKey(p.firstSeenAt);
+    if (addedKey && map.has(addedKey)) {
+      map.get(addedKey).listed += 1;
+    }
+    if (p.status === 'Sold Out' && p.soldAt) {
+      const soldKey = getISTDateKey(p.soldAt);
+      if (soldKey && map.has(soldKey)) {
+        const b = map.get(soldKey);
+        b.sold += 1;
+        b.revenue += Number(p.price || 0);
+      }
+    }
+  }
+
+  return buckets;
 }
 
 async function run() {
@@ -382,39 +339,66 @@ async function run() {
     } catch {}
   }
 
-  console.log('Fetching MP, FE, PR, and MB...');
-  const [liveMP, liveFE, livePR, liveMB] = await Promise.all([
+  const prevMap = new Map(prevProducts.map(p => [p.id, p]));
+
+  console.log('Fetching MP, FE, and PR...');
+  const [liveMP, liveFE, livePR] = await Promise.all([
     fetchMobiPlex(),
     fetchFonexport(),
-    fetchMobilePriority(),
-    fetchMobileBazar()
+    fetchMobilePriority()
   ]);
-  const liveAll = [...liveMP, ...liveFE, ...livePR, ...liveMB];
-  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, PR: ${livePR.length}, MB: ${liveMB.length}, Total Live: ${liveAll.length}`);
+  const liveRaw = [...liveMP, ...liveFE, ...livePR];
+  console.log(`Fetched MP: ${liveMP.length}, FE: ${liveFE.length}, PR: ${livePR.length}, Total Live: ${liveRaw.length}`);
 
-  const liveIds = new Set(liveAll.map(p => p.id));
-  const finalProducts = [...liveAll];
+  const finalProducts = [];
+  const liveIds = new Set();
 
+  for (const item of liveRaw) {
+    liveIds.add(item.id);
+    const prev = prevMap.get(item.id);
+    const firstSeenAt = (item.store === 'MP' && item.firstSeenAt)
+      ? item.firstSeenAt
+      : (prev?.firstSeenAt || item.firstSeenAt || new Date().toISOString());
+
+    finalProducts.push({
+      ...item,
+      status: 'In Stock',
+      firstSeenAt,
+      addedDaysAgo: daysDiffIST(firstSeenAt),
+      soldAt: null,
+      soldDaysAgo: null
+    });
+  }
+
+  const nowIso = new Date().toISOString();
   for (const old of prevProducts) {
     if (!liveIds.has(old.id)) {
       if (old.status === 'In Stock') {
         finalProducts.push({
           ...old,
           status: 'Sold Out',
-          soldAt: new Date().toISOString(),
+          addedDaysAgo: daysDiffIST(old.firstSeenAt),
+          soldAt: nowIso,
           soldDaysAgo: 0
         });
       } else if (old.status === 'Sold Out') {
-        const soldDays = daysBetween(old.soldAt);
-        if (soldDays <= 7) {
-          finalProducts.push({ ...old, soldDaysAgo: soldDays });
+        const soldDays = daysDiffIST(old.soldAt);
+        if (soldDays <= 30) {
+          finalProducts.push({
+            ...old,
+            addedDaysAgo: daysDiffIST(old.firstSeenAt),
+            soldDaysAgo: soldDays
+          });
         }
       }
     }
   }
 
+  const todayKey = getISTDateKey(new Date());
   const inStock = finalProducts.filter(p => p.status === 'In Stock');
-  const soldTodayList = finalProducts.filter(p => p.status === 'Sold Out' && (p.soldDaysAgo || 0) === 0);
+  const listedTodayList = finalProducts.filter(p => getISTDateKey(p.firstSeenAt) === todayKey);
+  const soldTodayList = finalProducts.filter(p => p.status === 'Sold Out' && getISTDateKey(p.soldAt) === todayKey);
+  const dailyVelocity = buildDailyVelocity(finalProducts, 7);
 
   const output = {
     lastUpdated: new Date().toLocaleTimeString('en-IN', {
@@ -422,19 +406,21 @@ async function run() {
       hour: '2-digit',
       minute: '2-digit'
     }),
+    lastUpdatedISO: nowIso,
     stats: {
       totalInventory: inStock.length,
-      listedToday: inStock.filter(p => (p.addedDaysAgo || 0) === 0).length,
+      listedToday: listedTodayList.length,
       soldToday: soldTodayList.length,
       todayRevenue: soldTodayList.reduce((sum, p) => sum + (p.price || 0), 0)
     },
     stores: {
-      MP: inStock.filter(p => p.store === 'MP').length,
       MX: inStock.filter(p => p.store === 'MX').length,
+      MP: inStock.filter(p => p.store === 'MP').length,
       MB: inStock.filter(p => p.store === 'MB').length,
       FE: inStock.filter(p => p.store === 'FE').length,
       PR: inStock.filter(p => p.store === 'PR').length
     },
+    dailyVelocity,
     products: finalProducts
   };
 
