@@ -1,27 +1,20 @@
 {
-  "lastUpdated": "11:09 pm",
-  "lastUpdatedISO": "2026-12-02T17:39:05.051Z",
+  "lastUpdated": "01:02 am",
+  "lastUpdatedISO": "2026-12-02T19:32:42.329Z",
   "stats": {
-    "totalInventory": 626,
-    "listedToday": 15,
-    "soldToday": 17,
-    "todayRevenue": 601483
+    "totalInventory": 625,
+    "listedToday": 0,
+    "soldToday": 1,
+    "todayRevenue": 12999
   },
   "stores": {
     "MX": 0,
-    "MP": 476,
+    "MP": 475,
     "MB": 0,
     "FE": 146,
     "PR": 4
   },
   "dailyVelocity": [
-    {
-      "date": "2026-11-26",
-      "label": "26 Nov",
-      "listed": 8,
-      "sold": 0,
-      "revenue": 0
-    },
     {
       "date": "2026-11-27",
       "label": "27 Nov",
@@ -63,6 +56,13 @@
       "listed": 15,
       "sold": 17,
       "revenue": 601483
+    },
+    {
+      "date": "2026-12-03",
+      "label": "03 Dec",
+      "listed": 0,
+      "sold": 1,
+      "revenue": 12999
     }
   ],
   "products": [
@@ -83,7 +83,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-25T12:57:16.633Z",
-      "addedDaysAgo": 99,
+      "addedDaysAgo": 100,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -104,7 +104,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-04T09:57:48.234Z",
-      "addedDaysAgo": 89,
+      "addedDaysAgo": 90,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -125,7 +125,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-08T21:10:08.221Z",
-      "addedDaysAgo": 84,
+      "addedDaysAgo": 85,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -146,7 +146,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-17T06:03:03.375Z",
-      "addedDaysAgo": 76,
+      "addedDaysAgo": 77,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -167,7 +167,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T15:17:05.581Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -188,7 +188,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T15:17:37.138Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -209,7 +209,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-02T16:08:28.173Z",
-      "addedDaysAgo": 61,
+      "addedDaysAgo": 62,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -230,7 +230,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:08:36.086Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -251,7 +251,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:32:50.387Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -272,7 +272,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T10:23:18.534Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -293,7 +293,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T14:11:52.652Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -314,7 +314,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T15:40:36.007Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -335,7 +335,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T17:26:09.586Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -356,7 +356,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:51:33.267Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -377,7 +377,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:57:52.025Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -398,7 +398,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T08:57:28.717Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -419,7 +419,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T06:31:26.600Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -440,7 +440,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:22:10.428Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -461,7 +461,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:25:14.353Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -482,7 +482,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:29:08.409Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -503,7 +503,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:44:54.467Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -524,7 +524,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-14T06:30:52.207Z",
-      "addedDaysAgo": 49,
+      "addedDaysAgo": 50,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -545,7 +545,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:40:16.134Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -566,7 +566,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-18T08:58:06.095Z",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -587,7 +587,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:40:55.638Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -608,7 +608,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:42:58.104Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -629,7 +629,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T13:43:38.698Z",
-      "addedDaysAgo": 40,
+      "addedDaysAgo": 41,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -650,7 +650,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T15:36:44.980Z",
-      "addedDaysAgo": 40,
+      "addedDaysAgo": 41,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -671,7 +671,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T15:38:33.999Z",
-      "addedDaysAgo": 40,
+      "addedDaysAgo": 41,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -692,7 +692,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T16:04:02.208Z",
-      "addedDaysAgo": 40,
+      "addedDaysAgo": 41,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -713,7 +713,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:34:32.598Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -734,7 +734,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-25T08:13:34.005Z",
-      "addedDaysAgo": 38,
+      "addedDaysAgo": 39,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -755,7 +755,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-25T10:23:01.378Z",
-      "addedDaysAgo": 38,
+      "addedDaysAgo": 39,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -776,7 +776,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-30T20:03:58.962Z",
-      "addedDaysAgo": 32,
+      "addedDaysAgo": 33,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -797,7 +797,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-31T07:43:08.093Z",
-      "addedDaysAgo": 32,
+      "addedDaysAgo": 33,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -818,7 +818,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-31T07:45:12.814Z",
-      "addedDaysAgo": 32,
+      "addedDaysAgo": 33,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -839,7 +839,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-02T07:58:25.388Z",
-      "addedDaysAgo": 30,
+      "addedDaysAgo": 31,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -860,7 +860,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-02T07:59:15.347Z",
-      "addedDaysAgo": 30,
+      "addedDaysAgo": 31,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -881,7 +881,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-02T07:59:38.467Z",
-      "addedDaysAgo": 30,
+      "addedDaysAgo": 31,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -902,7 +902,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T06:36:48.884Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -923,7 +923,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T06:52:46.103Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -944,7 +944,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T20:58:07.477Z",
-      "addedDaysAgo": 28,
+      "addedDaysAgo": 29,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -965,7 +965,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-07T06:46:28.948Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -986,7 +986,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-07T11:16:03.685Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1007,7 +1007,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-09T11:52:29.223Z",
-      "addedDaysAgo": 23,
+      "addedDaysAgo": 24,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1028,7 +1028,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-09T11:53:11.991Z",
-      "addedDaysAgo": 23,
+      "addedDaysAgo": 24,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1049,7 +1049,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-09T11:56:05.624Z",
-      "addedDaysAgo": 23,
+      "addedDaysAgo": 24,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1070,7 +1070,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-11T16:12:50.788Z",
-      "addedDaysAgo": 21,
+      "addedDaysAgo": 22,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1091,7 +1091,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T11:43:21.966Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1112,7 +1112,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T11:58:20.861Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1133,7 +1133,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T11:59:02.636Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1154,7 +1154,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T12:17:29.751Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1175,7 +1175,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T12:18:52.029Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1196,7 +1196,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T12:19:14.690Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1217,7 +1217,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:54:03.164Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1238,7 +1238,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:55:59.220Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1259,7 +1259,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:57:21.897Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1280,7 +1280,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-22T08:00:58.407Z",
-      "addedDaysAgo": 10,
+      "addedDaysAgo": 11,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1301,7 +1301,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T09:44:51.468Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1322,7 +1322,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:11:55.768Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1343,7 +1343,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:14:36.745Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1364,7 +1364,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:19:17.506Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1385,7 +1385,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:21:28.319Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1406,7 +1406,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:24:23.738Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1427,7 +1427,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:35:31.013Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1448,7 +1448,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:36:15.584Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1469,7 +1469,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:29:42.562Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1490,7 +1490,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:30:01.196Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1511,7 +1511,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:42:06.359Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1532,7 +1532,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:42:36.056Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1553,7 +1553,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-29T10:41:02.181Z",
-      "addedDaysAgo": 3,
+      "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1574,7 +1574,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:53:36.675Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1595,7 +1595,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T08:59:41.142Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1616,7 +1616,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:11:20.223Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1637,7 +1637,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T08:36:05.291Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1658,7 +1658,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:37:01.051Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1679,7 +1679,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:37:37.313Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1700,7 +1700,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2025-12-13T11:36:23.023Z",
-      "addedDaysAgo": 354,
+      "addedDaysAgo": 355,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1721,7 +1721,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2025-12-13T11:38:09.165Z",
-      "addedDaysAgo": 354,
+      "addedDaysAgo": 355,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1742,7 +1742,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-31T07:25:03.112Z",
-      "addedDaysAgo": 124,
+      "addedDaysAgo": 125,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1763,7 +1763,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-21T11:55:21.187Z",
-      "addedDaysAgo": 103,
+      "addedDaysAgo": 104,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1784,7 +1784,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-03T12:10:29.659Z",
-      "addedDaysAgo": 90,
+      "addedDaysAgo": 91,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1805,7 +1805,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T10:50:49.064Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1826,7 +1826,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T10:57:43.956Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1847,7 +1847,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T16:13:51.286Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1868,7 +1868,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-01T15:09:44.116Z",
-      "addedDaysAgo": 62,
+      "addedDaysAgo": 63,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1889,7 +1889,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-02T14:30:02.944Z",
-      "addedDaysAgo": 61,
+      "addedDaysAgo": 62,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1910,7 +1910,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:08:04.618Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1931,7 +1931,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:09:36.689Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1952,7 +1952,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:40:14.757Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1973,7 +1973,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T09:54:55.523Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -1994,7 +1994,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T21:12:02.560Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2015,7 +2015,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T21:13:37.670Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2036,7 +2036,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T08:27:09.946Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2057,7 +2057,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T17:00:14.195Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2078,7 +2078,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-18T08:56:50.859Z",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2099,7 +2099,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:23:04.482Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2120,7 +2120,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:30:02.255Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2141,7 +2141,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:49:34.417Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2162,7 +2162,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-21T08:06:03.683Z",
-      "addedDaysAgo": 42,
+      "addedDaysAgo": 43,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2183,7 +2183,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T15:42:40.282Z",
-      "addedDaysAgo": 40,
+      "addedDaysAgo": 41,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2204,7 +2204,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-31T07:47:34.587Z",
-      "addedDaysAgo": 32,
+      "addedDaysAgo": 33,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2225,7 +2225,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T06:49:59.806Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2246,7 +2246,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-06T15:29:54.310Z",
-      "addedDaysAgo": 26,
+      "addedDaysAgo": 27,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2267,7 +2267,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:53:05.244Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2288,7 +2288,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:12:39.020Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2309,7 +2309,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:25:02.052Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2330,7 +2330,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:25:49.733Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2351,28 +2351,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:29:03.476Z",
-      "addedDaysAgo": 6,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b0acf79afaa4984a25e7d0a",
-      "ref": "IMEI:NH8GX",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "samsung",
-      "model": "SAMSUNG GALAXY TAB A9+ 5G",
-      "storage": "128GB",
-      "condition": "SUPERMINT",
-      "color": "NAVY",
-      "price": 12999,
-      "mrp": 32999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-11-28T12:56:25.145Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2393,7 +2372,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:50:25.329Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2414,7 +2393,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:00:38.240Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2435,7 +2414,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:02:57.756Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2456,7 +2435,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:03:51.327Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2477,7 +2456,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:07:28.887Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2498,7 +2477,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:08:51.882Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2519,7 +2498,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-04T09:20:00.777Z",
-      "addedDaysAgo": 59,
+      "addedDaysAgo": 60,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2540,7 +2519,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:17:54.108Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2561,7 +2540,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-21T08:09:38.200Z",
-      "addedDaysAgo": 42,
+      "addedDaysAgo": 43,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2582,7 +2561,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-25T08:03:59.545Z",
-      "addedDaysAgo": 38,
+      "addedDaysAgo": 39,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2603,7 +2582,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-01T06:30:23.839Z",
-      "addedDaysAgo": 31,
+      "addedDaysAgo": 32,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2624,7 +2603,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:23:35.881Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2645,7 +2624,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T14:36:52.527Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2666,7 +2645,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:13:08.672Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2687,7 +2666,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:33:36.575Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2708,7 +2687,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:51:42.232Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2729,7 +2708,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:01:17.557Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2750,7 +2729,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:07:48.722Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2771,7 +2750,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:38:33.370Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2792,7 +2771,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-22T16:17:11.202Z",
-      "addedDaysAgo": 133,
+      "addedDaysAgo": 134,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2813,7 +2792,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-27T08:46:29.342Z",
-      "addedDaysAgo": 128,
+      "addedDaysAgo": 129,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2834,7 +2813,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-31T11:36:21.355Z",
-      "addedDaysAgo": 124,
+      "addedDaysAgo": 125,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2855,7 +2834,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-05T07:43:38.468Z",
-      "addedDaysAgo": 119,
+      "addedDaysAgo": 120,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2876,7 +2855,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-10T13:13:43.290Z",
-      "addedDaysAgo": 114,
+      "addedDaysAgo": 115,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2897,7 +2876,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-12T06:51:12.726Z",
-      "addedDaysAgo": 112,
+      "addedDaysAgo": 113,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2918,7 +2897,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-21T11:55:46.162Z",
-      "addedDaysAgo": 103,
+      "addedDaysAgo": 104,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2939,7 +2918,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-21T12:03:34.177Z",
-      "addedDaysAgo": 103,
+      "addedDaysAgo": 104,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2960,7 +2939,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-24T12:58:03.573Z",
-      "addedDaysAgo": 100,
+      "addedDaysAgo": 101,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -2981,7 +2960,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-24T13:00:31.753Z",
-      "addedDaysAgo": 100,
+      "addedDaysAgo": 101,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3002,7 +2981,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-28T09:32:26.434Z",
-      "addedDaysAgo": 96,
+      "addedDaysAgo": 97,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3023,7 +3002,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-28T09:33:48.365Z",
-      "addedDaysAgo": 96,
+      "addedDaysAgo": 97,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3044,7 +3023,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-28T10:03:47.236Z",
-      "addedDaysAgo": 96,
+      "addedDaysAgo": 97,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3065,7 +3044,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-31T11:28:16.544Z",
-      "addedDaysAgo": 93,
+      "addedDaysAgo": 94,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3086,7 +3065,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-04T10:09:31.342Z",
-      "addedDaysAgo": 89,
+      "addedDaysAgo": 90,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3107,7 +3086,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:05:57.139Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3128,7 +3107,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:11:59.422Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3149,7 +3128,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:18:07.646Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3170,7 +3149,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:21:50.877Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3191,7 +3170,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:56:30.332Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3212,7 +3191,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:27:08.661Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3233,7 +3212,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:27:33.042Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3254,7 +3233,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:35:36.279Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3275,7 +3254,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-17T06:52:20.852Z",
-      "addedDaysAgo": 76,
+      "addedDaysAgo": 77,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3296,7 +3275,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-17T07:15:23.449Z",
-      "addedDaysAgo": 76,
+      "addedDaysAgo": 77,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3317,7 +3296,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-18T15:18:46.314Z",
-      "addedDaysAgo": 75,
+      "addedDaysAgo": 76,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3338,7 +3317,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-18T15:23:15.736Z",
-      "addedDaysAgo": 75,
+      "addedDaysAgo": 76,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3359,7 +3338,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-18T15:23:35.903Z",
-      "addedDaysAgo": 75,
+      "addedDaysAgo": 76,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3380,7 +3359,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T09:40:16.278Z",
-      "addedDaysAgo": 72,
+      "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3401,7 +3380,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:19:51.002Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3422,7 +3401,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:36:05.856Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3443,7 +3422,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:36:56.742Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3464,7 +3443,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:39:29.119Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3485,7 +3464,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:39:55.029Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3506,7 +3485,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-28T12:42:49.537Z",
-      "addedDaysAgo": 65,
+      "addedDaysAgo": 66,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3527,7 +3506,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-29T15:01:14.320Z",
-      "addedDaysAgo": 64,
+      "addedDaysAgo": 65,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3548,7 +3527,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-02T15:05:34.251Z",
-      "addedDaysAgo": 61,
+      "addedDaysAgo": 62,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3569,7 +3548,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-04T08:58:38.318Z",
-      "addedDaysAgo": 59,
+      "addedDaysAgo": 60,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3590,7 +3569,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T12:26:13.560Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3611,7 +3590,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T12:37:56.167Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3632,7 +3611,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T14:58:32.438Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3653,7 +3632,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T15:39:44.336Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3674,7 +3653,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:08:46.254Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3695,7 +3674,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:10:49.496Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3716,7 +3695,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:11:57.622Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3737,7 +3716,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:17:29.631Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3758,7 +3737,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:25:34.807Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3779,7 +3758,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:43:11.532Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3800,7 +3779,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T10:21:21.492Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3821,7 +3800,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T15:22:31.632Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3842,7 +3821,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T15:47:39.679Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3863,7 +3842,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:12:08.302Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3884,7 +3863,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:44:18.600Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3905,7 +3884,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:48:49.971Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3926,7 +3905,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:52:20.709Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3947,7 +3926,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:55:10.924Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3968,7 +3947,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T08:58:56.045Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -3989,7 +3968,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:18:03.216Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4010,7 +3989,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T06:26:44.497Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4031,7 +4010,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T06:27:33.533Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4052,7 +4031,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T06:28:35.085Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4073,7 +4052,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-14T06:28:28.067Z",
-      "addedDaysAgo": 49,
+      "addedDaysAgo": 50,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4094,7 +4073,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-14T06:43:11.522Z",
-      "addedDaysAgo": 49,
+      "addedDaysAgo": 50,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4115,7 +4094,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:21:31.148Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4136,7 +4115,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:47:20.452Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4157,7 +4136,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:48:37.036Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4178,7 +4157,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T17:11:18.237Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4199,7 +4178,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:10:15.664Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4220,7 +4199,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:15:02.611Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4241,7 +4220,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T01:31:15.177Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4262,7 +4241,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:20:32.897Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4283,7 +4262,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-21T08:04:31.846Z",
-      "addedDaysAgo": 42,
+      "addedDaysAgo": 43,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4304,7 +4283,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-21T08:05:37.319Z",
-      "addedDaysAgo": 42,
+      "addedDaysAgo": 43,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4325,7 +4304,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-22T17:11:55.291Z",
-      "addedDaysAgo": 41,
+      "addedDaysAgo": 42,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4346,7 +4325,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:32:44.361Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4367,7 +4346,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:37:42.676Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4388,7 +4367,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:45:21.354Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4409,7 +4388,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-25T08:10:03.338Z",
-      "addedDaysAgo": 38,
+      "addedDaysAgo": 39,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4430,7 +4409,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-28T06:59:19.455Z",
-      "addedDaysAgo": 35,
+      "addedDaysAgo": 36,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4451,7 +4430,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-30T08:35:41.348Z",
-      "addedDaysAgo": 33,
+      "addedDaysAgo": 34,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4472,7 +4451,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-30T08:38:22.670Z",
-      "addedDaysAgo": 33,
+      "addedDaysAgo": 34,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4493,7 +4472,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-30T08:38:58.716Z",
-      "addedDaysAgo": 33,
+      "addedDaysAgo": 34,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4514,7 +4493,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-02T08:00:25.185Z",
-      "addedDaysAgo": 30,
+      "addedDaysAgo": 31,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4535,7 +4514,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T06:54:06.755Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4556,7 +4535,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T09:30:25.306Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4577,7 +4556,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T20:59:16.669Z",
-      "addedDaysAgo": 28,
+      "addedDaysAgo": 29,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4598,7 +4577,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-07T06:46:52.448Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4619,7 +4598,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-07T11:07:18.517Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4640,7 +4619,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-09T13:32:16.510Z",
-      "addedDaysAgo": 23,
+      "addedDaysAgo": 24,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4661,7 +4640,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-14T13:32:40.075Z",
-      "addedDaysAgo": 18,
+      "addedDaysAgo": 19,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4682,7 +4661,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:13:46.847Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4703,7 +4682,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:14:03.572Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4724,7 +4703,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:18:02.081Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4745,7 +4724,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:27:42.973Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4766,7 +4745,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:27:56.137Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4787,7 +4766,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:28:25.308Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4808,7 +4787,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T14:35:18.867Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4829,7 +4808,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T14:39:06.445Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4850,7 +4829,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:07:21.670Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4871,7 +4850,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:15:57.931Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4892,7 +4871,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:55:09.166Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4913,7 +4892,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-21T14:57:03.962Z",
-      "addedDaysAgo": 11,
+      "addedDaysAgo": 12,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4934,7 +4913,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:13:29.729Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4955,7 +4934,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:42:54.578Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4976,7 +4955,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:50:42.989Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4997,7 +4976,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:53:13.020Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5018,7 +4997,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:12:46.772Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5039,7 +5018,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:14:37.094Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5060,7 +5039,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T08:36:34.302Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5081,7 +5060,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:38:08.353Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5102,7 +5081,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:39:35.998Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5123,7 +5102,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-06-11T09:21:46.878Z",
-      "addedDaysAgo": 174,
+      "addedDaysAgo": 175,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5144,7 +5123,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-01T20:55:47.015Z",
-      "addedDaysAgo": 153,
+      "addedDaysAgo": 154,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5165,7 +5144,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-02T13:41:52.266Z",
-      "addedDaysAgo": 153,
+      "addedDaysAgo": 154,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5186,7 +5165,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-07T21:34:24.609Z",
-      "addedDaysAgo": 147,
+      "addedDaysAgo": 148,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5207,7 +5186,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-23T07:00:54.552Z",
-      "addedDaysAgo": 132,
+      "addedDaysAgo": 133,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5228,7 +5207,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-26T07:29:52.878Z",
-      "addedDaysAgo": 129,
+      "addedDaysAgo": 130,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5249,7 +5228,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-27T08:43:12.327Z",
-      "addedDaysAgo": 128,
+      "addedDaysAgo": 129,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5270,7 +5249,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-28T14:55:44.530Z",
-      "addedDaysAgo": 127,
+      "addedDaysAgo": 128,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5291,7 +5270,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-31T07:13:55.555Z",
-      "addedDaysAgo": 124,
+      "addedDaysAgo": 125,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5312,7 +5291,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-12T06:51:40.149Z",
-      "addedDaysAgo": 112,
+      "addedDaysAgo": 113,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5333,7 +5312,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-12T06:53:02.818Z",
-      "addedDaysAgo": 112,
+      "addedDaysAgo": 113,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5354,7 +5333,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-12T09:27:15.584Z",
-      "addedDaysAgo": 112,
+      "addedDaysAgo": 113,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5375,7 +5354,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-12T09:27:25.793Z",
-      "addedDaysAgo": 112,
+      "addedDaysAgo": 113,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5396,7 +5375,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-15T11:08:03.091Z",
-      "addedDaysAgo": 109,
+      "addedDaysAgo": 110,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5417,7 +5396,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-31T11:49:42.052Z",
-      "addedDaysAgo": 93,
+      "addedDaysAgo": 94,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5438,7 +5417,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-31T11:53:03.262Z",
-      "addedDaysAgo": 93,
+      "addedDaysAgo": 94,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5459,7 +5438,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-03T12:15:29.893Z",
-      "addedDaysAgo": 90,
+      "addedDaysAgo": 91,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5480,7 +5459,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-03T13:10:35.079Z",
-      "addedDaysAgo": 90,
+      "addedDaysAgo": 91,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5501,7 +5480,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-03T13:11:16.051Z",
-      "addedDaysAgo": 90,
+      "addedDaysAgo": 91,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5522,7 +5501,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-03T13:42:23.175Z",
-      "addedDaysAgo": 90,
+      "addedDaysAgo": 91,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5543,7 +5522,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-04T10:08:09.205Z",
-      "addedDaysAgo": 89,
+      "addedDaysAgo": 90,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5564,7 +5543,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:32:21.522Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5585,7 +5564,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:36:41.283Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5606,7 +5585,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:53:07.283Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5627,7 +5606,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:56:03.006Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5648,7 +5627,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:31:32.548Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5669,7 +5648,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:47:39.930Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5690,7 +5669,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-17T06:48:11.889Z",
-      "addedDaysAgo": 76,
+      "addedDaysAgo": 77,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5711,7 +5690,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T06:25:48.595Z",
-      "addedDaysAgo": 72,
+      "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5732,7 +5711,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:40:42.880Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5753,7 +5732,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T14:20:10.212Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5774,7 +5753,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T16:13:24.861Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5795,7 +5774,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T16:16:31.497Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5816,7 +5795,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-26T07:21:48.978Z",
-      "addedDaysAgo": 67,
+      "addedDaysAgo": 68,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5837,7 +5816,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-26T07:25:02.335Z",
-      "addedDaysAgo": 67,
+      "addedDaysAgo": 68,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5858,7 +5837,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-28T12:40:53.401Z",
-      "addedDaysAgo": 65,
+      "addedDaysAgo": 66,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5879,7 +5858,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-29T14:31:17.168Z",
-      "addedDaysAgo": 64,
+      "addedDaysAgo": 65,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5900,7 +5879,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T22:06:39.839Z",
-      "addedDaysAgo": 57,
+      "addedDaysAgo": 58,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5921,7 +5900,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:37:41.793Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5942,7 +5921,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:39:10.115Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5963,7 +5942,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:43:16.493Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5984,7 +5963,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:08:23.581Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6005,7 +5984,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:19:21.118Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6026,7 +6005,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T15:30:41.005Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6047,7 +6026,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T20:44:13.240Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6068,7 +6047,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T21:14:05.330Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6089,7 +6068,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:08:56.705Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6110,7 +6089,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:09:36.653Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6131,7 +6110,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:10:48.222Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6152,7 +6131,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:47:02.670Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6173,7 +6152,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:54:20.595Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6194,7 +6173,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:12:19.346Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6215,7 +6194,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:19:10.215Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6236,7 +6215,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T07:26:36.982Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6257,7 +6236,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-14T06:36:56.227Z",
-      "addedDaysAgo": 49,
+      "addedDaysAgo": 50,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6278,7 +6257,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-14T07:41:25.758Z",
-      "addedDaysAgo": 49,
+      "addedDaysAgo": 50,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6299,7 +6278,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:07:03.477Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6320,7 +6299,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:46:01.845Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6341,7 +6320,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:47:36.822Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6362,7 +6341,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-18T08:55:14.413Z",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6383,7 +6362,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T01:29:06.212Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6404,7 +6383,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:45:46.970Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6425,7 +6404,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:46:27.749Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6446,7 +6425,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:37:26.966Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6467,7 +6446,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:38:23.193Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6488,7 +6467,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:39:16.669Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6509,7 +6488,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:39:28.375Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6530,7 +6509,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:41:08.666Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6551,7 +6530,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:44:06.492Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6572,7 +6551,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-30T08:38:51.018Z",
-      "addedDaysAgo": 33,
+      "addedDaysAgo": 34,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6593,7 +6572,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-31T07:56:28.288Z",
-      "addedDaysAgo": 32,
+      "addedDaysAgo": 33,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6614,7 +6593,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-02T07:58:51.987Z",
-      "addedDaysAgo": 30,
+      "addedDaysAgo": 31,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6635,7 +6614,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-07T06:49:15.691Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6656,7 +6635,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T12:19:36.819Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6677,7 +6656,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T12:47:51.579Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6698,7 +6677,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:14:27.643Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6719,7 +6698,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-21T15:07:38.314Z",
-      "addedDaysAgo": 11,
+      "addedDaysAgo": 12,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6740,7 +6719,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:38:06.833Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6761,7 +6740,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:43:48.014Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6782,7 +6761,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:49:54.883Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6803,7 +6782,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:50:36.470Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6824,7 +6803,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:37:15.318Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6845,7 +6824,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2025-12-10T11:50:00.722Z",
-      "addedDaysAgo": 357,
+      "addedDaysAgo": 358,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6866,7 +6845,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2025-12-10T11:50:15.529Z",
-      "addedDaysAgo": 357,
+      "addedDaysAgo": 358,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6887,7 +6866,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2025-12-10T11:50:34.798Z",
-      "addedDaysAgo": 357,
+      "addedDaysAgo": 358,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6908,7 +6887,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2025-12-10T11:51:45.049Z",
-      "addedDaysAgo": 357,
+      "addedDaysAgo": 358,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6929,7 +6908,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-01T20:52:25.033Z",
-      "addedDaysAgo": 153,
+      "addedDaysAgo": 154,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6950,7 +6929,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-09T21:24:00.445Z",
-      "addedDaysAgo": 145,
+      "addedDaysAgo": 146,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6971,7 +6950,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-23T16:13:43.354Z",
-      "addedDaysAgo": 132,
+      "addedDaysAgo": 133,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -6992,7 +6971,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-07-31T07:12:25.148Z",
-      "addedDaysAgo": 124,
+      "addedDaysAgo": 125,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7013,7 +6992,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-13T06:07:07.681Z",
-      "addedDaysAgo": 111,
+      "addedDaysAgo": 112,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7034,7 +7013,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-19T09:24:56.723Z",
-      "addedDaysAgo": 105,
+      "addedDaysAgo": 106,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7055,7 +7034,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-19T09:34:23.982Z",
-      "addedDaysAgo": 105,
+      "addedDaysAgo": 106,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7076,7 +7055,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-28T09:31:34.072Z",
-      "addedDaysAgo": 96,
+      "addedDaysAgo": 97,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7097,7 +7076,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-28T09:52:05.056Z",
-      "addedDaysAgo": 96,
+      "addedDaysAgo": 97,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7118,7 +7097,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-31T11:50:36.112Z",
-      "addedDaysAgo": 93,
+      "addedDaysAgo": 94,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7139,7 +7118,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-31T11:50:54.855Z",
-      "addedDaysAgo": 93,
+      "addedDaysAgo": 94,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7160,7 +7139,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:40:13.452Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7181,7 +7160,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:51:34.492Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7202,7 +7181,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-10T16:00:21.724Z",
-      "addedDaysAgo": 83,
+      "addedDaysAgo": 84,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7223,7 +7202,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:30:42.887Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7244,7 +7223,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:38:45.450Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7265,7 +7244,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T12:40:46.102Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7286,7 +7265,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-14T08:53:24.765Z",
-      "addedDaysAgo": 79,
+      "addedDaysAgo": 80,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7307,7 +7286,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-17T06:50:37.028Z",
-      "addedDaysAgo": 76,
+      "addedDaysAgo": 77,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7328,7 +7307,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-18T15:25:03.032Z",
-      "addedDaysAgo": 75,
+      "addedDaysAgo": 76,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7349,7 +7328,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-18T15:25:48.602Z",
-      "addedDaysAgo": 75,
+      "addedDaysAgo": 76,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7370,7 +7349,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T06:27:13.883Z",
-      "addedDaysAgo": 72,
+      "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7391,7 +7370,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-22T10:45:05.059Z",
-      "addedDaysAgo": 71,
+      "addedDaysAgo": 72,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7412,7 +7391,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:38:09.559Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7433,7 +7412,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-24T21:40:14.682Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7454,7 +7433,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T15:46:08.051Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7475,7 +7454,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T16:14:42.060Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7496,7 +7475,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T16:17:05.549Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7517,7 +7496,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T21:36:13.668Z",
-      "addedDaysAgo": 67,
+      "addedDaysAgo": 68,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7538,7 +7517,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-29T14:07:42.295Z",
-      "addedDaysAgo": 64,
+      "addedDaysAgo": 65,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7559,7 +7538,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-29T14:59:20.669Z",
-      "addedDaysAgo": 64,
+      "addedDaysAgo": 65,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7580,7 +7559,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-01T15:09:21.239Z",
-      "addedDaysAgo": 62,
+      "addedDaysAgo": 63,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7601,7 +7580,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-02T15:04:33.837Z",
-      "addedDaysAgo": 61,
+      "addedDaysAgo": 62,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7622,7 +7601,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T11:48:28.755Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7643,7 +7622,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T15:04:34.436Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7664,7 +7643,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T06:20:10.055Z",
-      "addedDaysAgo": 57,
+      "addedDaysAgo": 58,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7685,7 +7664,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T06:22:43.722Z",
-      "addedDaysAgo": 57,
+      "addedDaysAgo": 58,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7706,7 +7685,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T09:24:18.284Z",
-      "addedDaysAgo": 57,
+      "addedDaysAgo": 58,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7727,7 +7706,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T09:24:34.020Z",
-      "addedDaysAgo": 57,
+      "addedDaysAgo": 58,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7748,7 +7727,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:37:57.772Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7769,7 +7748,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:45:06.106Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7790,7 +7769,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:18:52.018Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7811,7 +7790,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T21:10:51.179Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7832,7 +7811,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:07:51.272Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7853,7 +7832,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:09:19.324Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7874,7 +7853,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:45:30.325Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7895,7 +7874,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:51:00.260Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7916,7 +7895,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:17:44.126Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7937,7 +7916,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:23:42.706Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7958,7 +7937,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T06:29:25.959Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -7979,7 +7958,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:18:43.384Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8000,7 +7979,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:05:37.053Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8021,7 +8000,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:22:17.240Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8042,7 +8021,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:54:30.944Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8063,7 +8042,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:56:30.446Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8084,7 +8063,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:57:34.865Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8105,7 +8084,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-17T08:48:45.787Z",
-      "addedDaysAgo": 46,
+      "addedDaysAgo": 47,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8126,7 +8105,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-20T13:31:11.923Z",
-      "addedDaysAgo": 43,
+      "addedDaysAgo": 44,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8147,7 +8126,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-21T08:03:36.428Z",
-      "addedDaysAgo": 42,
+      "addedDaysAgo": 43,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8168,7 +8147,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-21T08:07:56.610Z",
-      "addedDaysAgo": 42,
+      "addedDaysAgo": 43,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8189,7 +8168,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-27T13:47:49.690Z",
-      "addedDaysAgo": 36,
+      "addedDaysAgo": 37,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8210,7 +8189,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T06:35:26.690Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8231,7 +8210,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-09T13:28:56.534Z",
-      "addedDaysAgo": 23,
+      "addedDaysAgo": 24,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8252,7 +8231,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-09T13:31:43.163Z",
-      "addedDaysAgo": 23,
+      "addedDaysAgo": 24,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8273,7 +8252,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-12T12:18:15.302Z",
-      "addedDaysAgo": 20,
+      "addedDaysAgo": 21,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8294,7 +8273,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:15:26.138Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8315,7 +8294,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:28:44.528Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8336,7 +8315,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:53:21.920Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8357,7 +8336,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:39:13.761Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8378,7 +8357,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:40:11.783Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8399,7 +8378,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:42:53.518Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8420,7 +8399,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-31T11:27:45.167Z",
-      "addedDaysAgo": 93,
+      "addedDaysAgo": 94,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8441,7 +8420,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-05T21:29:18.276Z",
-      "addedDaysAgo": 87,
+      "addedDaysAgo": 88,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8462,7 +8441,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-08T18:26:39.848Z",
-      "addedDaysAgo": 85,
+      "addedDaysAgo": 86,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8483,7 +8462,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-08T21:07:23.951Z",
-      "addedDaysAgo": 84,
+      "addedDaysAgo": 85,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8504,7 +8483,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-11T11:02:55.854Z",
-      "addedDaysAgo": 82,
+      "addedDaysAgo": 83,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8525,7 +8504,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T09:39:22.229Z",
-      "addedDaysAgo": 72,
+      "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8546,7 +8525,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T09:40:34.675Z",
-      "addedDaysAgo": 72,
+      "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8567,7 +8546,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T16:15:06.133Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8588,7 +8567,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-30T21:20:28.724Z",
-      "addedDaysAgo": 62,
+      "addedDaysAgo": 63,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8609,7 +8588,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-02T14:28:55.839Z",
-      "addedDaysAgo": 61,
+      "addedDaysAgo": 62,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8630,7 +8609,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T12:16:39.526Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8651,7 +8630,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-05T12:19:58.589Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8672,7 +8651,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:03:54.859Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8693,7 +8672,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:39:32.925Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8714,7 +8693,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:07:13.214Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8735,7 +8714,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:09:10.603Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8756,7 +8735,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:09:28.903Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8777,7 +8756,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:11:10.872Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8798,7 +8777,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:28:07.512Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8819,7 +8798,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T10:21:51.116Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8840,7 +8819,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T14:08:19.823Z",
-      "addedDaysAgo": 55,
+      "addedDaysAgo": 56,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8861,7 +8840,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:07:22.936Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8882,7 +8861,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-09T07:07:37.443Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8903,7 +8882,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:10:48.764Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8924,7 +8903,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:18:37.860Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8945,7 +8924,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T04:34:18.519Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8966,7 +8945,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T05:10:30.863Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -8987,7 +8966,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T05:16:54.003Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9008,7 +8987,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-13T06:37:39.975Z",
-      "addedDaysAgo": 50,
+      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9029,7 +9008,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-14T06:40:52.184Z",
-      "addedDaysAgo": 49,
+      "addedDaysAgo": 50,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9050,7 +9029,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:21:54.914Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9071,7 +9050,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:23:43.763Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9092,7 +9071,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T17:12:39.027Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9113,7 +9092,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:10:49.454Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9134,7 +9113,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:21:10.864Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9155,7 +9134,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:19:02.573Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9176,7 +9155,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:23:37.148Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9197,7 +9176,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:25:17.562Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9218,7 +9197,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:28:49.420Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9239,7 +9218,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:42:28.924Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9260,7 +9239,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:40:55.911Z",
-      "addedDaysAgo": 39,
+      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9281,7 +9260,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-28T07:01:50.430Z",
-      "addedDaysAgo": 35,
+      "addedDaysAgo": 36,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9302,7 +9281,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-29T10:16:05.930Z",
-      "addedDaysAgo": 34,
+      "addedDaysAgo": 35,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9323,7 +9302,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T07:09:07.686Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9344,7 +9323,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-03T08:54:38.536Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9365,7 +9344,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-11T15:59:22.147Z",
-      "addedDaysAgo": 21,
+      "addedDaysAgo": 22,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9386,7 +9365,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:26:34.154Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9407,7 +9386,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:29:30.376Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9428,7 +9407,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-20T13:18:02.287Z",
-      "addedDaysAgo": 12,
+      "addedDaysAgo": 13,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9449,7 +9428,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-26T08:40:07.569Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9470,7 +9449,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:50:08.893Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9491,7 +9470,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:54:32.728Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9512,7 +9491,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:55:11.656Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9533,7 +9512,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-29T10:42:05.609Z",
-      "addedDaysAgo": 3,
+      "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9554,7 +9533,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:54:21.697Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9575,7 +9554,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T16:40:30.804Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9596,7 +9575,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:04:15.816Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9617,7 +9596,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-08-27T15:11:01.978Z",
-      "addedDaysAgo": 97,
+      "addedDaysAgo": 98,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9638,7 +9617,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-29T14:45:08.489Z",
-      "addedDaysAgo": 64,
+      "addedDaysAgo": 65,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9659,7 +9638,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-06T21:04:43.820Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9680,7 +9659,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:26:58.468Z",
-      "addedDaysAgo": 56,
+      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9701,7 +9680,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-10T13:56:38.216Z",
-      "addedDaysAgo": 53,
+      "addedDaysAgo": 54,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9722,7 +9701,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-11T09:24:13.331Z",
-      "addedDaysAgo": 52,
+      "addedDaysAgo": 53,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9743,7 +9722,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-15T16:24:11.514Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9764,7 +9743,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-18T14:10:49.131Z",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9785,7 +9764,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:23:06.978Z",
-      "addedDaysAgo": 17,
+      "addedDaysAgo": 18,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9806,7 +9785,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T15:06:09.739Z",
-      "addedDaysAgo": 15,
+      "addedDaysAgo": 16,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9827,7 +9806,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-24T14:18:18.917Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9848,7 +9827,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-28T12:57:29.099Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9869,7 +9848,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:52:05.564Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9890,7 +9869,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:52:51.540Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9911,7 +9890,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T09:41:25.691Z",
-      "addedDaysAgo": 72,
+      "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9932,7 +9911,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-25T09:19:31.844Z",
-      "addedDaysAgo": 68,
+      "addedDaysAgo": 69,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9953,7 +9932,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T20:43:05.083Z",
-      "addedDaysAgo": 54,
+      "addedDaysAgo": 55,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9974,7 +9953,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:13:52.441Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9995,7 +9974,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:14:07.307Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10016,7 +9995,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T15:32:51.127Z",
-      "addedDaysAgo": 44,
+      "addedDaysAgo": 45,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10037,7 +10016,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-27T13:48:12.686Z",
-      "addedDaysAgo": 36,
+      "addedDaysAgo": 37,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10058,7 +10037,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-11-30T13:51:18.772Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10079,7 +10058,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.058Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10100,7 +10079,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.059Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10121,7 +10100,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.059Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10142,7 +10121,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.059Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10163,7 +10142,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10184,7 +10163,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10205,7 +10184,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10226,7 +10205,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10247,7 +10226,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10268,7 +10247,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10289,7 +10268,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10310,7 +10289,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10331,7 +10310,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10352,7 +10331,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10373,7 +10352,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10394,7 +10373,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.063Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10415,7 +10394,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.063Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10436,7 +10415,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.063Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10457,7 +10436,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T12:37:43.679Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10478,7 +10457,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T17:38:53.562Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10499,7 +10478,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.446Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10520,7 +10499,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.446Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10541,7 +10520,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.446Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10562,7 +10541,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.447Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10583,7 +10562,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.447Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10604,7 +10583,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.447Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10625,7 +10604,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10646,7 +10625,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10667,7 +10646,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10688,7 +10667,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10709,7 +10688,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10730,7 +10709,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10751,7 +10730,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10772,7 +10751,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10793,7 +10772,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10814,7 +10793,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.450Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10835,7 +10814,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.450Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10856,7 +10835,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.808Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10877,7 +10856,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.808Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10898,7 +10877,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10919,7 +10898,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10940,7 +10919,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10961,7 +10940,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10982,7 +10961,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11003,7 +10982,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.180Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11024,7 +11003,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11045,7 +11024,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11066,7 +11045,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11087,7 +11066,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11108,7 +11087,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11129,7 +11108,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11150,7 +11129,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11171,7 +11150,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11192,7 +11171,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11213,7 +11192,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11234,7 +11213,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T06:38:26.014Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11255,7 +11234,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11276,7 +11255,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11297,7 +11276,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11318,7 +11297,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11339,7 +11318,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11360,7 +11339,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11381,7 +11360,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11402,7 +11381,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11423,7 +11402,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.545Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11444,7 +11423,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11465,7 +11444,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11486,7 +11465,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11507,7 +11486,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11528,7 +11507,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11549,7 +11528,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11570,7 +11549,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11591,7 +11570,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11612,7 +11591,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11633,7 +11612,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11654,7 +11633,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11675,7 +11654,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11696,7 +11675,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11717,7 +11696,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11738,7 +11717,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11759,7 +11738,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11780,7 +11759,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11801,7 +11780,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11822,7 +11801,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T06:38:26.490Z",
-      "addedDaysAgo": 0,
+      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11843,7 +11822,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.926Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11864,7 +11843,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.926Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11885,7 +11864,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11906,7 +11885,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11927,7 +11906,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11948,7 +11927,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11969,7 +11948,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11990,7 +11969,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12011,7 +11990,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12032,7 +12011,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12053,7 +12032,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12074,7 +12053,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12095,7 +12074,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12105,7 +12084,7 @@
       "store": "FE",
       "branch": "BOINCHI",
       "brand": "Realme",
-      "model": "Realme 12X (128 GB)",
+      "model": "Realme 12X 5G (128 GB)",
       "storage": "128GB",
       "condition": "SUPER MINT",
       "color": "CORAL RED",
@@ -12116,7 +12095,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12137,7 +12116,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12158,7 +12137,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12179,7 +12158,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12200,7 +12179,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12221,7 +12200,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12242,7 +12221,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12263,7 +12242,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.294Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12284,7 +12263,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12305,7 +12284,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12326,7 +12305,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12347,7 +12326,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12368,7 +12347,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12389,7 +12368,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12410,7 +12389,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12431,7 +12410,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12452,7 +12431,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12473,7 +12452,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12494,7 +12473,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12515,7 +12494,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12536,7 +12515,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12557,7 +12536,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12578,7 +12557,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12599,7 +12578,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12620,7 +12599,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12641,7 +12620,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12662,7 +12641,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12683,7 +12662,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.767Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12704,7 +12683,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.100Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12725,7 +12704,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.427Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12746,7 +12725,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.427Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12767,7 +12746,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.428Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12788,7 +12767,7 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.428Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12809,7 +12788,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.428Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12830,7 +12809,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.780Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12851,7 +12830,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.780Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12872,7 +12851,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12893,7 +12872,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12914,7 +12893,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12935,7 +12914,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12956,7 +12935,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12977,7 +12956,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12998,7 +12977,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13019,7 +12998,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13040,7 +13019,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13061,7 +13040,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13082,7 +13061,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13103,7 +13082,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13124,7 +13103,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:11.138Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13145,7 +13124,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:50:51.548Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13166,7 +13145,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:50:52.949Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13187,7 +13166,7 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:50:53.531Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13208,9 +13187,30 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T14:47:37.123Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b0acf79afaa4984a25e7d0a",
+      "ref": "IMEI:NH8GX",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "samsung",
+      "model": "SAMSUNG GALAXY TAB A9+ 5G",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "NAVY",
+      "price": 12999,
+      "mrp": 32999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-11-28T12:56:25.145Z",
+      "addedDaysAgo": 5,
+      "soldAt": "2026-12-02T19:32:42.329Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b059da0cedbedd12ae564bf",
@@ -13229,9 +13229,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-24T14:22:24.648Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": "2026-12-02T17:39:05.051Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "FE_683",
@@ -13250,9 +13250,9 @@
       "hasBox": false,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-02T17:39:05.051Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0aca37cf656e922261f1a2",
@@ -13271,9 +13271,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:33:59.254Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-02T15:40:58.695Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6ad48947dcbb03208058e564",
@@ -13292,9 +13292,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-18T08:54:31.268Z",
-      "addedDaysAgo": 45,
+      "addedDaysAgo": 46,
       "soldAt": "2026-12-02T15:40:58.695Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6ae84340c64e200dcc861440",
@@ -13313,9 +13313,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-02T08:01:04.134Z",
-      "addedDaysAgo": 30,
+      "addedDaysAgo": 31,
       "soldAt": "2026-12-02T15:40:58.695Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6ac3bce19fa342fc85cf097d",
@@ -13334,9 +13334,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-05T15:06:09.273Z",
-      "addedDaysAgo": 58,
+      "addedDaysAgo": 59,
       "soldAt": "2026-12-02T13:27:48.889Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6ae1c77ecdda06cc660f1f5a",
@@ -13355,9 +13355,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-28T09:59:26.968Z",
-      "addedDaysAgo": 35,
+      "addedDaysAgo": 36,
       "soldAt": "2026-12-02T13:27:48.889Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6ad0f9ba74aa0c8ad5c3ef6c",
@@ -13376,9 +13376,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-15T16:05:14.225Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": "2026-12-02T11:22:17.322Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6acc6e7a84b070092ccd423c",
@@ -13397,9 +13397,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-12T05:22:02.377Z",
-      "addedDaysAgo": 51,
+      "addedDaysAgo": 52,
       "soldAt": "2026-12-02T11:22:17.322Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0acb59afaa4984a25e5a23",
@@ -13418,9 +13418,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:38:49.913Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-02T11:22:17.322Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0ac989cf656e922261ef81",
@@ -13439,9 +13439,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:31:05.945Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-02T09:11:37.291Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0acbb3cedbedd12aec4ff2",
@@ -13460,9 +13460,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:40:19.239Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-02T09:11:37.291Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "FE_925",
@@ -13481,9 +13481,9 @@
       "hasBox": false,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:56:07.450Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-02T09:11:37.291Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0acab3cedbedd12aec4e46",
@@ -13502,9 +13502,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:36:03.544Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-02T06:42:49.834Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0e8d59986dd07f6f4c6682",
@@ -13523,9 +13523,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T09:03:21.418Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-02T06:42:49.834Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "FE_504",
@@ -13544,9 +13544,9 @@
       "hasBox": false,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T14:47:28.000Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-02T06:42:49.834Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "FE_431",
@@ -13565,9 +13565,9 @@
       "hasBox": false,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-02T06:42:49.834Z",
-      "soldDaysAgo": 0
+      "soldDaysAgo": 1
     },
     {
       "id": "MP_6b0e905024f29b669a5221e1",
@@ -13586,9 +13586,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T09:16:00.043Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-01T16:41:49.318Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6aef05376ea2421bf24a4d17",
@@ -13607,9 +13607,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-07T11:02:15.335Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0e8f23b112e8dbdeb5d319",
@@ -13628,9 +13628,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T09:10:59.594Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6ae9866253bee6621284e0e9",
@@ -13649,9 +13649,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-03T06:59:46.160Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0e8f7b986dd07f6f4c88f8",
@@ -13670,9 +13670,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T09:12:27.333Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0acb8fcf656e922261f4c0",
@@ -13691,9 +13691,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:39:43.660Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "FE_476",
@@ -13712,9 +13712,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:56:08.184Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "PR_wuLi5fMTE0OTk=",
@@ -13733,9 +13733,9 @@
       "hasBox": false,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:50:54.921Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-01T14:47:38.818Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0acc8e72233f39d3dabde1",
@@ -13754,9 +13754,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-28T12:43:58.408Z",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6aef064deef27ca6c504d796",
@@ -13775,9 +13775,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-07T11:06:53.801Z",
-      "addedDaysAgo": 25,
+      "addedDaysAgo": 26,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b07f028cedbedd12ae86622",
@@ -13796,9 +13796,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-26T08:39:04.897Z",
-      "addedDaysAgo": 6,
+      "addedDaysAgo": 7,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6a99774ca5812fe1b42d0d0e",
@@ -13817,9 +13817,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-09-03T13:34:04.379Z",
-      "addedDaysAgo": 90,
+      "addedDaysAgo": 91,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6ae9a7f153bee66212854a05",
@@ -13838,9 +13838,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-03T09:22:57.937Z",
-      "addedDaysAgo": 29,
+      "addedDaysAgo": 30,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6ad109da74aa0c8ad5c43279",
@@ -13859,9 +13859,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-15T17:14:02.479Z",
-      "addedDaysAgo": 48,
+      "addedDaysAgo": 49,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6ad240931f312e37a96d842a",
@@ -13880,9 +13880,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-10-16T15:19:47.820Z",
-      "addedDaysAgo": 47,
+      "addedDaysAgo": 48,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0d7f99986dd07f6f4b026c",
@@ -13901,9 +13901,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-30T13:52:25.522Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b059c0e3c11a47eeeec3211",
@@ -13922,9 +13922,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-24T14:15:42.114Z",
-      "addedDaysAgo": 8,
+      "addedDaysAgo": 9,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "FE_427",
@@ -13943,9 +13943,9 @@
       "hasBox": false,
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
-      "addedDaysAgo": 1,
+      "addedDaysAgo": 2,
       "soldAt": "2026-12-01T12:37:56.993Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0d7ff399f354e119a5eb2d",
@@ -13964,9 +13964,9 @@
       "hasBox": true,
       "status": "Sold Out",
       "firstSeenAt": "2026-11-30T13:53:55.787Z",
-      "addedDaysAgo": 2,
+      "addedDaysAgo": 3,
       "soldAt": "2026-12-01T10:24:45.370Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0ac8e8afaa4984a25e5611",
@@ -13984,10 +13984,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "firstSeenAt": "2026-11-28T12:28:24.630Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0acb72cedbedd12aec4f83",
@@ -14005,10 +14005,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "firstSeenAt": "2026-11-28T12:39:14.788Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6af863ff93136027f01fd959",
@@ -14026,10 +14026,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 18,
+      "addedDaysAgo": 19,
       "firstSeenAt": "2026-11-14T13:37:03.338Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6ac4201754fe2669ec8815de",
@@ -14047,10 +14047,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 57,
+      "addedDaysAgo": 58,
       "firstSeenAt": "2026-10-05T22:09:27.381Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6aa4797e0c7daba70eea26be",
@@ -14068,10 +14068,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 81,
+      "addedDaysAgo": 82,
       "firstSeenAt": "2026-09-11T21:58:22.157Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0acbec72233f39d3dabcf6",
@@ -14089,10 +14089,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "firstSeenAt": "2026-11-28T12:41:16.059Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     },
     {
       "id": "MP_6b0acf9472233f39d3dac418",
@@ -14110,10 +14110,10 @@
       "warranty": "",
       "hasBox": true,
       "status": "Sold Out",
-      "addedDaysAgo": 4,
+      "addedDaysAgo": 5,
       "firstSeenAt": "2026-11-28T12:56:52.586Z",
       "soldAt": "2026-12-01T07:50:55.043Z",
-      "soldDaysAgo": 1
+      "soldDaysAgo": 2
     }
   ]
 }
