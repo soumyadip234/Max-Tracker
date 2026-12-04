@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "10:28 am",
-  "lastUpdatedISO": "2026-12-04T04:58:53.143Z",
+  "lastUpdated": "11:25 am",
+  "lastUpdatedISO": "2026-12-04T05:55:42.287Z",
   "stats": {
-    "totalInventory": 616,
+    "totalInventory": 614,
     "listedToday": 0,
-    "soldToday": 1,
-    "todayRevenue": 17999
+    "soldToday": 3,
+    "todayRevenue": 101997
   },
   "stores": {
     "MX": 0,
-    "MP": 466,
+    "MP": 465,
     "MB": 0,
-    "FE": 146,
+    "FE": 145,
     "PR": 4
   },
   "dailyVelocity": [
@@ -61,8 +61,8 @@
       "date": "2026-12-04",
       "label": "04 Dec",
       "listed": 0,
-      "sold": 1,
-      "revenue": 17999
+      "sold": 3,
+      "revenue": 101997
     }
   ],
   "products": [
@@ -1680,27 +1680,6 @@
       "status": "In Stock",
       "firstSeenAt": "2025-12-13T11:38:09.165Z",
       "addedDaysAgo": 356,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6a6c4dcf22737e6af91e18d3",
-      "ref": "IMEI:15212",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "samsung",
-      "model": "SAMSUNG GALAXY A16 5G",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "GOLD",
-      "price": 13999,
-      "mrp": 21499,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-07-31T07:25:03.112Z",
-      "addedDaysAgo": 126,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10462,27 +10441,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_859",
-      "ref": "#859",
-      "store": "FE",
-      "branch": "TITANIUM SILVERBLUE",
-      "brand": "Samsung",
-      "model": "Galaxy S25 Ultra (256 GB)",
-      "storage": "256GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 69999,
-      "mrp": 129628,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 3,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_885",
       "ref": "#885",
       "store": "FE",
@@ -13001,6 +12959,48 @@
       "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6a6c4dcf22737e6af91e18d3",
+      "ref": "IMEI:15212",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "samsung",
+      "model": "SAMSUNG GALAXY A16 5G",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "GOLD",
+      "price": 13999,
+      "mrp": 21499,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-07-31T07:25:03.112Z",
+      "addedDaysAgo": 126,
+      "soldAt": "2026-12-04T05:55:42.287Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "FE_859",
+      "ref": "#859",
+      "store": "FE",
+      "branch": "TITANIUM SILVERBLUE",
+      "brand": "Samsung",
+      "model": "Galaxy S25 Ultra (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 69999,
+      "mrp": 129628,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:56:07.448Z",
+      "addedDaysAgo": 3,
+      "soldAt": "2026-12-04T05:55:42.287Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6ae19dde89f8e09d6d3d3a85",
