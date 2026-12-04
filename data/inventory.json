@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "09:58 pm",
-  "lastUpdatedISO": "2026-12-04T16:28:48.984Z",
+  "lastUpdated": "10:57 pm",
+  "lastUpdatedISO": "2026-12-04T17:27:23.643Z",
   "stats": {
     "totalInventory": 612,
-    "listedToday": 15,
-    "soldToday": 20,
-    "todayRevenue": 605980
+    "listedToday": 16,
+    "soldToday": 21,
+    "todayRevenue": 630979
   },
   "stores": {
     "MX": 0,
@@ -60,9 +60,9 @@
     {
       "date": "2026-12-04",
       "label": "04 Dec",
-      "listed": 15,
-      "sold": 20,
-      "revenue": 605980
+      "listed": 16,
+      "sold": 21,
+      "revenue": 630979
     }
   ],
   "products": [
@@ -12856,12 +12856,12 @@
       "soldDaysAgo": null
     },
     {
-      "id": "PR_BST18yNDk5OQ==",
-      "ref": "#LL0SM",
+      "id": "PR_RFIDVHXzI0OTk5",
+      "ref": "#VB06A",
       "store": "PR",
-      "branch": "MOBILE PRIORITY MALDA",
+      "branch": "KRISHNANAGAR MOBILE PRIORITY",
       "brand": "Nothing",
-      "model": "NOTHING 4A PRO",
+      "model": "NOTHING 3A LITE 5G",
       "storage": "—",
       "condition": "GOOD",
       "color": "",
@@ -12871,8 +12871,8 @@
       "warranty": "",
       "hasBox": false,
       "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:50:53.531Z",
-      "addedDaysAgo": 3,
+      "firstSeenAt": "2026-12-04T17:27:22.115Z",
+      "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12917,6 +12917,27 @@
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "PR_BST18yNDk5OQ==",
+      "ref": "#LL0SM",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY MALDA",
+      "brand": "Nothing",
+      "model": "NOTHING 4A PRO",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 24999,
+      "mrp": 42999,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:50:53.531Z",
+      "addedDaysAgo": 3,
+      "soldAt": "2026-12-04T17:27:23.643Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6afc66263a2a84e813350c7f",
