@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "08:46 pm",
-  "lastUpdatedISO": "2026-12-04T15:16:17.238Z",
+  "lastUpdated": "09:58 pm",
+  "lastUpdatedISO": "2026-12-04T16:28:48.984Z",
   "stats": {
-    "totalInventory": 613,
+    "totalInventory": 612,
     "listedToday": 15,
-    "soldToday": 19,
-    "todayRevenue": 525981
+    "soldToday": 20,
+    "todayRevenue": 605980
   },
   "stores": {
     "MX": 0,
-    "MP": 459,
+    "MP": 458,
     "MB": 0,
     "FE": 149,
     "PR": 5
@@ -61,8 +61,8 @@
       "date": "2026-12-04",
       "label": "04 Dec",
       "listed": 15,
-      "sold": 19,
-      "revenue": 525981
+      "sold": 20,
+      "revenue": 605980
     }
   ],
   "products": [
@@ -4662,27 +4662,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-11-15T12:28:25.308Z",
       "addedDaysAgo": 19,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6afc66263a2a84e813350c7f",
-      "ref": "IMEI:57114",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO X300 PRO 5G",
-      "storage": "512GB",
-      "condition": "SUPERMINT",
-      "color": "DUNE GOLD",
-      "price": 79999,
-      "mrp": 119999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-11-17T14:35:18.867Z",
-      "addedDaysAgo": 17,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10777,27 +10756,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_543",
-      "ref": "#543",
-      "store": "FE",
-      "branch": "SAPPHIRE BLUE",
-      "brand": "Vivo",
-      "model": "Vivo V50e 5G (256 GB)",
-      "storage": "256GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 21499,
-      "mrp": 35244,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 3,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_996",
       "ref": "#996",
       "store": "FE",
@@ -10815,6 +10773,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T06:38:26.014Z",
       "addedDaysAgo": 2,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_543",
+      "ref": "#543",
+      "store": "FE",
+      "branch": "SAPPHIRE BLUE",
+      "brand": "Vivo",
+      "model": "Vivo V50e 5G (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 21499,
+      "mrp": 35244,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:08.181Z",
+      "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12938,6 +12917,27 @@
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6afc66263a2a84e813350c7f",
+      "ref": "IMEI:57114",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO X300 PRO 5G",
+      "storage": "512GB",
+      "condition": "SUPERMINT",
+      "color": "DUNE GOLD",
+      "price": 79999,
+      "mrp": 119999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-11-17T14:35:18.867Z",
+      "addedDaysAgo": 17,
+      "soldAt": "2026-12-04T16:28:48.984Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b129f9a99f354e119ad42e4",
