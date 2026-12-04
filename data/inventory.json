@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "11:25 am",
-  "lastUpdatedISO": "2026-12-04T05:55:42.287Z",
+  "lastUpdated": "12:26 pm",
+  "lastUpdatedISO": "2026-12-04T06:56:44.112Z",
   "stats": {
-    "totalInventory": 614,
+    "totalInventory": 613,
     "listedToday": 0,
-    "soldToday": 3,
-    "todayRevenue": 101997
+    "soldToday": 4,
+    "todayRevenue": 135496
   },
   "stores": {
     "MX": 0,
-    "MP": 465,
+    "MP": 464,
     "MB": 0,
     "FE": 145,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-04",
       "label": "04 Dec",
       "listed": 0,
-      "sold": 3,
-      "revenue": 101997
+      "sold": 4,
+      "revenue": 135496
     }
   ],
   "products": [
@@ -2646,27 +2646,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:07:48.722Z",
       "addedDaysAgo": 3,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b104989b112e8dbdeb84fbe",
-      "ref": "IMEI:82435",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "oneplus",
-      "model": "ONEPLUS 12",
-      "storage": "512GB",
-      "condition": "GOOD",
-      "color": "FLOWY EMERALD",
-      "price": 33499,
-      "mrp": 69999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-02T16:38:33.370Z",
-      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11323,27 +11302,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_491",
-      "ref": "#491",
-      "store": "FE",
-      "branch": "SUNRISE GOLD",
-      "brand": "Oppo",
-      "model": "Oppo Reno 8T (128 GB)",
-      "storage": "128GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 15999,
-      "mrp": 39022,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.547Z",
-      "addedDaysAgo": 3,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_515",
       "ref": "#515",
       "store": "FE",
@@ -11360,6 +11318,27 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
+      "addedDaysAgo": 3,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_491",
+      "ref": "#491",
+      "store": "FE",
+      "branch": "SUNRISE GOLD",
+      "brand": "Oppo",
+      "model": "Oppo Reno 8T (128 GB)",
+      "storage": "128GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 15999,
+      "mrp": 39022,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:08.547Z",
       "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
@@ -12959,6 +12938,27 @@
       "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b104989b112e8dbdeb84fbe",
+      "ref": "IMEI:82435",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "oneplus",
+      "model": "ONEPLUS 12",
+      "storage": "512GB",
+      "condition": "GOOD",
+      "color": "FLOWY EMERALD",
+      "price": 33499,
+      "mrp": 69999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-02T16:38:33.370Z",
+      "addedDaysAgo": 2,
+      "soldAt": "2026-12-04T06:56:44.112Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6a6c4dcf22737e6af91e18d3",
