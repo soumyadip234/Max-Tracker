@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "12:26 pm",
-  "lastUpdatedISO": "2026-12-04T06:56:44.112Z",
+  "lastUpdated": "01:55 pm",
+  "lastUpdatedISO": "2026-12-04T08:25:49.032Z",
   "stats": {
     "totalInventory": 613,
-    "listedToday": 0,
-    "soldToday": 4,
-    "todayRevenue": 135496
+    "listedToday": 1,
+    "soldToday": 5,
+    "todayRevenue": 182495
   },
   "stores": {
     "MX": 0,
-    "MP": 464,
+    "MP": 463,
     "MB": 0,
-    "FE": 145,
+    "FE": 146,
     "PR": 4
   },
   "dailyVelocity": [
@@ -60,9 +60,9 @@
     {
       "date": "2026-12-04",
       "label": "04 Dec",
-      "listed": 0,
-      "sold": 4,
-      "revenue": 135496
+      "listed": 1,
+      "sold": 5,
+      "revenue": 182495
     }
   ],
   "products": [
@@ -4914,27 +4914,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T09:14:37.094Z",
       "addedDaysAgo": 3,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b0fd892986dd07f6f4e9ca5",
-      "ref": "IMEI:90255",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO V80",
-      "storage": "128GB",
-      "condition": "OPENBOX",
-      "color": "HORIZONE. BLUE",
-      "price": 46999,
-      "mrp": 111999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-02T08:36:34.302Z",
-      "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -10567,6 +10546,27 @@
       "soldDaysAgo": null
     },
     {
+      "id": "FE_1003",
+      "ref": "#1003",
+      "store": "FE",
+      "branch": "JAZZY GREEN",
+      "brand": "Samsung",
+      "model": "Galaxy F15 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "",
+      "price": 9999,
+      "mrp": 16947,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-04T08:25:38.408Z",
+      "addedDaysAgo": 0,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
       "id": "FE_83",
       "ref": "#83",
       "store": "FE",
@@ -12938,6 +12938,27 @@
       "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b0fd892986dd07f6f4e9ca5",
+      "ref": "IMEI:90255",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO V80",
+      "storage": "128GB",
+      "condition": "OPENBOX",
+      "color": "HORIZONE. BLUE",
+      "price": 46999,
+      "mrp": 111999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-02T08:36:34.302Z",
+      "addedDaysAgo": 2,
+      "soldAt": "2026-12-04T08:25:49.032Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b104989b112e8dbdeb84fbe",
