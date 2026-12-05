@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "07:19 pm",
-  "lastUpdatedISO": "2026-12-05T13:49:30.524Z",
+  "lastUpdated": "08:07 pm",
+  "lastUpdatedISO": "2026-12-05T14:37:55.846Z",
   "stats": {
-    "totalInventory": 608,
+    "totalInventory": 607,
     "listedToday": 8,
-    "soldToday": 15,
-    "todayRevenue": 386485
+    "soldToday": 16,
+    "todayRevenue": 420285
   },
   "stores": {
     "MX": 0,
     "MP": 454,
     "MB": 0,
-    "FE": 149,
+    "FE": 148,
     "PR": 5
   },
   "dailyVelocity": [
@@ -61,8 +61,8 @@
       "date": "2026-12-05",
       "label": "05 Dec",
       "listed": 8,
-      "sold": 15,
-      "revenue": 386485
+      "sold": 16,
+      "revenue": 420285
     }
   ],
   "products": [
@@ -12373,27 +12373,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_790",
-      "ref": "#790",
-      "store": "FE",
-      "branch": "FONEXPORT",
-      "brand": "Nothing",
-      "model": "Nothing Phone 4b (256 GB)",
-      "storage": "256GB",
-      "condition": "OPEN BOX",
-      "color": "Black",
-      "price": 33800,
-      "mrp": 60357,
-      "battery": null,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:10.428Z",
-      "addedDaysAgo": 4,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_827",
       "ref": "#827",
       "store": "FE",
@@ -12833,6 +12812,27 @@
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "FE_790",
+      "ref": "#790",
+      "store": "FE",
+      "branch": "FONEXPORT",
+      "brand": "Nothing",
+      "model": "Nothing Phone 4b (256 GB)",
+      "storage": "256GB",
+      "condition": "OPEN BOX",
+      "color": "Black",
+      "price": 33800,
+      "mrp": 60357,
+      "battery": null,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:56:10.428Z",
+      "addedDaysAgo": 4,
+      "soldAt": "2026-12-05T14:37:55.846Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6afc78710f2be58fc165c575",
