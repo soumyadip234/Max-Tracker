@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "03:17 pm",
-  "lastUpdatedISO": "2026-12-05T09:47:19.969Z",
+  "lastUpdated": "04:14 pm",
+  "lastUpdatedISO": "2026-12-05T10:44:36.207Z",
   "stats": {
     "totalInventory": 610,
-    "listedToday": 1,
-    "soldToday": 5,
-    "todayRevenue": 97995
+    "listedToday": 2,
+    "soldToday": 6,
+    "todayRevenue": 104994
   },
   "stores": {
     "MX": 0,
@@ -60,9 +60,9 @@
     {
       "date": "2026-12-05",
       "label": "05 Dec",
-      "listed": 1,
-      "sold": 5,
-      "revenue": 97995
+      "listed": 2,
+      "sold": 6,
+      "revenue": 104994
     }
   ],
   "products": [
@@ -10693,27 +10693,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_535",
-      "ref": "#535",
-      "store": "FE",
-      "branch": "DIAMOND BLACK",
-      "brand": "Vivo",
-      "model": "Vivo Y29 5G (128 GB)",
-      "storage": "128GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 10499,
-      "mrp": 18102,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.181Z",
-      "addedDaysAgo": 4,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_996",
       "ref": "#996",
       "store": "FE",
@@ -10731,6 +10710,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-02T06:38:26.014Z",
       "addedDaysAgo": 3,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_535",
+      "ref": "#535",
+      "store": "FE",
+      "branch": "DIAMOND BLACK",
+      "brand": "Vivo",
+      "model": "Vivo Y29 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 10499,
+      "mrp": 18102,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:08.181Z",
+      "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12079,27 +12079,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_687",
-      "ref": "#687",
-      "store": "FE",
-      "branch": "STARBURST WHITE",
-      "brand": "Xiaomi",
-      "model": "Redmi Note 11 (64 GB)",
-      "storage": "64GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 6999,
-      "mrp": 17946,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 4,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_688",
       "ref": "#688",
       "store": "FE",
@@ -12327,6 +12306,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.767Z",
       "addedDaysAgo": 4,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_796",
+      "ref": "#796",
+      "store": "FE",
+      "branch": "MATTE BLACK",
+      "brand": "Xiaomi",
+      "model": "Redmi Note 11T 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "",
+      "price": 12499,
+      "mrp": 20832,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-05T10:44:27.375Z",
+      "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12875,6 +12875,27 @@
       "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "FE_687",
+      "ref": "#687",
+      "store": "FE",
+      "branch": "STARBURST WHITE",
+      "brand": "Xiaomi",
+      "model": "Redmi Note 11 (64 GB)",
+      "storage": "64GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 6999,
+      "mrp": 17946,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:56:09.296Z",
+      "addedDaysAgo": 4,
+      "soldAt": "2026-12-05T10:44:36.207Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "FE_1003",
