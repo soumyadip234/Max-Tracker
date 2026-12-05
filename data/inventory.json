@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "09:20 am",
-  "lastUpdatedISO": "2026-12-05T03:50:14.382Z",
+  "lastUpdated": "10:19 am",
+  "lastUpdatedISO": "2026-12-05T04:49:48.365Z",
   "stats": {
     "totalInventory": 612,
     "listedToday": 0,
-    "soldToday": 0,
-    "todayRevenue": 0
+    "soldToday": 1,
+    "todayRevenue": 13499
   },
   "stores": {
     "MX": 0,
@@ -54,15 +54,15 @@
       "date": "2026-12-04",
       "label": "04 Dec",
       "listed": 16,
-      "sold": 21,
-      "revenue": 630979
+      "sold": 20,
+      "revenue": 614480
     },
     {
       "date": "2026-12-05",
       "label": "05 Dec",
       "listed": 0,
-      "sold": 0,
-      "revenue": 0
+      "sold": 1,
+      "revenue": 13499
     }
   ],
   "products": [
@@ -12898,6 +12898,27 @@
       "soldDaysAgo": null
     },
     {
+      "id": "PR_wuLi5fMTY0OTk=",
+      "ref": "#CK0S4",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY BARRACKPORE",
+      "brand": "iQOO",
+      "model": "IQOO Z10 LITE (5G) |...",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 16499,
+      "mrp": 22499,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T14:47:37.123Z",
+      "addedDaysAgo": 4,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
       "id": "PR_A1R18xMzQ5OQ==",
       "ref": "#7VT96",
       "store": "PR",
@@ -12912,11 +12933,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "In Stock",
+      "status": "Sold Out",
       "firstSeenAt": "2026-12-04T15:16:17.178Z",
       "addedDaysAgo": 1,
-      "soldAt": null,
-      "soldDaysAgo": null
+      "soldAt": "2026-12-05T04:49:48.365Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "PR_BST18yNDk5OQ==",
@@ -12999,27 +13020,6 @@
       "status": "Sold Out",
       "firstSeenAt": "2026-12-04T11:05:48.409Z",
       "addedDaysAgo": 1,
-      "soldAt": "2026-12-04T15:16:17.238Z",
-      "soldDaysAgo": 1
-    },
-    {
-      "id": "PR_wuLi5fMTY0OTk=",
-      "ref": "#CK0S4",
-      "store": "PR",
-      "branch": "MOBILE PRIORITY BARRACKPORE",
-      "brand": "iQOO",
-      "model": "IQOO Z10 LITE (5G) |...",
-      "storage": "—",
-      "condition": "GOOD",
-      "color": "",
-      "price": 16499,
-      "mrp": 22499,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "Sold Out",
-      "firstSeenAt": "2026-12-01T14:47:37.123Z",
-      "addedDaysAgo": 4,
       "soldAt": "2026-12-04T15:16:17.238Z",
       "soldDaysAgo": 1
     },
