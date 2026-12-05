@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "08:55 pm",
-  "lastUpdatedISO": "2026-12-05T15:25:01.502Z",
+  "lastUpdated": "09:42 pm",
+  "lastUpdatedISO": "2026-12-05T16:12:50.730Z",
   "stats": {
-    "totalInventory": 605,
+    "totalInventory": 603,
     "listedToday": 8,
-    "soldToday": 19,
-    "todayRevenue": 597085
+    "soldToday": 21,
+    "todayRevenue": 623883
   },
   "stores": {
     "MX": 0,
-    "MP": 453,
+    "MP": 451,
     "MB": 0,
     "FE": 147,
     "PR": 5
@@ -61,8 +61,8 @@
       "date": "2026-12-05",
       "label": "05 Dec",
       "listed": 8,
-      "sold": 19,
-      "revenue": 597085
+      "sold": 21,
+      "revenue": 623883
     }
   ],
   "products": [
@@ -3485,27 +3485,6 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-07T13:08:46.254Z",
-      "addedDaysAgo": 59,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ac644d9a245a137b6af596c",
-      "ref": "IMEI:16406",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO Y19S 5G",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "MAJESTIC GREEN",
-      "price": 13999,
-      "mrp": 17499,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-07T13:10:49.496Z",
       "addedDaysAgo": 59,
       "soldAt": null,
       "soldDaysAgo": null
@@ -9391,27 +9370,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "MP_6b0d7f85c8ed3056691bb5ec",
-      "ref": "IMEI:62217",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "motorola",
-      "model": "MOTO G37",
-      "storage": "64GB",
-      "condition": "NOTACTIVATED",
-      "color": "PANTONE IMPENETRABLE ( BLACK)",
-      "price": 12799,
-      "mrp": 24999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-11-30T13:52:05.564Z",
-      "addedDaysAgo": 5,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "MP_6b129e78986dd07f6f52b263",
       "ref": "IMEI:24293",
       "store": "MP",
@@ -12770,6 +12728,48 @@
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ac644d9a245a137b6af596c",
+      "ref": "IMEI:16406",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO Y19S 5G",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "MAJESTIC GREEN",
+      "price": 13999,
+      "mrp": 17499,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-07T13:10:49.496Z",
+      "addedDaysAgo": 59,
+      "soldAt": "2026-12-05T16:12:50.730Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "MP_6b0d7f85c8ed3056691bb5ec",
+      "ref": "IMEI:62217",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "motorola",
+      "model": "MOTO G37",
+      "storage": "64GB",
+      "condition": "NOTACTIVATED",
+      "color": "PANTONE IMPENETRABLE ( BLACK)",
+      "price": 12799,
+      "mrp": 24999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-11-30T13:52:05.564Z",
+      "addedDaysAgo": 5,
+      "soldAt": "2026-12-05T16:12:50.730Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b115cf099f354e119ab3eec",
