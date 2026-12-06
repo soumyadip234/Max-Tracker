@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "02:07 am",
-  "lastUpdatedISO": "2026-12-06T20:37:58.173Z",
+  "lastUpdated": "02:59 am",
+  "lastUpdatedISO": "2026-12-06T21:29:36.622Z",
   "stats": {
     "totalInventory": 618,
     "listedToday": 0,
     "soldToday": 1,
-    "todayRevenue": 9999
+    "todayRevenue": 31999
   },
   "stores": {
     "MX": 0,
@@ -62,7 +62,7 @@
       "label": "07 Dec",
       "listed": 0,
       "sold": 1,
-      "revenue": 9999
+      "revenue": 31999
     }
   ],
   "products": [
@@ -10735,22 +10735,22 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_1014",
-      "ref": "#1014",
+      "id": "FE_1003",
+      "ref": "#1003",
       "store": "FE",
-      "branch": "BOINCHI",
+      "branch": "JAZZY GREEN",
       "brand": "Samsung",
-      "model": "Galaxy S24 (128 GB)",
+      "model": "Galaxy F15 5G (128 GB)",
       "storage": "128GB",
-      "condition": "SUPER MINT",
-      "color": "COBALT VIOLET",
-      "price": 31999,
-      "mrp": 74416,
+      "condition": "MINT",
+      "color": "",
+      "price": 9999,
+      "mrp": 16947,
       "battery": null,
       "warranty": "",
       "hasBox": false,
       "status": "In Stock",
-      "firstSeenAt": "2026-12-04T09:42:02.707Z",
+      "firstSeenAt": "2026-12-04T08:25:38.408Z",
       "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
@@ -13045,24 +13045,24 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_1003",
-      "ref": "#1003",
+      "id": "FE_1014",
+      "ref": "#1014",
       "store": "FE",
-      "branch": "JAZZY GREEN",
+      "branch": "BOINCHI",
       "brand": "Samsung",
-      "model": "Galaxy F15 5G (128 GB)",
+      "model": "Galaxy S24 (128 GB)",
       "storage": "128GB",
-      "condition": "MINT",
-      "color": "",
-      "price": 9999,
-      "mrp": 16947,
+      "condition": "SUPER MINT",
+      "color": "COBALT VIOLET",
+      "price": 31999,
+      "mrp": 74416,
       "battery": null,
       "warranty": "",
       "hasBox": false,
       "status": "Sold Out",
-      "firstSeenAt": "2026-12-04T08:25:38.408Z",
+      "firstSeenAt": "2026-12-04T09:42:02.707Z",
       "addedDaysAgo": 3,
-      "soldAt": "2026-12-06T19:00:12.553Z",
+      "soldAt": "2026-12-06T21:29:36.622Z",
       "soldDaysAgo": 0
     },
     {
