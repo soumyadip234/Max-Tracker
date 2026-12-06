@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "04:04 pm",
-  "lastUpdatedISO": "2026-12-06T10:34:43.217Z",
+  "lastUpdated": "05:00 pm",
+  "lastUpdatedISO": "2026-12-06T11:30:00.622Z",
   "stats": {
-    "totalInventory": 623,
+    "totalInventory": 622,
     "listedToday": 30,
-    "soldToday": 9,
-    "todayRevenue": 249992
+    "soldToday": 10,
+    "todayRevenue": 264991
   },
   "stores": {
     "MX": 0,
-    "MP": 474,
+    "MP": 473,
     "MB": 0,
     "FE": 145,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-06",
       "label": "06 Dec",
       "listed": 30,
-      "sold": 9,
-      "revenue": 249992
+      "sold": 10,
+      "revenue": 264991
     }
   ],
   "products": [
@@ -2205,27 +2205,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-10-19T16:49:34.417Z",
       "addedDaysAgo": 48,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ad8726b0cbe548288ae2f49",
-      "ref": "IMEI:38269",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "samsung",
-      "model": "SAMSUNG GALAXY A15 5G",
-      "storage": "128GB",
-      "condition": "SUPERMINT",
-      "color": "OPTIMISTIC BLUE",
-      "price": 14999,
-      "mrp": 21499,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-21T08:06:03.683Z",
-      "addedDaysAgo": 46,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -13148,6 +13127,27 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ad8726b0cbe548288ae2f49",
+      "ref": "IMEI:38269",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "samsung",
+      "model": "SAMSUNG GALAXY A15 5G",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "OPTIMISTIC BLUE",
+      "price": 14999,
+      "mrp": 21499,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-21T08:06:03.683Z",
+      "addedDaysAgo": 46,
+      "soldAt": "2026-12-06T11:30:00.622Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b129d7ab112e8dbdebb49a2",
