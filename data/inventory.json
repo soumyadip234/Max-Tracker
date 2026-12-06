@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "11:53 am",
-  "lastUpdatedISO": "2026-12-06T06:23:28.967Z",
+  "lastUpdated": "01:13 pm",
+  "lastUpdatedISO": "2026-12-06T07:43:14.247Z",
   "stats": {
-    "totalInventory": 599,
+    "totalInventory": 597,
     "listedToday": 0,
-    "soldToday": 1,
-    "todayRevenue": 34999
+    "soldToday": 3,
+    "todayRevenue": 74997
   },
   "stores": {
     "MX": 0,
-    "MP": 447,
+    "MP": 446,
     "MB": 0,
     "FE": 147,
-    "PR": 5
+    "PR": 4
   },
   "dailyVelocity": [
     {
@@ -61,8 +61,8 @@
       "date": "2026-12-06",
       "label": "06 Dec",
       "listed": 0,
-      "sold": 1,
-      "revenue": 34999
+      "sold": 3,
+      "revenue": 74997
     }
   ],
   "products": [
@@ -4347,27 +4347,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-11-07T11:07:18.517Z",
       "addedDaysAgo": 29,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6af1cb60639af5bdedd708ce",
-      "ref": "IMEI:35473",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO V70 FE",
-      "storage": "128GB",
-      "condition": "SUPERMINT",
-      "color": "MONSOON BLUE",
-      "price": 28999,
-      "mrp": 41999,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-11-09T13:32:16.510Z",
-      "addedDaysAgo": 27,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12604,27 +12583,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "PR_4uLl8xMDk5OQ==",
-      "ref": "#UWDDK",
-      "store": "PR",
-      "branch": "MOBILE PRIORITY BARRACKPORE",
-      "brand": "Other",
-      "model": "MOTO G85 (5G) OLIVE...",
-      "storage": "—",
-      "condition": "GOOD",
-      "color": "",
-      "price": 10999,
-      "mrp": 51500,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-04T09:42:12.324Z",
-      "addedDaysAgo": 2,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "PR_A1R18xNjQ5OQ==",
       "ref": "#9T7VE",
       "store": "PR",
@@ -12644,6 +12602,48 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6af1cb60639af5bdedd708ce",
+      "ref": "IMEI:35473",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO V70 FE",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "MONSOON BLUE",
+      "price": 28999,
+      "mrp": 41999,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-11-09T13:32:16.510Z",
+      "addedDaysAgo": 27,
+      "soldAt": "2026-12-06T07:43:14.247Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "PR_4uLl8xMDk5OQ==",
+      "ref": "#UWDDK",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY BARRACKPORE",
+      "brand": "Other",
+      "model": "MOTO G85 (5G) OLIVE...",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 10999,
+      "mrp": 51500,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-04T09:42:12.324Z",
+      "addedDaysAgo": 2,
+      "soldAt": "2026-12-06T07:43:14.247Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6a8d912cab30345d345f928f",
