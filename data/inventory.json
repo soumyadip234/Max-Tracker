@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "11:00 am",
-  "lastUpdatedISO": "2026-12-06T05:30:05.866Z",
+  "lastUpdated": "11:53 am",
+  "lastUpdatedISO": "2026-12-06T06:23:28.967Z",
   "stats": {
-    "totalInventory": 600,
+    "totalInventory": 599,
     "listedToday": 0,
-    "soldToday": 0,
-    "todayRevenue": 0
+    "soldToday": 1,
+    "todayRevenue": 34999
   },
   "stores": {
     "MX": 0,
-    "MP": 448,
+    "MP": 447,
     "MB": 0,
     "FE": 147,
     "PR": 5
@@ -61,32 +61,11 @@
       "date": "2026-12-06",
       "label": "06 Dec",
       "listed": 0,
-      "sold": 0,
-      "revenue": 0
+      "sold": 1,
+      "revenue": 34999
     }
   ],
   "products": [
-    {
-      "id": "MP_6a8d912cab30345d345f928f",
-      "ref": "IMEI:54650",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 14",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "MIDNIGHT",
-      "price": 34999,
-      "mrp": 79900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-08-25T12:57:16.633Z",
-      "addedDaysAgo": 103,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
     {
       "id": "MP_6a9a961c6d162b716592aadb",
       "ref": "IMEI:27491",
@@ -12665,6 +12644,27 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6a8d912cab30345d345f928f",
+      "ref": "IMEI:54650",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 14",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "MIDNIGHT",
+      "price": 34999,
+      "mrp": 79900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-08-25T12:57:16.633Z",
+      "addedDaysAgo": 103,
+      "soldAt": "2026-12-06T06:23:28.967Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b055c93c1172e4a064fb522",
