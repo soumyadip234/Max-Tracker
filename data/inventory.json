@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "07:48 pm",
-  "lastUpdatedISO": "2026-12-07T14:18:05.206Z",
+  "lastUpdated": "09:06 pm",
+  "lastUpdatedISO": "2026-12-07T15:36:25.709Z",
   "stats": {
-    "totalInventory": 577,
+    "totalInventory": 576,
     "listedToday": 4,
-    "soldToday": 47,
-    "todayRevenue": 1201553
+    "soldToday": 49,
+    "todayRevenue": 1235551
   },
   "stores": {
     "MX": 0,
-    "MP": 428,
+    "MP": 427,
     "MB": 0,
     "FE": 145,
     "PR": 4
@@ -33,8 +33,8 @@
       "date": "2026-12-03",
       "label": "03 Dec",
       "listed": 11,
-      "sold": 18,
-      "revenue": 528882
+      "sold": 17,
+      "revenue": 510383
     },
     {
       "date": "2026-12-04",
@@ -61,8 +61,8 @@
       "date": "2026-12-07",
       "label": "07 Dec",
       "listed": 4,
-      "sold": 47,
-      "revenue": 1201553
+      "sold": 49,
+      "revenue": 1235551
     }
   ],
   "products": [
@@ -9013,27 +9013,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "MP_6b151c248e5fefeaed0c32d3",
-      "ref": "IMEI:59655",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "iqoo",
-      "model": "IQOO NEO 7 5G",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "FROST BLUE",
-      "price": 18499,
-      "mrp": 34999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-06T08:26:12.953Z",
-      "addedDaysAgo": 1,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "MP_6b151c743e21578dc88062bf",
       "ref": "IMEI:46754",
       "store": "MP",
@@ -11260,23 +11239,23 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_789",
-      "ref": "#789",
+      "id": "FE_868",
+      "ref": "#868",
       "store": "FE",
-      "branch": "BOINCHI",
+      "branch": "FONEXPORT",
       "brand": "Realme",
-      "model": "Realme P1 5G (128 GB)",
+      "model": "Realme 15x 5G (128 GB)",
       "storage": "128GB",
       "condition": "SUPER MINT",
-      "color": "",
-      "price": 15499,
-      "mrp": 20945,
+      "color": "MAROON RED",
+      "price": 18499,
+      "mrp": 20108,
       "battery": null,
       "warranty": "",
       "hasBox": false,
       "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.928Z",
-      "addedDaysAgo": 6,
+      "firstSeenAt": "2026-12-03T16:17:04.494Z",
+      "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12182,6 +12161,48 @@
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b151c248e5fefeaed0c32d3",
+      "ref": "IMEI:59655",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "iqoo",
+      "model": "IQOO NEO 7 5G",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "FROST BLUE",
+      "price": 18499,
+      "mrp": 34999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-06T08:26:12.953Z",
+      "addedDaysAgo": 1,
+      "soldAt": "2026-12-07T15:36:25.709Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "FE_789",
+      "ref": "#789",
+      "store": "FE",
+      "branch": "BOINCHI",
+      "brand": "Realme",
+      "model": "Realme P1 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 15499,
+      "mrp": 20945,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:56:08.928Z",
+      "addedDaysAgo": 6,
+      "soldAt": "2026-12-07T15:36:25.709Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6aeec944eef27ca6c5048192",
@@ -14427,27 +14448,6 @@
       "status": "Sold Out",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
       "addedDaysAgo": 6,
-      "soldAt": "2026-12-03T18:24:52.084Z",
-      "soldDaysAgo": 4
-    },
-    {
-      "id": "FE_868",
-      "ref": "#868",
-      "store": "FE",
-      "branch": "FONEXPORT",
-      "brand": "Realme",
-      "model": "Realme 15x 5G (128 GB)",
-      "storage": "128GB",
-      "condition": "SUPER MINT",
-      "color": "MAROON RED",
-      "price": 18499,
-      "mrp": 20108,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "Sold Out",
-      "firstSeenAt": "2026-12-03T16:17:04.494Z",
-      "addedDaysAgo": 4,
       "soldAt": "2026-12-03T18:24:52.084Z",
       "soldDaysAgo": 4
     },
