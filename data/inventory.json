@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "04:29 pm",
-  "lastUpdatedISO": "2026-12-07T10:59:18.197Z",
+  "lastUpdated": "05:22 pm",
+  "lastUpdatedISO": "2026-12-07T11:52:31.632Z",
   "stats": {
     "totalInventory": 601,
-    "listedToday": 1,
-    "soldToday": 20,
-    "todayRevenue": 437680
+    "listedToday": 3,
+    "soldToday": 22,
+    "todayRevenue": 466178
   },
   "stores": {
     "MX": 0,
@@ -60,9 +60,9 @@
     {
       "date": "2026-12-07",
       "label": "07 Dec",
-      "listed": 1,
-      "sold": 20,
-      "revenue": 437680
+      "listed": 3,
+      "sold": 22,
+      "revenue": 466178
     }
   ],
   "products": [
@@ -10756,27 +10756,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_384",
-      "ref": "#384",
-      "store": "FE",
-      "branch": "FESTIVE RED",
-      "brand": "Vivo",
-      "model": "Vivo Y51 Pro (256 GB)",
-      "storage": "256GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 24999,
-      "mrp": 37877,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 6,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_1026",
       "ref": "#1026",
       "store": "FE",
@@ -10794,6 +10773,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-06T15:12:45.775Z",
       "addedDaysAgo": 1,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_384",
+      "ref": "#384",
+      "store": "FE",
+      "branch": "FESTIVE RED",
+      "brand": "Vivo",
+      "model": "Vivo Y51 Pro (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 24999,
+      "mrp": 37877,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:08.182Z",
+      "addedDaysAgo": 6,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11953,27 +11953,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_584",
-      "ref": "#584",
-      "store": "FE",
-      "branch": "RANAGHAT",
-      "brand": "Xiaomi",
-      "model": "Redmi 14C 5G (128 GB)",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "STARLIGHT BLUE",
-      "price": 11999,
-      "mrp": 13952,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:09.296Z",
-      "addedDaysAgo": 6,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_688",
       "ref": "#688",
       "store": "FE",
@@ -12222,6 +12201,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-03T16:17:05.152Z",
       "addedDaysAgo": 4,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_804",
+      "ref": "#804",
+      "store": "FE",
+      "branch": "STARSHINE GREEN",
+      "brand": "Xiaomi",
+      "model": "Redmi 13C 4G (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 12499,
+      "mrp": 16024,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-07T11:52:24.220Z",
+      "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12667,6 +12667,48 @@
       "soldDaysAgo": null
     },
     {
+      "id": "PR_A1R18xNzQ5OQ==",
+      "ref": "#9SKVV",
+      "store": "PR",
+      "branch": "MOBILE PRIORITY BARRACKPORE",
+      "brand": "iQOO",
+      "model": "IQOO 11 5G",
+      "storage": "—",
+      "condition": "GOOD",
+      "color": "",
+      "price": 17499,
+      "mrp": 22999,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-07T11:52:31.281Z",
+      "addedDaysAgo": 0,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_584",
+      "ref": "#584",
+      "store": "FE",
+      "branch": "RANAGHAT",
+      "brand": "Xiaomi",
+      "model": "Redmi 14C 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "STARLIGHT BLUE",
+      "price": 11999,
+      "mrp": 13952,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:56:09.296Z",
+      "addedDaysAgo": 6,
+      "soldAt": "2026-12-07T11:52:31.632Z",
+      "soldDaysAgo": 0
+    },
+    {
       "id": "PR_A1R18xNjQ5OQ==",
       "ref": "#9T7VE",
       "store": "PR",
@@ -12681,11 +12723,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "In Stock",
+      "status": "Sold Out",
       "firstSeenAt": "2026-12-05T13:49:30.459Z",
       "addedDaysAgo": 2,
-      "soldAt": null,
-      "soldDaysAgo": null
+      "soldAt": "2026-12-07T11:52:31.632Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6af49402639af5bdedd8885d",
