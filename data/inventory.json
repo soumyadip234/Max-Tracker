@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "11:09 am",
-  "lastUpdatedISO": "2026-12-08T05:39:08.594Z",
+  "lastUpdated": "12:07 pm",
+  "lastUpdatedISO": "2026-12-08T06:37:08.477Z",
   "stats": {
-    "totalInventory": 576,
+    "totalInventory": 574,
     "listedToday": 0,
-    "soldToday": 0,
-    "todayRevenue": 0
+    "soldToday": 2,
+    "todayRevenue": 45198
   },
   "stores": {
     "MX": 0,
-    "MP": 427,
+    "MP": 425,
     "MB": 0,
     "FE": 145,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-08",
       "label": "08 Dec",
       "listed": 0,
-      "sold": 0,
-      "revenue": 0
+      "sold": 2,
+      "revenue": 45198
     }
   ],
   "products": [
@@ -2457,27 +2457,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-11-17T14:36:52.527Z",
       "addedDaysAgo": 21,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b0e8cdd986dd07f6f4c659d",
-      "ref": "IMEI:73939",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "oneplus",
-      "model": "ONEPLUS NORD CE 5",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "NEXUS BLUE",
-      "price": 24199,
-      "mrp": 26999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T09:01:17.557Z",
-      "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -5207,27 +5186,6 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-09-26T07:21:48.978Z",
-      "addedDaysAgo": 73,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ab7734eda0388e188231688",
-      "ref": "IMEI:20074",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "oppo",
-      "model": "OPPO F31 5G",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "CLOUD GREEN",
-      "price": 20999,
-      "mrp": 27999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-09-26T07:25:02.335Z",
       "addedDaysAgo": 73,
       "soldAt": null,
       "soldDaysAgo": null
@@ -12161,6 +12119,48 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b0e8cdd986dd07f6f4c659d",
+      "ref": "IMEI:73939",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "oneplus",
+      "model": "ONEPLUS NORD CE 5",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "NEXUS BLUE",
+      "price": 24199,
+      "mrp": 26999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T09:01:17.557Z",
+      "addedDaysAgo": 7,
+      "soldAt": "2026-12-08T06:37:08.477Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "MP_6ab7734eda0388e188231688",
+      "ref": "IMEI:20074",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "oppo",
+      "model": "OPPO F31 5G",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "CLOUD GREEN",
+      "price": 20999,
+      "mrp": 27999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-09-26T07:25:02.335Z",
+      "addedDaysAgo": 73,
+      "soldAt": "2026-12-08T06:37:08.477Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b151c248e5fefeaed0c32d3",
