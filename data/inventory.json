@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "10:26 pm",
-  "lastUpdatedISO": "2026-12-08T16:56:02.384Z",
+  "lastUpdated": "11:18 pm",
+  "lastUpdatedISO": "2026-12-08T17:48:11.705Z",
   "stats": {
-    "totalInventory": 592,
+    "totalInventory": 591,
     "listedToday": 33,
-    "soldToday": 22,
-    "todayRevenue": 728878
+    "soldToday": 23,
+    "todayRevenue": 772877
   },
   "stores": {
     "MX": 0,
-    "MP": 442,
+    "MP": 441,
     "MB": 0,
     "FE": 146,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-08",
       "label": "08 Dec",
       "listed": 33,
-      "sold": 22,
-      "revenue": 728878
+      "sold": 23,
+      "revenue": 772877
     }
   ],
   "products": [
@@ -1658,27 +1658,6 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-08T13:20:29.362Z",
-      "addedDaysAgo": 0,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b1804718e5fefeaed1085ed",
-      "ref": "IMEI:20060",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 15",
-      "storage": "128GB",
-      "condition": "SUPERMINT",
-      "color": "BLUE",
-      "price": 43999,
-      "mrp": 79900,
-      "battery": 88,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-08T13:21:53.745Z",
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
@@ -12497,6 +12476,27 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b1804718e5fefeaed1085ed",
+      "ref": "IMEI:20060",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 15",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "BLUE",
+      "price": 43999,
+      "mrp": 79900,
+      "battery": 88,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-08T13:21:53.745Z",
+      "addedDaysAgo": 0,
+      "soldAt": "2026-12-08T17:48:11.705Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "FE_524",
