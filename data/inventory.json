@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "03:59 pm",
-  "lastUpdatedISO": "2026-12-08T10:29:24.114Z",
+  "lastUpdated": "04:57 pm",
+  "lastUpdatedISO": "2026-12-08T11:27:56.797Z",
   "stats": {
-    "totalInventory": 572,
+    "totalInventory": 571,
     "listedToday": 1,
-    "soldToday": 7,
-    "todayRevenue": 232393
+    "soldToday": 8,
+    "todayRevenue": 260392
   },
   "stores": {
     "MX": 0,
-    "MP": 424,
+    "MP": 423,
     "MB": 0,
     "FE": 144,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-08",
       "label": "08 Dec",
       "listed": 1,
-      "sold": 7,
-      "revenue": 232393
+      "sold": 8,
+      "revenue": 260392
     }
   ],
   "products": [
@@ -8698,27 +8698,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "MP_6ac5626ba245a137b6ae5c0c",
-      "ref": "IMEI:05890",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "motorola",
-      "model": "MOTO EDGE 70 5G",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "GADGET GRAY",
-      "price": 27999,
-      "mrp": 34999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-06T21:04:43.820Z",
-      "addedDaysAgo": 62,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "MP_6ac648a2a245a137b6af5d8e",
       "ref": "IMEI:79574",
       "store": "MP",
@@ -10147,27 +10126,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_408",
-      "ref": "#408",
-      "store": "FE",
-      "branch": "FONEXPORT",
-      "brand": "Vivo",
-      "model": "Vivo Y400 5G (256 GB)",
-      "storage": "256GB",
-      "condition": "SUPER MINT",
-      "color": "Olive Green",
-      "price": 21499,
-      "mrp": 27921,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.182Z",
-      "addedDaysAgo": 7,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_353",
       "ref": "#353",
       "store": "FE",
@@ -10179,6 +10137,27 @@
       "color": "",
       "price": 22499,
       "mrp": 32141,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:08.182Z",
+      "addedDaysAgo": 7,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_408",
+      "ref": "#408",
+      "store": "FE",
+      "branch": "FONEXPORT",
+      "brand": "Vivo",
+      "model": "Vivo Y400 5G (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "Olive Green",
+      "price": 21499,
+      "mrp": 27921,
       "battery": null,
       "warranty": "",
       "hasBox": false,
@@ -12077,6 +12056,27 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ac5626ba245a137b6ae5c0c",
+      "ref": "IMEI:05890",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "motorola",
+      "model": "MOTO EDGE 70 5G",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "GADGET GRAY",
+      "price": 27999,
+      "mrp": 34999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-06T21:04:43.820Z",
+      "addedDaysAgo": 62,
+      "soldAt": "2026-12-08T11:27:56.797Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b129d8eb49390ca02a5fcae",
