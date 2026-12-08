@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "09:20 pm",
-  "lastUpdatedISO": "2026-12-08T15:50:56.236Z",
+  "lastUpdated": "10:26 pm",
+  "lastUpdatedISO": "2026-12-08T16:56:02.384Z",
   "stats": {
-    "totalInventory": 591,
-    "listedToday": 32,
-    "soldToday": 21,
-    "todayRevenue": 707379
+    "totalInventory": 592,
+    "listedToday": 33,
+    "soldToday": 22,
+    "todayRevenue": 728878
   },
   "stores": {
     "MX": 0,
     "MP": 442,
     "MB": 0,
-    "FE": 145,
+    "FE": 146,
     "PR": 4
   },
   "dailyVelocity": [
@@ -54,15 +54,15 @@
       "date": "2026-12-07",
       "label": "07 Dec",
       "listed": 4,
-      "sold": 49,
-      "revenue": 1235551
+      "sold": 48,
+      "revenue": 1225552
     },
     {
       "date": "2026-12-08",
       "label": "08 Dec",
-      "listed": 32,
-      "sold": 21,
-      "revenue": 707379
+      "listed": 33,
+      "sold": 22,
+      "revenue": 728878
     }
   ],
   "products": [
@@ -9895,27 +9895,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_524",
-      "ref": "#524",
-      "store": "FE",
-      "branch": "FONEXPORT",
-      "brand": "Samsung",
-      "model": "Galaxy S21 FE 5G (256 GB)",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "OLIVE",
-      "price": 21499,
-      "mrp": 74134,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:07.447Z",
-      "addedDaysAgo": 7,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_284",
       "ref": "#284",
       "store": "FE",
@@ -10185,6 +10164,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-08T15:50:46.017Z",
       "addedDaysAgo": 0,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_1003",
+      "ref": "#1003",
+      "store": "FE",
+      "branch": "JAZZY GREEN",
+      "brand": "Samsung",
+      "model": "Galaxy F15 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "",
+      "price": 9999,
+      "mrp": 16947,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-04T08:25:38.408Z",
+      "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11701,27 +11701,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_464",
-      "ref": "#464",
-      "store": "FE",
-      "branch": "SANDY PURPLE",
-      "brand": "Xiaomi",
-      "model": "Redmi 15 5G (256 GB)",
-      "storage": "256GB",
-      "condition": "SUPER MINT",
-      "color": "",
-      "price": 16999,
-      "mrp": 19999,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:09.295Z",
-      "addedDaysAgo": 7,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_549",
       "ref": "#549",
       "store": "FE",
@@ -11738,6 +11717,27 @@
       "hasBox": false,
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
+      "addedDaysAgo": 7,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_464",
+      "ref": "#464",
+      "store": "FE",
+      "branch": "SANDY PURPLE",
+      "brand": "Xiaomi",
+      "model": "Redmi 15 5G (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "",
+      "price": 16999,
+      "mrp": 19999,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:09.295Z",
       "addedDaysAgo": 7,
       "soldAt": null,
       "soldDaysAgo": null
@@ -12054,6 +12054,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.100Z",
       "addedDaysAgo": 7,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_1054",
+      "ref": "#1054",
+      "store": "FE",
+      "branch": "FONEXPORT",
+      "brand": "Google",
+      "model": "Pixel 6A (128 GB)",
+      "storage": "128GB",
+      "condition": "SUPER MINT",
+      "color": "CHARCOAL",
+      "price": 16999,
+      "mrp": 43587,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-08T16:55:53.891Z",
+      "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12476,6 +12497,27 @@
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "FE_524",
+      "ref": "#524",
+      "store": "FE",
+      "branch": "FONEXPORT",
+      "brand": "Samsung",
+      "model": "Galaxy S21 FE 5G (256 GB)",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "OLIVE",
+      "price": 21499,
+      "mrp": 74134,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-01T07:56:07.447Z",
+      "addedDaysAgo": 7,
+      "soldAt": "2026-12-08T16:56:02.384Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b104970b112e8dbdeb84f90",
@@ -13924,27 +13966,6 @@
       "firstSeenAt": "2026-12-01T07:56:07.063Z",
       "addedDaysAgo": 7,
       "soldAt": "2026-12-07T08:35:02.264Z",
-      "soldDaysAgo": 1
-    },
-    {
-      "id": "FE_1003",
-      "ref": "#1003",
-      "store": "FE",
-      "branch": "JAZZY GREEN",
-      "brand": "Samsung",
-      "model": "Galaxy F15 5G (128 GB)",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "",
-      "price": 9999,
-      "mrp": 16947,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "Sold Out",
-      "firstSeenAt": "2026-12-04T08:25:38.408Z",
-      "addedDaysAgo": 4,
-      "soldAt": "2026-12-07T02:00:33.325Z",
       "soldDaysAgo": 1
     },
     {
