@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "02:12 am",
-  "lastUpdatedISO": "2026-12-08T20:42:30.405Z",
+  "lastUpdated": "03:03 am",
+  "lastUpdatedISO": "2026-12-08T21:33:48.811Z",
   "stats": {
-    "totalInventory": 591,
+    "totalInventory": 590,
     "listedToday": 0,
-    "soldToday": 0,
-    "todayRevenue": 0
+    "soldToday": 1,
+    "todayRevenue": 44999
   },
   "stores": {
     "MX": 0,
-    "MP": 441,
+    "MP": 440,
     "MB": 0,
     "FE": 146,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-09",
       "label": "09 Dec",
       "listed": 0,
-      "sold": 0,
-      "revenue": 0
+      "sold": 1,
+      "revenue": 44999
     }
   ],
   "products": [
@@ -6111,27 +6111,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-10-23T20:44:06.492Z",
       "addedDaysAgo": 46,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ae4579bd729554492e3b580",
-      "ref": "IMEI:01951",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "oppo",
-      "model": "OPPO RENO 15 PRO MINI 5G",
-      "storage": "256GB",
-      "condition": "SUPERMINT",
-      "color": "GLACIER WHITE",
-      "price": 44999,
-      "mrp": 64999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-30T08:38:51.018Z",
-      "addedDaysAgo": 40,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12476,6 +12455,27 @@
       "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ae4579bd729554492e3b580",
+      "ref": "IMEI:01951",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "oppo",
+      "model": "OPPO RENO 15 PRO MINI 5G",
+      "storage": "256GB",
+      "condition": "SUPERMINT",
+      "color": "GLACIER WHITE",
+      "price": 44999,
+      "mrp": 64999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-30T08:38:51.018Z",
+      "addedDaysAgo": 40,
+      "soldAt": "2026-12-08T21:33:48.811Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b1804718e5fefeaed1085ed",
