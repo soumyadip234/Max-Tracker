@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "05:32 pm",
-  "lastUpdatedISO": "2026-12-09T12:02:10.149Z",
+  "lastUpdated": "07:14 pm",
+  "lastUpdatedISO": "2026-12-09T13:44:17.532Z",
   "stats": {
-    "totalInventory": 586,
+    "totalInventory": 584,
     "listedToday": 1,
-    "soldToday": 8,
-    "todayRevenue": 213192
+    "soldToday": 10,
+    "todayRevenue": 320690
   },
   "stores": {
     "MX": 0,
-    "MP": 436,
+    "MP": 434,
     "MB": 0,
     "FE": 146,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-09",
       "label": "09 Dec",
       "listed": 1,
-      "sold": 8,
-      "revenue": 213192
+      "sold": 10,
+      "revenue": 320690
     }
   ],
   "products": [
@@ -378,27 +378,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-10-12T06:31:26.600Z",
       "addedDaysAgo": 58,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6acdce12906b5c5687435083",
-      "ref": "IMEI:86970",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 16",
-      "storage": "128GB",
-      "condition": "SUPERMINT",
-      "color": "TEAL",
-      "price": 59999,
-      "mrp": 79900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-13T06:22:10.428Z",
-      "addedDaysAgo": 57,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -4598,27 +4577,6 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-08T13:08:14.686Z",
-      "addedDaysAgo": 1,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b1801632481fe4c7ce1564f",
-      "ref": "IMEI:17915",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO V80",
-      "storage": "128GB",
-      "condition": "OPENBOX",
-      "color": "STELLAR BLACK",
-      "price": 47499,
-      "mrp": 111999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-08T13:08:51.613Z",
       "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
@@ -12371,6 +12329,48 @@
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6acdce12906b5c5687435083",
+      "ref": "IMEI:86970",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 16",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "TEAL",
+      "price": 59999,
+      "mrp": 79900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-13T06:22:10.428Z",
+      "addedDaysAgo": 57,
+      "soldAt": "2026-12-09T13:44:17.532Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "MP_6b1801632481fe4c7ce1564f",
+      "ref": "IMEI:17915",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO V80",
+      "storage": "128GB",
+      "condition": "OPENBOX",
+      "color": "STELLAR BLACK",
+      "price": 47499,
+      "mrp": 111999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-08T13:08:51.613Z",
+      "addedDaysAgo": 1,
+      "soldAt": "2026-12-09T13:44:17.532Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b13ed4a1558ff7e0a6a3fc2",
