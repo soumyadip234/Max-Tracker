@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "10:29 am",
-  "lastUpdatedISO": "2026-12-09T04:59:13.546Z",
+  "lastUpdated": "12:05 pm",
+  "lastUpdatedISO": "2026-12-09T06:35:40.578Z",
   "stats": {
-    "totalInventory": 590,
+    "totalInventory": 589,
     "listedToday": 0,
-    "soldToday": 1,
-    "todayRevenue": 44999
+    "soldToday": 2,
+    "todayRevenue": 59498
   },
   "stores": {
     "MX": 0,
-    "MP": 440,
+    "MP": 439,
     "MB": 0,
     "FE": 146,
     "PR": 4
@@ -61,8 +61,8 @@
       "date": "2026-12-09",
       "label": "09 Dec",
       "listed": 0,
-      "sold": 1,
-      "revenue": 44999
+      "sold": 2,
+      "revenue": 59498
     }
   ],
   "products": [
@@ -3864,27 +3864,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-10-16T15:15:02.611Z",
       "addedDaysAgo": 54,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ad572e315298d7ff8998411",
-      "ref": "IMEI:98052",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO V25 5G",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "SURFING BLUE",
-      "price": 14499,
-      "mrp": 32999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-19T01:31:15.177Z",
-      "addedDaysAgo": 51,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -9664,27 +9643,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_712",
-      "ref": "#712",
-      "store": "FE",
-      "branch": "RANAGHAT",
-      "brand": "Apple",
-      "model": "iPhone 15 (128 GB)",
-      "storage": "128GB",
-      "condition": "SUPER MINT",
-      "color": "Black",
-      "price": 42499,
-      "mrp": 80187,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-03T16:17:02.822Z",
-      "addedDaysAgo": 6,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_835",
       "ref": "#835",
       "store": "FE",
@@ -9702,6 +9660,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-07T10:59:07.051Z",
       "addedDaysAgo": 2,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_712",
+      "ref": "#712",
+      "store": "FE",
+      "branch": "RANAGHAT",
+      "brand": "Apple",
+      "model": "iPhone 15 (128 GB)",
+      "storage": "128GB",
+      "condition": "SUPER MINT",
+      "color": "Black",
+      "price": 42499,
+      "mrp": 80187,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-03T16:17:02.822Z",
+      "addedDaysAgo": 6,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12455,6 +12434,27 @@
       "addedDaysAgo": 2,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ad572e315298d7ff8998411",
+      "ref": "IMEI:98052",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO V25 5G",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "SURFING BLUE",
+      "price": 14499,
+      "mrp": 32999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-19T01:31:15.177Z",
+      "addedDaysAgo": 51,
+      "soldAt": "2026-12-09T06:35:40.578Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6ae4579bd729554492e3b580",
