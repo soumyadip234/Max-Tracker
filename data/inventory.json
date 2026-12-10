@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "03:15 am",
-  "lastUpdatedISO": "2026-12-10T21:45:54.700Z",
+  "lastUpdated": "04:26 am",
+  "lastUpdatedISO": "2026-12-10T22:56:10.267Z",
   "stats": {
-    "totalInventory": 438,
+    "totalInventory": 585,
     "listedToday": 0,
-    "soldToday": 147,
-    "todayRevenue": 3314962
+    "soldToday": 0,
+    "todayRevenue": 0
   },
   "stores": {
     "MX": 0,
     "MP": 438,
     "MB": 0,
-    "FE": 0,
-    "PR": 0
+    "FE": 143,
+    "PR": 4
   },
   "dailyVelocity": [
     {
@@ -61,8 +61,8 @@
       "date": "2026-12-11",
       "label": "11 Dec",
       "listed": 0,
-      "sold": 147,
-      "revenue": 3314962
+      "sold": 0,
+      "revenue": 0
     }
   ],
   "products": [
@@ -9279,11 +9279,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.058Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_141",
@@ -9300,11 +9300,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.059Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_235",
@@ -9321,11 +9321,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.059Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_304",
@@ -9342,11 +9342,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.059Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_167",
@@ -9363,11 +9363,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_87",
@@ -9384,11 +9384,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_416",
@@ -9405,11 +9405,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.060Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_555",
@@ -9426,11 +9426,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_576",
@@ -9447,11 +9447,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_599",
@@ -9468,11 +9468,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.061Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_746",
@@ -9489,11 +9489,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_679",
@@ -9510,11 +9510,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.062Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_682",
@@ -9531,11 +9531,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.063Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_732",
@@ -9552,11 +9552,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.063Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_735",
@@ -9573,11 +9573,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T12:37:43.679Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_812",
@@ -9594,11 +9594,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-02T17:38:53.562Z",
       "addedDaysAgo": 9,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_825",
@@ -9615,11 +9615,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-03T09:20:34.797Z",
       "addedDaysAgo": 8,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_835",
@@ -9636,11 +9636,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-07T10:59:07.051Z",
       "addedDaysAgo": 4,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_712",
@@ -9657,11 +9657,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-03T16:17:02.822Z",
       "addedDaysAgo": 8,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_829",
@@ -9678,11 +9678,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-07T14:17:52.794Z",
       "addedDaysAgo": 4,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_140",
@@ -9699,11 +9699,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.446Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_935",
@@ -9720,11 +9720,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.447Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_437",
@@ -9741,11 +9741,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-05T06:51:05.830Z",
       "addedDaysAgo": 6,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_390",
@@ -9762,11 +9762,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.446Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_91",
@@ -9783,11 +9783,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.446Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_689",
@@ -9804,11 +9804,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.447Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_362",
@@ -9825,11 +9825,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_284",
@@ -9846,11 +9846,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_885",
@@ -9867,11 +9867,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_324",
@@ -9888,11 +9888,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_436",
@@ -9909,11 +9909,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.448Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_907",
@@ -9930,11 +9930,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_419",
@@ -9951,11 +9951,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_800",
@@ -9972,11 +9972,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.449Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_839",
@@ -9993,11 +9993,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.450Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_1030",
@@ -10014,11 +10014,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-08T15:50:46.017Z",
       "addedDaysAgo": 3,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_1014",
@@ -10035,11 +10035,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-04T09:42:02.707Z",
       "addedDaysAgo": 7,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_83",
@@ -10056,11 +10056,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.808Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_572",
@@ -10077,11 +10077,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.808Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_560",
@@ -10098,11 +10098,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_583",
@@ -10119,11 +10119,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_460",
@@ -10140,11 +10140,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_568",
@@ -10161,11 +10161,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:07.809Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_1049",
@@ -10182,11 +10182,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-08T15:50:46.664Z",
       "addedDaysAgo": 3,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_295",
@@ -10203,11 +10203,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.180Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_877",
@@ -10224,11 +10224,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_934",
@@ -10245,11 +10245,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_996",
@@ -10266,11 +10266,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-02T06:38:26.014Z",
       "addedDaysAgo": 9,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_1026",
@@ -10287,11 +10287,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-06T15:12:45.775Z",
       "addedDaysAgo": 5,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_535",
@@ -10308,11 +10308,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_543",
@@ -10329,11 +10329,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_775",
@@ -10350,11 +10350,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_622",
@@ -10371,11 +10371,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.181Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_353",
@@ -10392,11 +10392,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_408",
@@ -10413,11 +10413,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_364",
@@ -10434,11 +10434,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_545",
@@ -10455,11 +10455,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_384",
@@ -10476,11 +10476,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.182Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_772",
@@ -10497,11 +10497,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_640",
@@ -10518,11 +10518,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_565",
@@ -10539,11 +10539,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_398",
@@ -10560,11 +10560,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_321",
@@ -10581,11 +10581,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_484",
@@ -10602,11 +10602,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.183Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_870",
@@ -10623,11 +10623,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.545Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_932",
@@ -10644,11 +10644,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_544",
@@ -10665,11 +10665,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_340",
@@ -10686,11 +10686,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_480",
@@ -10707,11 +10707,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_554",
@@ -10728,11 +10728,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-05T13:49:20.614Z",
       "addedDaysAgo": 6,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_323",
@@ -10749,11 +10749,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_515",
@@ -10770,11 +10770,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.546Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_491",
@@ -10791,11 +10791,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_508",
@@ -10812,11 +10812,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_463",
@@ -10833,11 +10833,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_538",
@@ -10854,11 +10854,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_462",
@@ -10875,11 +10875,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.547Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_530",
@@ -10896,11 +10896,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_765",
@@ -10917,11 +10917,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_551",
@@ -10938,11 +10938,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_453",
@@ -10959,11 +10959,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_823",
@@ -10980,11 +10980,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-02T06:38:26.490Z",
       "addedDaysAgo": 9,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_431",
@@ -11001,11 +11001,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.548Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_692",
@@ -11022,11 +11022,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-09T19:33:27.818Z",
       "addedDaysAgo": 1,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_930",
@@ -11043,11 +11043,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.926Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_89",
@@ -11064,11 +11064,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.926Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_102",
@@ -11085,11 +11085,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_355",
@@ -11106,11 +11106,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_282",
@@ -11127,11 +11127,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_326",
@@ -11148,11 +11148,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_609",
@@ -11169,11 +11169,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_573",
@@ -11190,11 +11190,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_550",
@@ -11211,11 +11211,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_386",
@@ -11232,11 +11232,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_557",
@@ -11253,11 +11253,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_423",
@@ -11274,11 +11274,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.927Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_443",
@@ -11295,11 +11295,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_493",
@@ -11316,11 +11316,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_883",
@@ -11337,11 +11337,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_740",
@@ -11358,11 +11358,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_818",
@@ -11379,11 +11379,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_799",
@@ -11400,11 +11400,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_898",
@@ -11421,11 +11421,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:08.928Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_868",
@@ -11442,11 +11442,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-03T16:17:04.494Z",
       "addedDaysAgo": 8,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_93",
@@ -11463,11 +11463,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.294Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_70",
@@ -11484,11 +11484,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_90",
@@ -11505,11 +11505,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_330",
@@ -11526,11 +11526,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_561",
@@ -11547,11 +11547,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_549",
@@ -11568,11 +11568,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_464",
@@ -11589,11 +11589,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.295Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_688",
@@ -11610,11 +11610,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.296Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_694",
@@ -11631,11 +11631,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_496",
@@ -11652,11 +11652,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_668",
@@ -11673,11 +11673,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_536",
@@ -11694,11 +11694,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": true,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_425",
@@ -11715,11 +11715,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_716",
@@ -11736,11 +11736,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_715",
@@ -11757,11 +11757,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.297Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_899",
@@ -11778,11 +11778,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:09.767Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_796",
@@ -11799,11 +11799,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-05T10:44:27.375Z",
       "addedDaysAgo": 6,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_702",
@@ -11820,11 +11820,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-03T16:17:05.152Z",
       "addedDaysAgo": 8,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_804",
@@ -11841,11 +11841,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-07T11:52:24.220Z",
       "addedDaysAgo": 4,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_717",
@@ -11862,11 +11862,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-10T17:43:00.304Z",
       "addedDaysAgo": 1,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_738",
@@ -11883,11 +11883,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-08T09:16:03.786Z",
       "addedDaysAgo": 3,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_308",
@@ -11904,11 +11904,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.100Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_1054",
@@ -11925,11 +11925,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-08T16:55:53.891Z",
       "addedDaysAgo": 3,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_526",
@@ -11946,11 +11946,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.427Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_827",
@@ -11967,11 +11967,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.428Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_500",
@@ -11988,11 +11988,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.780Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_442",
@@ -12009,11 +12009,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.780Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_546",
@@ -12030,11 +12030,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_519",
@@ -12051,11 +12051,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_548",
@@ -12072,11 +12072,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_342",
@@ -12093,11 +12093,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_705",
@@ -12114,11 +12114,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_444",
@@ -12135,11 +12135,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_761",
@@ -12156,11 +12156,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.781Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_734",
@@ -12177,11 +12177,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_737",
@@ -12198,11 +12198,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_822",
@@ -12219,11 +12219,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_512",
@@ -12240,11 +12240,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:10.782Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "FE_542",
@@ -12261,11 +12261,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:56:11.138Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "PR_wuLi5fNTEwMDA=",
@@ -12282,11 +12282,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:50:51.548Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "PR_lBTl8yNzk5OQ==",
@@ -12303,11 +12303,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-01T07:50:52.949Z",
       "addedDaysAgo": 10,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "PR_RFIDVHXzI0OTk5",
@@ -12324,11 +12324,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-04T17:27:22.115Z",
       "addedDaysAgo": 7,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "PR_wuLi5fMTc0OTk=",
@@ -12345,11 +12345,11 @@
       "battery": null,
       "warranty": "",
       "hasBox": false,
-      "status": "Sold Out",
+      "status": "In Stock",
       "firstSeenAt": "2026-12-09T10:27:40.644Z",
       "addedDaysAgo": 2,
-      "soldAt": "2026-12-10T21:45:54.700Z",
-      "soldDaysAgo": 0
+      "soldAt": null,
+      "soldDaysAgo": null
     },
     {
       "id": "MP_6b1970862481fe4c7ce36568",
