@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "05:11 pm",
-  "lastUpdatedISO": "2026-12-11T11:41:23.500Z",
+  "lastUpdated": "06:29 pm",
+  "lastUpdatedISO": "2026-12-11T12:59:54.031Z",
   "stats": {
-    "totalInventory": 582,
+    "totalInventory": 580,
     "listedToday": 2,
-    "soldToday": 7,
-    "todayRevenue": 252493
+    "soldToday": 9,
+    "todayRevenue": 297491
   },
   "stores": {
     "MX": 0,
-    "MP": 434,
+    "MP": 432,
     "MB": 0,
     "FE": 143,
     "PR": 5
@@ -61,8 +61,8 @@
       "date": "2026-12-11",
       "label": "11 Dec",
       "listed": 2,
-      "sold": 7,
-      "revenue": 252493
+      "sold": 9,
+      "revenue": 297491
     }
   ],
   "products": [
@@ -6325,27 +6325,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "MP_6b19709b2481fe4c7ce3658b",
-      "ref": "IMEI:91151",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "oppo",
-      "model": "OPPO F35 5G",
-      "storage": "128GB",
-      "condition": "OPENBOX",
-      "color": "MIST PINK",
-      "price": 27999,
-      "mrp": 62999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-09T15:15:39.965Z",
-      "addedDaysAgo": 2,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "MP_69395e6864603b8d50f63bd3",
       "ref": "IMEI:10006",
       "store": "MP",
@@ -8988,27 +8967,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-08T13:04:33.436Z",
       "addedDaysAgo": 3,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6b1a4e9608b2ccae06d02c6a",
-      "ref": "IMEI:88753",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "motorola",
-      "model": "MOTO EDGE 50 NEO",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "PANTONE POINCIANA",
-      "price": 16999,
-      "mrp": 29999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-10T07:02:46.228Z",
-      "addedDaysAgo": 1,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12287,6 +12245,48 @@
       "addedDaysAgo": 4,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b19709b2481fe4c7ce3658b",
+      "ref": "IMEI:91151",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "oppo",
+      "model": "OPPO F35 5G",
+      "storage": "128GB",
+      "condition": "OPENBOX",
+      "color": "MIST PINK",
+      "price": 27999,
+      "mrp": 62999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-09T15:15:39.965Z",
+      "addedDaysAgo": 2,
+      "soldAt": "2026-12-11T12:59:54.031Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "MP_6b1a4e9608b2ccae06d02c6a",
+      "ref": "IMEI:88753",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "motorola",
+      "model": "MOTO EDGE 50 NEO",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "PANTONE POINCIANA",
+      "price": 16999,
+      "mrp": 29999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-10T07:02:46.228Z",
+      "addedDaysAgo": 1,
+      "soldAt": "2026-12-11T12:59:54.031Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b1970d62481fe4c7ce3660e",
