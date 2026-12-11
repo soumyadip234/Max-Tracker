@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "08:27 am",
-  "lastUpdatedISO": "2026-12-11T02:57:13.478Z",
+  "lastUpdated": "10:00 am",
+  "lastUpdatedISO": "2026-12-11T04:30:38.179Z",
   "stats": {
     "totalInventory": 585,
     "listedToday": 0,
-    "soldToday": 0,
-    "todayRevenue": 0
+    "soldToday": 1,
+    "todayRevenue": 12999
   },
   "stores": {
     "MX": 0,
@@ -54,15 +54,15 @@
       "date": "2026-12-10",
       "label": "10 Dec",
       "listed": 12,
-      "sold": 20,
-      "revenue": 490581
+      "sold": 19,
+      "revenue": 477082
     },
     {
       "date": "2026-12-11",
       "label": "11 Dec",
       "listed": 0,
-      "sold": 0,
-      "revenue": 0
+      "sold": 1,
+      "revenue": 12999
     }
   ],
   "products": [
@@ -9811,27 +9811,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_362",
-      "ref": "#362",
-      "store": "FE",
-      "branch": "FONEXPORT",
-      "brand": "Samsung",
-      "model": "Galaxy A36 5G (256 GB)",
-      "storage": "256GB",
-      "condition": "SUPER MINT",
-      "color": "Awesome Lavender",
-      "price": 21499,
-      "mrp": 39089,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:07.448Z",
-      "addedDaysAgo": 10,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_284",
       "ref": "#284",
       "store": "FE",
@@ -9843,6 +9822,27 @@
       "color": "Black",
       "price": 12999,
       "mrp": 19116,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:07.448Z",
+      "addedDaysAgo": 10,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_362",
+      "ref": "#362",
+      "store": "FE",
+      "branch": "FONEXPORT",
+      "brand": "Samsung",
+      "model": "Galaxy A36 5G (256 GB)",
+      "storage": "256GB",
+      "condition": "SUPER MINT",
+      "color": "Awesome Lavender",
+      "price": 21499,
+      "mrp": 39089,
       "battery": null,
       "warranty": "",
       "hasBox": false,
@@ -11869,8 +11869,8 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_738",
-      "ref": "#738",
+      "id": "FE_698",
+      "ref": "#698",
       "store": "FE",
       "branch": "STARTRAIL SILVER",
       "brand": "Xiaomi",
@@ -11878,13 +11878,13 @@
       "storage": "128GB",
       "condition": "MINT",
       "color": "",
-      "price": 12999,
-      "mrp": 13977,
+      "price": 13499,
+      "mrp": 16070,
       "battery": null,
       "warranty": "",
       "hasBox": false,
       "status": "In Stock",
-      "firstSeenAt": "2026-12-08T09:16:03.786Z",
+      "firstSeenAt": "2026-12-08T15:50:48.603Z",
       "addedDaysAgo": 3,
       "soldAt": null,
       "soldDaysAgo": null
@@ -12352,6 +12352,27 @@
       "soldDaysAgo": null
     },
     {
+      "id": "FE_738",
+      "ref": "#738",
+      "store": "FE",
+      "branch": "STARTRAIL SILVER",
+      "brand": "Xiaomi",
+      "model": "Redmi 13C 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "",
+      "price": 12999,
+      "mrp": 13977,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-08T09:16:03.786Z",
+      "addedDaysAgo": 3,
+      "soldAt": "2026-12-11T04:30:38.179Z",
+      "soldDaysAgo": 0
+    },
+    {
       "id": "MP_6b1970862481fe4c7ce36568",
       "ref": "IMEI:01951",
       "store": "MP",
@@ -12369,27 +12390,6 @@
       "status": "Sold Out",
       "firstSeenAt": "2026-12-09T15:15:18.702Z",
       "addedDaysAgo": 2,
-      "soldAt": "2026-12-10T17:43:09.246Z",
-      "soldDaysAgo": 1
-    },
-    {
-      "id": "FE_698",
-      "ref": "#698",
-      "store": "FE",
-      "branch": "STARTRAIL SILVER",
-      "brand": "Xiaomi",
-      "model": "Redmi 13C 5G (128 GB)",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "",
-      "price": 13499,
-      "mrp": 16070,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "Sold Out",
-      "firstSeenAt": "2026-12-08T15:50:48.603Z",
-      "addedDaysAgo": 3,
       "soldAt": "2026-12-10T17:43:09.246Z",
       "soldDaysAgo": 1
     },
