@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "07:46 pm",
-  "lastUpdatedISO": "2026-12-12T14:16:52.710Z",
+  "lastUpdated": "09:02 pm",
+  "lastUpdatedISO": "2026-12-12T15:32:05.814Z",
   "stats": {
-    "totalInventory": 566,
+    "totalInventory": 565,
     "listedToday": 1,
-    "soldToday": 11,
-    "todayRevenue": 490690
+    "soldToday": 12,
+    "todayRevenue": 572689
   },
   "stores": {
     "MX": 0,
-    "MP": 417,
+    "MP": 416,
     "MB": 0,
     "FE": 144,
     "PR": 5
@@ -61,8 +61,8 @@
       "date": "2026-12-12",
       "label": "12 Dec",
       "listed": 1,
-      "sold": 11,
-      "revenue": 490690
+      "sold": 12,
+      "revenue": 572689
     }
   ],
   "products": [
@@ -251,27 +251,6 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-10-08T10:23:18.534Z",
-      "addedDaysAgo": 65,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ac7a4a8ce7396aac3c76c47",
-      "ref": "IMEI:36666",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "apple",
-      "model": "APPLE IPHONE 17",
-      "storage": "256GB",
-      "condition": "OPENBOX",
-      "color": "BLACK",
-      "price": 81999,
-      "mrp": 99900,
-      "battery": 100,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-10-08T14:11:52.652Z",
       "addedDaysAgo": 65,
       "soldAt": null,
       "soldDaysAgo": null
@@ -10273,27 +10252,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "FE_480",
-      "ref": "#480",
-      "store": "FE",
-      "branch": "BOINCHI",
-      "brand": "Oppo",
-      "model": "Oppo F27 Pro Plus 5G (128 GB)",
-      "storage": "128GB",
-      "condition": "MINT",
-      "color": "MIDNIGHT NAVY",
-      "price": 17499,
-      "mrp": 33017,
-      "battery": null,
-      "warranty": "",
-      "hasBox": false,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-01T07:56:08.546Z",
-      "addedDaysAgo": 11,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "FE_554",
       "ref": "#554",
       "store": "FE",
@@ -10311,6 +10269,27 @@
       "status": "In Stock",
       "firstSeenAt": "2026-12-05T13:49:20.614Z",
       "addedDaysAgo": 7,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "FE_480",
+      "ref": "#480",
+      "store": "FE",
+      "branch": "BOINCHI",
+      "brand": "Oppo",
+      "model": "Oppo F27 Pro Plus 5G (128 GB)",
+      "storage": "128GB",
+      "condition": "MINT",
+      "color": "MIDNIGHT NAVY",
+      "price": 17499,
+      "mrp": 33017,
+      "battery": null,
+      "warranty": "",
+      "hasBox": false,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-01T07:56:08.546Z",
+      "addedDaysAgo": 11,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -11951,6 +11930,27 @@
       "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ac7a4a8ce7396aac3c76c47",
+      "ref": "IMEI:36666",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "apple",
+      "model": "APPLE IPHONE 17",
+      "storage": "256GB",
+      "condition": "OPENBOX",
+      "color": "BLACK",
+      "price": 81999,
+      "mrp": 99900,
+      "battery": 100,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-10-08T14:11:52.652Z",
+      "addedDaysAgo": 65,
+      "soldAt": "2026-12-12T15:32:05.814Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b151d190d539c1422f2311d",
