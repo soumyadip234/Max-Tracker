@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "10:41 am",
-  "lastUpdatedISO": "2026-12-12T05:11:43.669Z",
+  "lastUpdated": "12:08 pm",
+  "lastUpdatedISO": "2026-12-12T06:37:59.871Z",
   "stats": {
-    "totalInventory": 576,
+    "totalInventory": 575,
     "listedToday": 0,
-    "soldToday": 0,
-    "todayRevenue": 0
+    "soldToday": 1,
+    "todayRevenue": 46799
   },
   "stores": {
     "MX": 0,
-    "MP": 426,
+    "MP": 425,
     "MB": 0,
     "FE": 145,
     "PR": 5
@@ -61,8 +61,8 @@
       "date": "2026-12-12",
       "label": "12 Dec",
       "listed": 0,
-      "sold": 0,
-      "revenue": 0
+      "sold": 1,
+      "revenue": 46799
     }
   ],
   "products": [
@@ -3234,27 +3234,6 @@
       "status": "In Stock",
       "firstSeenAt": "2026-09-21T09:40:16.278Z",
       "addedDaysAgo": 82,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
-      "id": "MP_6ab593f7da0388e18821f19c",
-      "ref": "IMEI:82091",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO V70",
-      "storage": "256GB",
-      "condition": "MINT",
-      "color": "PASSION RED",
-      "price": 46799,
-      "mrp": 53999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-09-24T21:19:51.002Z",
-      "addedDaysAgo": 78,
       "soldAt": null,
       "soldDaysAgo": null
     },
@@ -12161,6 +12140,27 @@
       "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6ab593f7da0388e18821f19c",
+      "ref": "IMEI:82091",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO V70",
+      "storage": "256GB",
+      "condition": "MINT",
+      "color": "PASSION RED",
+      "price": 46799,
+      "mrp": 53999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-09-24T21:19:51.002Z",
+      "addedDaysAgo": 78,
+      "soldAt": "2026-12-12T06:37:59.871Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b0e8e50986dd07f6f4c68d2",
