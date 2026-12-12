@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "03:21 pm",
-  "lastUpdatedISO": "2026-12-12T09:51:51.171Z",
+  "lastUpdated": "04:20 pm",
+  "lastUpdatedISO": "2026-12-12T10:50:42.857Z",
   "stats": {
-    "totalInventory": 571,
+    "totalInventory": 569,
     "listedToday": 1,
-    "soldToday": 6,
-    "todayRevenue": 239795
+    "soldToday": 8,
+    "todayRevenue": 287693
   },
   "stores": {
     "MX": 0,
-    "MP": 422,
+    "MP": 420,
     "MB": 0,
     "FE": 144,
     "PR": 5
@@ -61,8 +61,8 @@
       "date": "2026-12-12",
       "label": "12 Dec",
       "listed": 1,
-      "sold": 6,
-      "revenue": 239795
+      "sold": 8,
+      "revenue": 287693
     }
   ],
   "products": [
@@ -4456,27 +4456,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "MP_6b151cee8e5fefeaed0c3451",
-      "ref": "IMEI:45554",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "vivo",
-      "model": "VIVO V50 5G",
-      "storage": "512GB",
-      "condition": "MINT",
-      "color": "STARRY BLUE (STARRY NIGHT)",
-      "price": 28999,
-      "mrp": 48999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-06T08:29:34.211Z",
-      "addedDaysAgo": 6,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "MP_6b151cff1558ff7e0a6bec0e",
       "ref": "IMEI:89030",
       "store": "MP",
@@ -8740,27 +8719,6 @@
       "soldDaysAgo": null
     },
     {
-      "id": "MP_6b1800613e21578dc883c2c8",
-      "ref": "IMEI:02314",
-      "store": "MP",
-      "branch": "MOBIPLEX (INDIA)",
-      "brand": "motorola",
-      "model": "MOTO G77 POWER",
-      "storage": "128GB",
-      "condition": "SUPERMINT",
-      "color": "PANTONE NAUTICAL BLUE",
-      "price": 18899,
-      "mrp": 44999,
-      "battery": 0,
-      "warranty": "",
-      "hasBox": true,
-      "status": "In Stock",
-      "firstSeenAt": "2026-12-08T13:04:33.436Z",
-      "addedDaysAgo": 4,
-      "soldAt": null,
-      "soldDaysAgo": null
-    },
-    {
       "id": "MP_6ab0fbc5fc381c546a8b7ca7",
       "ref": "IMEI:06192",
       "store": "MP",
@@ -12056,6 +12014,48 @@
       "addedDaysAgo": 5,
       "soldAt": null,
       "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b151cee8e5fefeaed0c3451",
+      "ref": "IMEI:45554",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "vivo",
+      "model": "VIVO V50 5G",
+      "storage": "512GB",
+      "condition": "MINT",
+      "color": "STARRY BLUE (STARRY NIGHT)",
+      "price": 28999,
+      "mrp": 48999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-06T08:29:34.211Z",
+      "addedDaysAgo": 6,
+      "soldAt": "2026-12-12T10:50:42.857Z",
+      "soldDaysAgo": 0
+    },
+    {
+      "id": "MP_6b1800613e21578dc883c2c8",
+      "ref": "IMEI:02314",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "motorola",
+      "model": "MOTO G77 POWER",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "PANTONE NAUTICAL BLUE",
+      "price": 18899,
+      "mrp": 44999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "Sold Out",
+      "firstSeenAt": "2026-12-08T13:04:33.436Z",
+      "addedDaysAgo": 4,
+      "soldAt": "2026-12-12T10:50:42.857Z",
+      "soldDaysAgo": 0
     },
     {
       "id": "MP_6b151d9e8e5fefeaed0c35f3",
