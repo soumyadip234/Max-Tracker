@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "10:12 pm",
-  "lastUpdatedISO": "2026-12-12T16:42:11.534Z",
+  "lastUpdated": "11:11 pm",
+  "lastUpdatedISO": "2026-12-12T17:41:32.851Z",
   "stats": {
-    "totalInventory": 588,
-    "listedToday": 25,
+    "totalInventory": 589,
+    "listedToday": 26,
     "soldToday": 13,
     "todayRevenue": 614388
   },
   "stores": {
     "MX": 0,
-    "MP": 439,
+    "MP": 440,
     "MB": 0,
     "FE": 144,
     "PR": 5
@@ -60,7 +60,7 @@
     {
       "date": "2026-12-12",
       "label": "12 Dec",
-      "listed": 25,
+      "listed": 26,
       "sold": 13,
       "revenue": 614388
     }
@@ -7769,6 +7769,27 @@
       "hasBox": true,
       "status": "In Stock",
       "firstSeenAt": "2026-12-12T16:41:34.967Z",
+      "addedDaysAgo": 0,
+      "soldAt": null,
+      "soldDaysAgo": null
+    },
+    {
+      "id": "MP_6b1d79744d56824c22d857e0",
+      "ref": "IMEI:66435",
+      "store": "MP",
+      "branch": "MOBIPLEX (INDIA)",
+      "brand": "realme",
+      "model": "REALME C83 5G",
+      "storage": "128GB",
+      "condition": "SUPERMINT",
+      "color": "SPROUTING GREEN",
+      "price": 14999,
+      "mrp": 21999,
+      "battery": 0,
+      "warranty": "",
+      "hasBox": true,
+      "status": "In Stock",
+      "firstSeenAt": "2026-12-12T16:42:28.775Z",
       "addedDaysAgo": 0,
       "soldAt": null,
       "soldDaysAgo": null
